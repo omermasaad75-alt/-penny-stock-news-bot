@@ -1,5 +1,5 @@
 {
- "generated_at_riyadh": "2026-12-01 07:08",
+ "generated_at_riyadh": "2026-12-01 10:41",
  "mode": "live",
  "sources": {
   "mode_setting": "live",
@@ -10,14 +10,14 @@
     "name": "yahoo-finance",
     "ok": true,
     "detail": "",
-    "latency_ms": 63,
+    "latency_ms": 195,
     "source_kind": "live"
    },
    {
     "name": "sec-edgar",
     "ok": true,
     "detail": "",
-    "latency_ms": 427,
+    "latency_ms": 48,
     "source_kind": "live"
    },
    {
@@ -159,7 +159,7 @@
    "CAPR": "لا تقسيم عكسي منفّذ مؤكّد خلال آخر 60 يوماً",
    "TRSI": "لا تقسيم عكسي منفّذ مؤكّد خلال آخر 60 يوماً",
    "PSEC": "لا تقسيم عكسي منفّذ مؤكّد خلال آخر 60 يوماً",
-   "IPSI": "لا تقسيم عكسي منفّذ مؤكّد خلال آخر 60 يوماً",
+   "IPSI": "الأسعار قديمة — الرمز غير متداول حالياً أو المزوّد متأخر",
    "EHVVF": "لا تقسيم عكسي منفّذ مؤكّد خلال آخر 60 يوماً",
    "MGLG": "لا تقسيم عكسي منفّذ مؤكّد خلال آخر 60 يوماً",
    "NUAI": "لا تقسيم عكسي منفّذ مؤكّد خلال آخر 60 يوماً",
@@ -322,7 +322,6 @@
    "ADTN": "لا تقسيم عكسي منفّذ مؤكّد خلال آخر 60 يوماً",
    "PROP": "لا تقسيم عكسي منفّذ مؤكّد خلال آخر 60 يوماً",
    "BRUN": "لا تقسيم عكسي منفّذ مؤكّد خلال آخر 60 يوماً",
-   "TRUG": "لا تقسيم عكسي منفّذ مؤكّد خلال آخر 60 يوماً",
    "SURG": "لا تقسيم عكسي منفّذ مؤكّد خلال آخر 60 يوماً",
    "CLOV": "لا تقسيم عكسي منفّذ مؤكّد خلال آخر 60 يوماً",
    "VRSRF": "لا تقسيم عكسي منفّذ مؤكّد خلال آخر 60 يوماً",
@@ -871,7 +870,6 @@
    "ARTTF": "لا تقسيم عكسي منفّذ مؤكّد خلال آخر 60 يوماً",
    "AIM": "لا تقسيم عكسي منفّذ مؤكّد خلال آخر 60 يوماً",
    "EH": "لا تقسيم عكسي منفّذ مؤكّد خلال آخر 60 يوماً",
-   "HXHX": "لا تقسيم عكسي منفّذ مؤكّد خلال آخر 60 يوماً",
    "VNRX": "لا تقسيم عكسي منفّذ مؤكّد خلال آخر 60 يوماً",
    "EAATF": "لا تقسيم عكسي منفّذ مؤكّد خلال آخر 60 يوماً",
    "MBAK": "لا تقسيم عكسي منفّذ مؤكّد خلال آخر 60 يوماً",
@@ -1163,7 +1161,6 @@
    "CAPR",
    "TRSI",
    "PSEC",
-   "IPSI",
    "EHVVF",
    "MGLG",
    "NUAI",
@@ -2044,7 +2041,7 @@
    "candidates_collected": 1000,
    "candidates_checked": 1000,
    "candidates_unchecked": 0,
-   "rows_after_split_filter": 19,
+   "rows_after_split_filter": 21,
    "partial": true,
    "stop_reason": "all_candidates_checked",
    "total_matching_screener": 10550,
@@ -2057,9 +2054,10 @@
      "symbols": []
     },
     "no_data": {
-     "count": 7,
+     "count": 8,
      "symbols": [
       "VESI",
+      "IPSI",
       "NMHI",
       "NMZ-RI",
       "PIIIW",
@@ -2069,7 +2067,7 @@
      ]
     },
     "no_recent_split": {
-     "count": 974,
+     "count": 971,
      "symbols": [
       "FCHL",
       "CIRC",
@@ -2097,7 +2095,6 @@
      "count": 13,
      "symbols": [
       "ZBAO",
-      "VIVK",
       "WFF",
       "HCAI",
       "CDT",
@@ -2108,15 +2105,18 @@
       "HCTI",
       "PBK",
       "TOPP",
+      "VIVK",
       "XXII"
      ]
     },
     "gam_candidates": {
-     "count": 3,
+     "count": 5,
      "symbols": [
       "SGRX",
+      "HXHX",
       "INLF",
-      "DDC"
+      "DDC",
+      "TRUG"
      ]
     },
     "watchlist": {
@@ -2246,7 +2246,7 @@
   "CAPR": "لا تقسيم عكسي منفّذ مؤكّد خلال آخر 60 يوماً",
   "TRSI": "لا تقسيم عكسي منفّذ مؤكّد خلال آخر 60 يوماً",
   "PSEC": "لا تقسيم عكسي منفّذ مؤكّد خلال آخر 60 يوماً",
-  "IPSI": "لا تقسيم عكسي منفّذ مؤكّد خلال آخر 60 يوماً",
+  "IPSI": "الأسعار قديمة — الرمز غير متداول حالياً أو المزوّد متأخر",
   "EHVVF": "لا تقسيم عكسي منفّذ مؤكّد خلال آخر 60 يوماً",
   "MGLG": "لا تقسيم عكسي منفّذ مؤكّد خلال آخر 60 يوماً",
   "NUAI": "لا تقسيم عكسي منفّذ مؤكّد خلال آخر 60 يوماً",
@@ -2409,7 +2409,6 @@
   "ADTN": "لا تقسيم عكسي منفّذ مؤكّد خلال آخر 60 يوماً",
   "PROP": "لا تقسيم عكسي منفّذ مؤكّد خلال آخر 60 يوماً",
   "BRUN": "لا تقسيم عكسي منفّذ مؤكّد خلال آخر 60 يوماً",
-  "TRUG": "لا تقسيم عكسي منفّذ مؤكّد خلال آخر 60 يوماً",
   "SURG": "لا تقسيم عكسي منفّذ مؤكّد خلال آخر 60 يوماً",
   "CLOV": "لا تقسيم عكسي منفّذ مؤكّد خلال آخر 60 يوماً",
   "VRSRF": "لا تقسيم عكسي منفّذ مؤكّد خلال آخر 60 يوماً",
@@ -2958,7 +2957,6 @@
   "ARTTF": "لا تقسيم عكسي منفّذ مؤكّد خلال آخر 60 يوماً",
   "AIM": "لا تقسيم عكسي منفّذ مؤكّد خلال آخر 60 يوماً",
   "EH": "لا تقسيم عكسي منفّذ مؤكّد خلال آخر 60 يوماً",
-  "HXHX": "لا تقسيم عكسي منفّذ مؤكّد خلال آخر 60 يوماً",
   "VNRX": "لا تقسيم عكسي منفّذ مؤكّد خلال آخر 60 يوماً",
   "EAATF": "لا تقسيم عكسي منفّذ مؤكّد خلال آخر 60 يوماً",
   "MBAK": "لا تقسيم عكسي منفّذ مؤكّد خلال آخر 60 يوماً",
@@ -3114,13 +3112,13 @@
   "OCCI": "لا تقسيم عكسي منفّذ مؤكّد خلال آخر 60 يوماً"
  },
  "summary": {
-  "scanned": 19,
-  "with_reverse_split": 19,
+  "scanned": 21,
+  "with_reverse_split": 21,
   "eligible": 3,
   "watchlist": 0,
-  "gam_candidates": 3,
+  "gam_candidates": 5,
   "ready": 0,
-  "failed": 1,
+  "failed": 0,
   "avg_score_watchlist": 0,
   "top_symbol": "UFG",
   "eligible_symbols": [
@@ -3130,8 +3128,10 @@
   ],
   "gam_symbols": [
    "SGRX",
+   "HXHX",
    "INLF",
-   "DDC"
+   "DDC",
+   "TRUG"
   ],
   "ready_symbols": []
  },
@@ -3226,41 +3226,6 @@
    "short_as_of": "1794528000",
    "rs_date": "2026-10-12",
    "rs_ratio": 50.0
-  },
-  {
-   "symbol": "VIVK",
-   "phase": 3,
-   "score": 59.3,
-   "grade": "C",
-   "last_close": 1.4985,
-   "eligible": false,
-   "watchlist": false,
-   "gam_candidate": false,
-   "gam_reasons": [],
-   "lifecycle_ready": false,
-   "lifecycle_failed": true,
-   "resistance_distance_pct": 107.72,
-   "impulse_pct": 89.71,
-   "price_source": "yahoo-finance",
-   "split_source": "yahoo-finance",
-   "fundamentals_source": "yahoo-finance",
-   "news_source": "rss:google+rss:yahoo+sec-edgar+yahoo-finance",
-   "synthetic": false,
-   "phase_ar": "مستبعد",
-   "rejections": [
-    "الأسهم المكشوفة 143,157 ليست أقل من 20,000"
-   ],
-   "missing_step": null,
-   "sequence_done": null,
-   "core_price": null,
-   "core_reverse_split": null,
-   "core_decline": null,
-   "core_rsi": null,
-   "core_short_shares": null,
-   "short_shares": 143157.0,
-   "short_as_of": "1794528000",
-   "rs_date": "2026-10-05",
-   "rs_ratio": 15.0
   },
   {
    "symbol": "WFF",
@@ -3436,6 +3401,45 @@
    "short_as_of": "1659052800",
    "rs_date": "2026-11-18",
    "rs_ratio": 1500.0
+  },
+  {
+   "symbol": "HXHX",
+   "phase": 2,
+   "score": 25.0,
+   "grade": "D",
+   "last_close": 1.827,
+   "eligible": false,
+   "watchlist": false,
+   "gam_candidate": true,
+   "gam_reasons": [
+    "الهبوط 17.4% أقل من الحد المطلوب 30.0%",
+    "RSI لم ينزل تحت 30 (أدنى قيمة 32.07) — لا يوجد تشبع بيعي"
+   ],
+   "lifecycle_ready": false,
+   "lifecycle_failed": false,
+   "resistance_distance_pct": null,
+   "impulse_pct": null,
+   "price_source": "yahoo-finance",
+   "split_source": "yahoo-finance",
+   "fundamentals_source": "yahoo-finance",
+   "news_source": "rss:google+rss:yahoo+sec-edgar+yahoo-finance",
+   "synthetic": false,
+   "phase_ar": "مستبعد",
+   "rejections": [
+    "الهبوط 17.4% أقل من الحد المطلوب 30.0%",
+    "RSI لم ينزل تحت 30 (أدنى قيمة 32.07) — لا يوجد تشبع بيعي"
+   ],
+   "missing_step": null,
+   "sequence_done": null,
+   "core_price": null,
+   "core_reverse_split": null,
+   "core_decline": null,
+   "core_rsi": null,
+   "core_short_shares": null,
+   "short_shares": 3438.5555555555557,
+   "short_as_of": "1794528000",
+   "rs_date": "2026-12-01",
+   "rs_ratio": 18.0
   },
   {
    "symbol": "INLF",
@@ -3796,6 +3800,78 @@
    "rs_ratio": 5.0
   },
   {
+   "symbol": "TRUG",
+   "phase": 2,
+   "score": 0.0,
+   "grade": "D",
+   "last_close": 1.285,
+   "eligible": false,
+   "watchlist": false,
+   "gam_candidate": true,
+   "gam_reasons": [
+    "الهبوط 24.9% أقل من الحد المطلوب 30.0%"
+   ],
+   "lifecycle_ready": false,
+   "lifecycle_failed": false,
+   "resistance_distance_pct": null,
+   "impulse_pct": null,
+   "price_source": "yahoo-finance",
+   "split_source": "yahoo-finance",
+   "fundamentals_source": "yahoo-finance",
+   "news_source": "rss:google+rss:yahoo+sec-edgar+yahoo-finance",
+   "synthetic": false,
+   "phase_ar": "مستبعد",
+   "rejections": [
+    "الهبوط 24.9% أقل من الحد المطلوب 30.0%"
+   ],
+   "missing_step": null,
+   "sequence_done": null,
+   "core_price": null,
+   "core_reverse_split": null,
+   "core_decline": null,
+   "core_rsi": null,
+   "core_short_shares": null,
+   "short_shares": 16288.6,
+   "short_as_of": "1794528000",
+   "rs_date": "2026-12-01",
+   "rs_ratio": 5.0
+  },
+  {
+   "symbol": "VIVK",
+   "phase": 2,
+   "score": 0.0,
+   "grade": "D",
+   "last_close": 1.4985,
+   "eligible": false,
+   "watchlist": false,
+   "gam_candidate": false,
+   "gam_reasons": [],
+   "lifecycle_ready": false,
+   "lifecycle_failed": false,
+   "resistance_distance_pct": null,
+   "impulse_pct": null,
+   "price_source": "yahoo-finance",
+   "split_source": "yahoo-finance",
+   "fundamentals_source": "yahoo-finance",
+   "news_source": "rss:google+rss:yahoo+sec-edgar+yahoo-finance",
+   "synthetic": false,
+   "phase_ar": "مستبعد",
+   "rejections": [
+    "الهبوط 5.7% أقل من الحد المطلوب 30.0%"
+   ],
+   "missing_step": null,
+   "sequence_done": null,
+   "core_price": null,
+   "core_reverse_split": null,
+   "core_decline": null,
+   "core_rsi": null,
+   "core_short_shares": null,
+   "short_shares": 9543.8,
+   "short_as_of": "1794528000",
+   "rs_date": "2026-12-01",
+   "rs_ratio": 15.0
+  },
+  {
    "symbol": "XXII",
    "phase": 1,
    "score": 0.0,
@@ -3864,5 +3940,5 @@
    "detail": "معطّل — الوضع الحي لا يستخدم بيانات تجريبية"
   }
  ],
- "run_url": "https://github.com/omermasaad75-alt/-penny-stock-news-bot/actions/runs/46573533034"
+ "run_url": "https://github.com/omermasaad75-alt/-penny-stock-news-bot/actions/runs/46600314521"
 }
