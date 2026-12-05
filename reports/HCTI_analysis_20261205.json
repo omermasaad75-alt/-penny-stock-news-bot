@@ -1,0 +1,1193 @@
+{
+  "symbol": "HCTI",
+  "name": "Healthcare Triangle, Inc.",
+  "sector": "Healthcare",
+  "industry": "Health Information Services",
+  "exchange": "NCM",
+  "data_source": "live",
+  "price_source": "yahoo-finance",
+  "split_source": "yahoo-finance",
+  "fundamentals_source": "yahoo-finance",
+  "news_source": "rss:google+rss:yahoo+sec-edgar+yahoo-finance",
+  "synthetic": false,
+  "as_of": "2026-12-04",
+  "last_close": 0.383,
+  "change_pct": 9.43,
+  "dollar_volume": 136354.0,
+  "rs_found": true,
+  "rs_date": "2026-10-26",
+  "rs_age_days": 40,
+  "rs_ratio_str": "1-for-20",
+  "rs_ratio": 20.0,
+  "rs_source": "yahoo-finance",
+  "rs_url": "",
+  "rs_open": 6.85,
+  "spike_high": 7.43,
+  "spike_pct": 8.4672,
+  "spike_date": "2026-11-03",
+  "decline_pct": -96.56796768340374,
+  "peak_date": "2026-11-03",
+  "bottom_price": 0.255,
+  "bottom_date": "2026-11-27",
+  "base_sessions": 1,
+  "base_high": 0.404,
+  "base_low": 0.255,
+  "base_range_pct": 58.4314,
+  "base_broken": false,
+  "volume_dryup": 0.962,
+  "atr_pct": 167.05,
+  "rsi_now": 16.44,
+  "rsi_trough": 15.313493280868371,
+  "rsi_trough_date": "2026-11-27",
+  "rsi_sessions_below_30": 18,
+  "rsi_recovered": false,
+  "above_ema9_sessions": 0,
+  "macd_turning": true,
+  "macd_hist": 0.02791,
+  "channel_slope_pct": -10.187,
+  "channel_upper": 7.7637,
+  "channel_broken": false,
+  "rvol": 0.19,
+  "higher_lows": 0,
+  "squeeze": false,
+  "lifecycle_stage": "تجاوز المقاومة بقوة (17.9% فوقها) دون التوقف عندها — بانتظار مقاومة جديدة",
+  "lifecycle_ready": false,
+  "lifecycle_failed": false,
+  "lifecycle_checks": [
+    {
+      "key": "support_hold",
+      "ar": "ثبات على الدعم (أقلها 3 جلسات تداول)",
+      "std": "≥ 3 جلسات داخل ±9% حول الدعم دون كسره",
+      "ok": false,
+      "detail": "جلسة واحدة ثبات على الدعم 0.255",
+      "state": "active"
+    },
+    {
+      "key": "impulse",
+      "ar": "الانطلاقة بعد الثبات (≈20%)",
+      "std": "≥ 15% (المثالي 20%)",
+      "ok": true,
+      "detail": "+42.9% من 0.350 إلى 0.500",
+      "state": "ok"
+    },
+    {
+      "key": "resistance",
+      "ar": "اختبار مقاومة قريبة",
+      "std": "مقاومة ≤ 28% فوق الدعم",
+      "ok": false,
+      "detail": "أقرب مقاومة 0.424 (على 66.3% من الدعم 0.255) — توقف السعر عندها بفارق 17.9%",
+      "state": "pending"
+    },
+    {
+      "key": "pullback",
+      "ar": "العودة لاختبار الدعم الرئيسي",
+      "std": "ملامسة الدعم (تسامح 2%)",
+      "ok": false,
+      "detail": "لم تحدث موجة عائدة بعد",
+      "state": "pending"
+    },
+    {
+      "key": "sweep",
+      "ar": "سحب سيولة تحت الدعم ثم العودة فوقه (أو إعادة اختبار الدعم)",
+      "std": "كسر الدعم ≥ 1% ثم إغلاق فوقه",
+      "ok": false,
+      "detail": "لم يتحقق بعد",
+      "state": "pending"
+    },
+    {
+      "key": "reclaim",
+      "ar": "الاستقرار فوق الدعم بعد السحب",
+      "std": "≥ 1 إغلاق فوق الدعم +0.5%",
+      "ok": false,
+      "detail": "لا يوجد إغلاق استعادة بعد",
+      "state": "pending"
+    }
+  ],
+  "impulse_pct": 42.86,
+  "impulse_high": 0.5,
+  "impulse_date": "2026-12-04",
+  "resistance_level": 0.424,
+  "resistance_distance_pct": 66.27,
+  "resistance_date": "2026-12-01",
+  "pullback_type": null,
+  "pullback_low": null,
+  "pullback_date": null,
+  "sweep_low": null,
+  "sweep_depth_pct": null,
+  "sweep_date": null,
+  "reclaim_level": 0.2563,
+  "reclaim_sessions": 0,
+  "reclaim_date": null,
+  "support_level": 0.255,
+  "support_hold_ok": false,
+  "base_close": 0.35,
+  "lifecycle_sequence_ok": false,
+  "resistance_kind": "pivot",
+  "spark": [
+    9.66,
+    8.64,
+    8.36,
+    7.64,
+    8.34,
+    7.96,
+    7.28,
+    7.88,
+    8.3,
+    7.58,
+    6.72,
+    6.84,
+    6.8,
+    6.43,
+    6.3,
+    5.14,
+    4.98,
+    5.24,
+    4.62,
+    3.59,
+    3.7,
+    4.22,
+    4.21,
+    4.39,
+    3.74,
+    3.66,
+    3.33,
+    3.38,
+    3.16,
+    2.95,
+    2.875,
+    2.87,
+    2.851,
+    0.462,
+    0.35,
+    0.331,
+    0.32,
+    0.36,
+    0.35,
+    0.383
+  ],
+  "resistance_tested": false,
+  "resistance_stall_pct": 17.92,
+  "shares_out": 915189.0,
+  "float_shares": 530727.0,
+  "market_cap": 365160.0,
+  "avg_volume": 161896.0,
+  "insider_pct": 68.51,
+  "institutional_pct": 1.83,
+  "short_pct_float": 6.25,
+  "short_as_of": "1794528000",
+  "short_shares": 51790.0,
+  "days_to_cover": 0.63,
+  "short_change_pct": 309.6,
+  "short_volume_ratio": 0.407,
+  "short_source": "yahoo-finance+finra-regsho",
+  "catalysts": [
+    {
+      "symbol": "HCTI",
+      "date": "2026-12-01",
+      "type": "other",
+      "title": "Healthcare Triangle (OTCPK:HCTI) previsión de las acciones y estimaciones de analistas - Simply Wall St",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "rss:google",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNbUtxUkpYeFlwaGp0MUxkX2JNREhJOVJ6OWZ2SnVqV3hCSUNvekdxazdUcVRSUndxdjN1YWJwVmI5bm9SdW9ZNE5HSUdvbGVHdkc0aFZNR3YtWXBoZWtUazRmd28zcm9XeU5QVjFCVlpLWUt3Vm1ZcWZwXzJucl90alFTSVVxejJZ?oc=5"
+    },
+    {
+      "symbol": "HCTI",
+      "date": "2026-11-26",
+      "type": "other",
+      "title": "Healthcare Triangle Stock Plunges After Hours: What's Happening? - Benzinga",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "rss:google",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQOVZkbzFoZTA5SVpValQ2ZUw2MEEzUENtbEtjVDhuU18ycWJxNThfX1lYOXlfZEk2T1pPMVBpTl9zengwSk5sVi1YQ2p2MnVtMkVQTE4zLTlIbnJ0YnY4aE4wUGVYUXJ0UU9Bc1MydExIRS1mUXlra1U2ckY2eE9MSVEwLVA1ZmRkRWxiSllBWGs4OUFLLU9QWjNTdWtidm03X2F0NEUybGw1OGl6M2pMb19LSUp5NzZXYkE?oc=5"
+    },
+    {
+      "symbol": "HCTI",
+      "date": "2026-11-25",
+      "type": "other",
+      "title": "إفصاح SEC: 8-K — CURRENT REPORT",
+      "sentiment": "neutral",
+      "impact": "medium",
+      "source": "sec-edgar",
+      "url": "https://www.sec.gov/Archives/edgar/data/1839285/000121390026123975/ea0313550-8k_healthcare.htm"
+    },
+    {
+      "symbol": "HCTI",
+      "date": "2026-11-23",
+      "type": "other",
+      "title": "Healthcare Triangle Launches Digital Gut-Mind Program in $1.4 Billion Market; 70%+ of Pilot Users Signal Intent to Upgrade",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "rss:yahoo",
+      "url": "https://finance.yahoo.com/healthcare/articles/healthcare-triangle-launches-digital-gut-142000266.html?.tsrc=rss"
+    },
+    {
+      "symbol": "HCTI",
+      "date": "2026-11-13",
+      "type": "earnings",
+      "title": "إفصاح SEC: 10-Q — QUARTERLY REPORT",
+      "sentiment": "neutral",
+      "impact": "medium",
+      "source": "sec-edgar",
+      "url": "https://www.sec.gov/Archives/edgar/data/1839285/000121390026119847/ea0310042-10q_healthcare.htm"
+    },
+    {
+      "symbol": "HCTI",
+      "date": "2026-11-12",
+      "type": "other",
+      "title": "Healthcare Triangle Reports Third Quarter 2026 Results: Nine-Month Revenue Up 162% to $28.2 Million and Nine-Month Gross Margin Up 354%",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "rss:yahoo",
+      "url": "https://finance.yahoo.com/healthcare/articles/healthcare-triangle-reports-third-quarter-142500241.html?.tsrc=rss"
+    },
+    {
+      "symbol": "HCTI",
+      "date": "2026-11-12",
+      "type": "other",
+      "title": "Healthcare Triangle Reports Third Quarter 2026 Results: Nine-Month... - Quantisnow",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "rss:google",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQa1VEazU5eGF2ZndwWnBaa1p3djFhOXR5ai15WGJnR1pHcm80SDRwY2lCSjQwOHU1dTM3NGhEZHNONjBCYllZUTk2azBROUJqbjJMY1ZnYTV4bEpyX3VEY0NreGY3c05qbnpzRXdLSlRQRk9zR0hSTXh5OVd4VFlqbVQ1N3JHNXY5ai1SbWZoVUFCMVluWGhNM1YxWW1EbDBRem00T0haSm9HN1FUUkRSRDNYN05XVXRiZFVR?oc=5"
+    },
+    {
+      "symbol": "HCTI",
+      "date": "2026-11-02",
+      "type": "other",
+      "title": "Healthcare Triangle Expands into Indonesia; Identifying USD 45 Million Opportunity",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "rss:yahoo",
+      "url": "https://finance.yahoo.com/healthcare/articles/healthcare-triangle-expands-indonesia-identifying-141500611.html?.tsrc=rss"
+    },
+    {
+      "symbol": "HCTI",
+      "date": "2026-10-28",
+      "type": "other",
+      "title": "Healthcare Triangle Enacts Reverse Split Amid Nasdaq Review - The Globe and Mail",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "rss:google",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQUHdZUGM2MG94TEtpMllEQTJUTW9VellYWURObUlMUklfQ0tBLWNUSDhXLVdrZGhnM0JTSkN0eVA3ZVNzcXpiMlZjbU8tTFRkOHRrNENrNXVrZFp4VEQ3TkE3bVBobFNXZkthcEQ1V2RhQ2dyUnpXT0phNG5jaXlZN21maDZOQmJLR2t0RlFxVkFkaGZqNEtnSUVwZ0xDOVg0cTRFbFJWcnZOdDNRQ19pTUlsa1Z6TXZ5dUFFWXVFR0laRXB6RTcyLWM2RldvaXA4UUUxeFFKeV9KTWJ0c2Rn?oc=5"
+    },
+    {
+      "symbol": "HCTI",
+      "date": "2026-10-26",
+      "type": "other",
+      "title": "Healthcare Triangle Enters Neurotechnology AI Devices and Solutions for Southeast Asia",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "rss:yahoo",
+      "url": "https://finance.yahoo.com/healthcare/articles/healthcare-triangle-enters-neurotechnology-ai-110000375.html?.tsrc=rss"
+    },
+    {
+      "symbol": "HCTI",
+      "date": "2026-10-22",
+      "type": "other",
+      "title": "Three Months In, HCTI's Purpose Health Lands Multiple Wins as AI-Led Momentum Builds",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "rss:yahoo",
+      "url": "https://finance.yahoo.com/healthcare/articles/three-months-hctis-purpose-health-110000193.html?.tsrc=rss"
+    },
+    {
+      "symbol": "HCTI",
+      "date": "2026-10-22",
+      "type": "offering",
+      "title": "Healthcare Triangle, Inc. Announces 1-for-20 Reverse Stock Split as Part of Nasdaq Compliance Plan",
+      "sentiment": "negative",
+      "impact": "high",
+      "source": "rss:yahoo",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/healthcare-triangle-inc-announces-1-020000592.html?.tsrc=rss"
+    },
+    {
+      "symbol": "HCTI",
+      "date": "2026-10-22",
+      "type": "offering",
+      "title": "Healthcare Triangle To Carry Out 1-for-20 Reverse Stock Split On October 26th, 2026 - Moomoo",
+      "sentiment": "negative",
+      "impact": "high",
+      "source": "rss:google",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPYWVpNjMwMGdwSXhEa2FtRG9nYTVBbldhVDJZVUYzRUdnSm1kQ2hybjlBZFQ3RTlmS0VpSnMyQXNCQ0IwMGVteGdtOEY1X0dzc01RT2toVmZFUEhGVXJEeW82eWppMGpjV3UyMHg0T1p3VnZTTWg2WHVWVEJQcVdZQklnWnNRWFM1QUQ0Y3d5aklFTjlCM1ZPUUxsSmVrdXFn?oc=5"
+    },
+    {
+      "symbol": "HCTI",
+      "date": "2026-10-22",
+      "type": "other",
+      "title": "What Is Behind the Drops in Super League (NASDAQ:SLE), Nexpu (NASDAQ:DPU), WF Holding (NASDAQ:WFF) and Healthcare Triangle (NASDAQ:HCTI)? - kalkine.ca",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "rss:google",
+      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQaDExdHNCYWhuY3B0cmN1M25MNmhWX3E1TVBqWURSUFVhMlhVdzNqcktqZ2haalg2OUpPUnJZOFB4eHNNZkNhOUZPUk9IRHRGVGtENTJaajFGYXRzRHByNFBNck9UMGd4bTRmWDY5MmIwQWYwZU4yVzc2WDNnR0k2bDJTZXc4dVoydzROWEtOS0JCUG85ZGRrdl9HR0I1UEtVSDdBYTg2c1dNcGZ3T1VWT1pMN29TQi02cHJKUkJ1ZVdERzMzZ2RiRm5SelkxZS1VVTdCejd4OWVGUkd1bWExWE10TXJGRDNpLWNoU3JDNzA?oc=5"
+    },
+    {
+      "symbol": "HCTI",
+      "date": "2026-10-21",
+      "type": "offering",
+      "title": "Healthcare Triangle: Expects Reverse Stock Split to Increase Share Price >HCTI - Moomoo",
+      "sentiment": "negative",
+      "impact": "high",
+      "source": "rss:google",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQdmI4MG9lTEp1YUhHX3RSdUFuX2swNlQ0UzB1UEFOVG5NMWV1Z1hnQlBwaHJwb3hkS0wtYkJGTE5lbU1VNnRKVExMQmVXS3ZZcHlCNTJrZnExTVRCUnRlOG1EN0xURGNKLU54eHJDSXZKb1dFTGVCSTJ3cUZ0bEZ1NWVycUpLbXJHTVp3OHZiazF0T0hGQVAtNTRGd3dqLXJhMUhxZDJyTzRxY1JkODNjeVpMY1VJZw?oc=5"
+    },
+    {
+      "symbol": "HCTI",
+      "date": "2026-10-21",
+      "type": "other",
+      "title": "Healthcare Triangle, Inc. (HCTI) Sets 1-for-20 Reverse Split to Aid Nasdaq Compliance - TradingView",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "rss:google",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNdE0yVXZuQldwa3lDdWdJMlBSSnI3amNrQnA0MWhfOTdWSENVaXkyUVRjNUV5dWRDMUp2dW8td1llTjlVeWdBM0FSNUlyaGJwT1RTZ29IRGRBWE5ZdkRNYVBBUXFGbXRNcThTcVdnQ0Q2MENfcERrM1JiTlhoR1pvYldoSGN1MWFpZmVoU1RCT2JDQzlHeHQyT3BwQ0dBZXV2NlZJYzV1dldvZkVGcFZyemRsSTZmTWNtX3B3dlVVQlhXR3QwanVfWDNQbkZmTnBocHE0aVA5dHdBSUU?oc=5"
+    },
+    {
+      "symbol": "HCTI",
+      "date": "2026-10-20",
+      "type": "contract",
+      "title": "HCTI Expands AI Business with 6 New Contracts, Targeting approx. $4.65M in Annual Run Rate Revenue",
+      "sentiment": "positive",
+      "impact": "medium",
+      "source": "rss:yahoo",
+      "url": "https://finance.yahoo.com/technology/ai/articles/hcti-expands-ai-business-6-132000982.html?.tsrc=rss"
+    },
+    {
+      "symbol": "HCTI",
+      "date": "2026-10-13",
+      "type": "other",
+      "title": "إفصاح SEC: DEF 14A — DEFINITIVE PROXY STATEMENT",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "sec-edgar",
+      "url": "https://www.sec.gov/Archives/edgar/data/1839285/000121390026109104/ea0308415-def14a_healthcare.htm"
+    },
+    {
+      "symbol": "HCTI",
+      "date": "2026-10-02",
+      "type": "offering",
+      "title": "Healthcare Triangle Received Notice of Delisting - TradingView",
+      "sentiment": "negative",
+      "impact": "high",
+      "source": "rss:google",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPVW5JUldHWUlZOEgwSWJ3MWFNUjNSSWFDczBVM0dnUUJ3U2g0dTI3X3F2OVBGQ0w3endLVjhwR3dkNmE5TE1WUGs0Vmo5T0hwQS10WXg0c1FXX3pQMHZZODVkbWg4XzNEa21ONV9YbllfUXJ6Mk1SREpFaWoyRkszcEtwYWZtaFFhdlB5eWFoLWxrTlY1VFhvQWZPMDNYWHJYRzBHekpVMHRpNUxiNVFN?oc=5"
+    },
+    {
+      "symbol": "HCTI",
+      "date": "2026-10-02",
+      "type": "other",
+      "title": "إفصاح SEC: PRE 14A — PRELIMINARY PROXY STATEMENT",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "sec-edgar",
+      "url": "https://www.sec.gov/Archives/edgar/data/1839285/000121390026106534/ea0307479-pre14a_healthcare.htm"
+    },
+    {
+      "symbol": "HCTI",
+      "date": "2026-09-30",
+      "type": "other",
+      "title": "Healthcare Triangle, Inc Signs MOU to Bring AI-Enabled Humanoid Nursing Robots to Hospitals in North America",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "rss:yahoo",
+      "url": "https://finance.yahoo.com/healthcare/articles/healthcare-triangle-inc-signs-mou-180000923.html?.tsrc=rss"
+    },
+    {
+      "symbol": "HCTI",
+      "date": "2026-09-30",
+      "type": "other",
+      "title": "Hospitals may test humanoid robots for toileting care - Stock Titan",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "rss:google",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQaEgyemtiOHF2WFR5dlc4aWh5XzFhX0FjYVE0cGZTa3dPY2Q5RDBUSUdXMklScnpLdnN2Z3FBd2tzc3NUMVFKeElpbWY0Q3JNSHVnWjg4RC1wXzJiSno2bnhSQWRoejBNMnl1cmdiUEtIVGJMNFNnUEJHZnhidlFYQlRlS014ZGlGX0xTSmNLZWppREhHQ1g3THZsSjFxajFvd2hVZUYxNWpGYTZvakFRZVFocmMwM3hk?oc=5"
+    },
+    {
+      "symbol": "HCTI",
+      "date": "2026-09-30",
+      "type": "other",
+      "title": "إفصاح SEC: EFFECT",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "sec-edgar",
+      "url": "https://www.sec.gov/Archives/edgar/data/1839285/999999999526003111/xslEFFECTX01/primary_doc.xml"
+    },
+    {
+      "symbol": "HCTI",
+      "date": "2026-09-25",
+      "type": "other",
+      "title": "إفصاح SEC: POS AM — POST-EFFECTIVE AMENDMENT NO. 1 TO FORM S-1",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "sec-edgar",
+      "url": "https://www.sec.gov/Archives/edgar/data/1839285/000121390026103624/ea0306407-posam1_healthcare.htm"
+    },
+    {
+      "symbol": "HCTI",
+      "date": "2026-09-23",
+      "type": "other",
+      "title": "Healthcare Triangle Signs LOI for Proposed Roboticom Acquisition in $30 Million Deal",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "yahoo-finance",
+      "url": "https://investorshub.advfn.com/market-news/article/36805/healthcare-triangle-signs-loi-for-proposed-roboticom-acquisition-in-30-million-deal"
+    },
+    {
+      "symbol": "HCTI",
+      "date": "2026-09-23",
+      "type": "other",
+      "title": "Healthcare Triangle Signs Letter of Intent to Pursue the Proposed Acquisition of Roboticom's Cutting-Edge Industrial Precision Robotics Automation Business",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "rss:yahoo",
+      "url": "https://finance.yahoo.com/healthcare/articles/healthcare-triangle-signs-letter-intent-131700071.html?.tsrc=rss"
+    },
+    {
+      "symbol": "HCTI",
+      "date": "2026-09-17",
+      "type": "other",
+      "title": "Healthcare Triangle (Nasdaq: HCTI) Joins Kanzun-ARCB Growth Fund to Build Malaysia-to-US Corridor for AI and Healthcare Companies",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "rss:yahoo",
+      "url": "https://finance.yahoo.com/healthcare/articles/healthcare-triangle-nasdaq-hcti-joins-194500258.html?.tsrc=rss"
+    },
+    {
+      "symbol": "HCTI",
+      "date": "2026-09-03",
+      "type": "earnings",
+      "title": "Healthcare Triangle, Inc. to Distribute Minority Interest of Teyame AI Holdings Inc. Common Shares in Stock Dividend Distribution to HCTI Shareholders, In Connection with its Planned Direct Listing. - Yahoo Finance",
+      "sentiment": "positive",
+      "impact": "medium",
+      "source": "rss:google",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPYkREWHZrM3FjMTlRYkNQX24tN3lvbzlEMklNSzREZXBJeVNtWU9xNm1nWnZ4SXpubkNldkxhc01XUU9JaWItNTNtVUJrV1Jqd1U4Q3hZZ0ZyaEF5dWVfZ3lLUnFzelZJeDkwbmo3dVloczJqeVZTMXc4UWlKQlpYMW1vdWRZUktKUXZFMkRyQlE3Yk0wd2tnVTkxREhZbGxYSWxsT1d5OA?oc=5"
+    },
+    {
+      "symbol": "HCTI",
+      "date": "2026-08-06",
+      "type": "other",
+      "title": "HCTI's Teyame Delivers a Full Year of Client Revenue in Six Months; €2 Million in Target - Yahoo! Finance Canada",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "rss:google",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPNVVidS1IakZRaVZWekxHUHBJX012cVZNSElha0FOckxUNzdTRTlndmpuUjhRTE96Q0lhYnNHakdzaXVxUlFtLVlQQkNwMjVMaUZEck9FWlJhM1FZRUI2N0FUT205SzdBSG1GVU9kdk4wTkhlX09RaVFBQ19GNjJwWkFBQllPVTNhcXc?oc=5"
+    },
+    {
+      "symbol": "HCTI",
+      "date": "2026-07-16",
+      "type": "offering",
+      "title": "إفصاح SEC: 424B3 — PROSPECTUS",
+      "sentiment": "negative",
+      "impact": "high",
+      "source": "sec-edgar",
+      "url": "https://www.sec.gov/Archives/edgar/data/1839285/000121390026078700/ea0298207-424b3_healthcare.htm"
+    },
+    {
+      "symbol": "HCTI",
+      "date": "2026-07-10",
+      "type": "offering",
+      "title": "إفصاح SEC: S-1 — REGISTRATION STATEMENT",
+      "sentiment": "negative",
+      "impact": "high",
+      "source": "sec-edgar",
+      "url": "https://www.sec.gov/Archives/edgar/data/1839285/000121390026077268/ea0297552-s1_healthcare.htm"
+    },
+    {
+      "symbol": "HCTI",
+      "date": "2026-07-09",
+      "type": "other",
+      "title": "إفصاح SEC: RW — WITHDRAWAL REQUEST",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "sec-edgar",
+      "url": "https://www.sec.gov/Archives/edgar/data/1839285/000121390026076690/ea0297572-rw_health.htm"
+    },
+    {
+      "symbol": "HCTI",
+      "date": "2026-07-06",
+      "type": "offering",
+      "title": "إفصاح SEC: S-3 — REGISTRATION STATEMENT",
+      "sentiment": "negative",
+      "impact": "high",
+      "source": "sec-edgar",
+      "url": "https://www.sec.gov/Archives/edgar/data/1839285/000121390026075601/ea0297056-s3_healthcare.htm"
+    },
+    {
+      "symbol": "HCTI",
+      "date": "2026-06-16",
+      "type": "other",
+      "title": "إفصاح SEC: D",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "sec-edgar",
+      "url": "https://www.sec.gov/Archives/edgar/data/1839285/000121390026069005/xslFormDX01/primary_doc.xml"
+    },
+    {
+      "symbol": "HCTI",
+      "date": "2026-04-16",
+      "type": "other",
+      "title": "إفصاح SEC: 10-K/A — AMENDMENT NO. 1 TO FORM 10-K",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "sec-edgar",
+      "url": "https://www.sec.gov/Archives/edgar/data/1839285/000121390026044671/ea0286705-10ka1_healthcare.htm"
+    },
+    {
+      "symbol": "HCTI",
+      "date": "2026-04-15",
+      "type": "earnings",
+      "title": "إفصاح SEC: 10-K — ANNUAL REPORT",
+      "sentiment": "neutral",
+      "impact": "medium",
+      "source": "sec-edgar",
+      "url": "https://www.sec.gov/Archives/edgar/data/1839285/000121390026044078/ea0284191-10k_healthcare.htm"
+    },
+    {
+      "symbol": "HCTI",
+      "date": "2026-04-07",
+      "type": "other",
+      "title": "إفصاح SEC: 8-K/A — AMENDMENT NO. 1 TO FORM 8-K",
+      "sentiment": "neutral",
+      "impact": "medium",
+      "source": "sec-edgar",
+      "url": "https://www.sec.gov/Archives/edgar/data/1839285/000121390026041119/ea0285446-8ka1_healthcare.htm"
+    },
+    {
+      "symbol": "HCTI",
+      "date": "2026-03-31",
+      "type": "other",
+      "title": "إفصاح SEC: NT 10-K — NOTIFICATION OF LATE FILING",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "sec-edgar",
+      "url": "https://www.sec.gov/Archives/edgar/data/1839285/000121390026037659/ea0284426-nt10k_healthcare.htm"
+    },
+    {
+      "symbol": "HCTI",
+      "date": "2026-03-31",
+      "type": "offering",
+      "title": "إفصاح SEC: 424B5 — PROSPECTUS SUPPLEMENT",
+      "sentiment": "negative",
+      "impact": "high",
+      "source": "sec-edgar",
+      "url": "https://www.sec.gov/Archives/edgar/data/1839285/000121390026037401/ea0284441-424b5_health.htm"
+    },
+    {
+      "symbol": "HCTI",
+      "date": "2026-03-05",
+      "type": "other",
+      "title": "إفصاح SEC: SCHEDULE 13G/A",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "sec-edgar",
+      "url": "https://www.sec.gov/Archives/edgar/data/1839285/000149315226008997/xslSCHEDULE_13G_X01/primary_doc.xml"
+    }
+  ],
+  "dilution": [
+    {
+      "symbol": "HCTI",
+      "kind": "news-offering",
+      "date": "2026-10-22",
+      "title": "Healthcare Triangle, Inc. Announces 1-for-20 Reverse Stock Split as Part of Nasdaq Compliance Plan",
+      "severity": "high",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/healthcare-triangle-inc-announces-1-020000592.html?.tsrc=rss",
+      "source": "rss:yahoo"
+    },
+    {
+      "symbol": "HCTI",
+      "kind": "news-offering",
+      "date": "2026-10-22",
+      "title": "Healthcare Triangle To Carry Out 1-for-20 Reverse Stock Split On October 26th, 2026 - Moomoo",
+      "severity": "high",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPYWVpNjMwMGdwSXhEa2FtRG9nYTVBbldhVDJZVUYzRUdnSm1kQ2hybjlBZFQ3RTlmS0VpSnMyQXNCQ0IwMGVteGdtOEY1X0dzc01RT2toVmZFUEhGVXJEeW82eWppMGpjV3UyMHg0T1p3VnZTTWg2WHVWVEJQcVdZQklnWnNRWFM1QUQ0Y3d5aklFTjlCM1ZPUUxsSmVrdXFn?oc=5",
+      "source": "rss:google"
+    },
+    {
+      "symbol": "HCTI",
+      "kind": "news-offering",
+      "date": "2026-10-21",
+      "title": "Healthcare Triangle: Expects Reverse Stock Split to Increase Share Price >HCTI - Moomoo",
+      "severity": "high",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQdmI4MG9lTEp1YUhHX3RSdUFuX2swNlQ0UzB1UEFOVG5NMWV1Z1hnQlBwaHJwb3hkS0wtYkJGTE5lbU1VNnRKVExMQmVXS3ZZcHlCNTJrZnExTVRCUnRlOG1EN0xURGNKLU54eHJDSXZKb1dFTGVCSTJ3cUZ0bEZ1NWVycUpLbXJHTVp3OHZiazF0T0hGQVAtNTRGd3dqLXJhMUhxZDJyTzRxY1JkODNjeVpMY1VJZw?oc=5",
+      "source": "rss:google"
+    },
+    {
+      "symbol": "HCTI",
+      "kind": "news-offering",
+      "date": "2026-10-02",
+      "title": "Healthcare Triangle Received Notice of Delisting - TradingView",
+      "severity": "high",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPVW5JUldHWUlZOEgwSWJ3MWFNUjNSSWFDczBVM0dnUUJ3U2g0dTI3X3F2OVBGQ0w3endLVjhwR3dkNmE5TE1WUGs0Vmo5T0hwQS10WXg0c1FXX3pQMHZZODVkbWg4XzNEa21ONV9YbllfUXJ6Mk1SREpFaWoyRkszcEtwYWZtaFFhdlB5eWFoLWxrTlY1VFhvQWZPMDNYWHJYRzBHekpVMHRpNUxiNVFN?oc=5",
+      "source": "rss:google"
+    },
+    {
+      "symbol": "HCTI",
+      "kind": "effectiveness",
+      "date": "2026-09-30",
+      "title": "إفصاح EFFECT",
+      "severity": "medium",
+      "url": "https://www.sec.gov/Archives/edgar/data/1839285/999999999526003111/xslEFFECTX01/primary_doc.xml",
+      "source": "sec-edgar"
+    },
+    {
+      "symbol": "HCTI",
+      "kind": "8-K",
+      "date": "2026-09-25",
+      "title": "8-K بند 1.01,9.01 — اتفاقية/إصدار أسهم",
+      "severity": "medium",
+      "url": "https://www.sec.gov/Archives/edgar/data/1839285/000121390026103604/ea0306547-8k_healthcare.htm",
+      "source": "sec-edgar"
+    },
+    {
+      "symbol": "HCTI",
+      "kind": "8-K",
+      "date": "2026-07-29",
+      "title": "8-K بند 3.02,7.01,9.01 — اتفاقية/إصدار أسهم",
+      "severity": "medium",
+      "url": "https://www.sec.gov/Archives/edgar/data/1839285/000121390026082514/ea0299551-8k_healthcare.htm",
+      "source": "sec-edgar"
+    },
+    {
+      "symbol": "HCTI",
+      "kind": "424B3",
+      "date": "2026-07-16",
+      "title": "إفصاح 424B3 — PROSPECTUS",
+      "severity": "medium",
+      "url": "https://www.sec.gov/Archives/edgar/data/1839285/000121390026078700/ea0298207-424b3_healthcare.htm",
+      "source": "sec-edgar"
+    },
+    {
+      "symbol": "HCTI",
+      "kind": "S-1",
+      "date": "2026-07-10",
+      "title": "إفصاح S-1 — REGISTRATION STATEMENT",
+      "severity": "medium",
+      "url": "https://www.sec.gov/Archives/edgar/data/1839285/000121390026077268/ea0297552-s1_healthcare.htm",
+      "source": "sec-edgar"
+    },
+    {
+      "symbol": "HCTI",
+      "kind": "S-3",
+      "date": "2026-07-06",
+      "title": "إفصاح S-3 — REGISTRATION STATEMENT",
+      "severity": "medium",
+      "url": "https://www.sec.gov/Archives/edgar/data/1839285/000121390026075601/ea0297056-s3_healthcare.htm",
+      "source": "sec-edgar"
+    },
+    {
+      "symbol": "HCTI",
+      "kind": "8-K",
+      "date": "2026-06-26",
+      "title": "8-K بند 1.01,3.02,5.03,9.01 — اتفاقية/إصدار أسهم",
+      "severity": "medium",
+      "url": "https://www.sec.gov/Archives/edgar/data/1839285/000121390026072674/ea0296054-8k_healthcare.htm",
+      "source": "sec-edgar"
+    },
+    {
+      "symbol": "HCTI",
+      "kind": "8-K",
+      "date": "2026-06-15",
+      "title": "8-K بند 1.01,2.03,3.02,7.01,9.01 — اتفاقية/إصدار أسهم",
+      "severity": "medium",
+      "url": "https://www.sec.gov/Archives/edgar/data/1839285/000121390026068871/ea0294780-8k_healthcare.htm",
+      "source": "sec-edgar"
+    },
+    {
+      "symbol": "HCTI",
+      "kind": "delay",
+      "date": "2026-03-31",
+      "title": "تأخير في تقديم NT 10-K (مخاطر امتثال)",
+      "severity": "high",
+      "url": "https://www.sec.gov/Archives/edgar/data/1839285/000121390026037659/ea0284426-nt10k_healthcare.htm",
+      "source": "sec-edgar"
+    },
+    {
+      "symbol": "HCTI",
+      "kind": "424B5",
+      "date": "2026-03-31",
+      "title": "إفصاح 424B5 — PROSPECTUS SUPPLEMENT",
+      "severity": "high",
+      "url": "https://www.sec.gov/Archives/edgar/data/1839285/000121390026037401/ea0284441-424b5_health.htm",
+      "source": "sec-edgar"
+    },
+    {
+      "symbol": "HCTI",
+      "kind": "8-K",
+      "date": "2026-02-27",
+      "title": "8-K بند 1.01,7.01,9.01 — اتفاقية/إصدار أسهم",
+      "severity": "medium",
+      "url": "https://www.sec.gov/Archives/edgar/data/1839285/000121390026021740/ea0279059-8k_healthcare.htm",
+      "source": "sec-edgar"
+    },
+    {
+      "symbol": "HCTI",
+      "kind": "offering",
+      "date": "2026-02-07",
+      "title": "Healthcare Triangle announces 1-for-60 reverse stock split",
+      "severity": "high",
+      "url": "https://finance.yahoo.com/news/healthcare-triangle-announces-1-60-152525117.html",
+      "source": "yahoo-finance"
+    },
+    {
+      "symbol": "HCTI",
+      "kind": "news-offering",
+      "date": "2026-02-06",
+      "title": "Healthcare Triangle, Inc. Announces 1-for-60 Reverse Stock Split as Part of Nasdaq Compliance Plan - Quantisnow",
+      "severity": "high",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZTVGVkNRMjBHc1AyYXRSSWN6OFI2WW9tTE5LNjFhYVBLTWlCa1dnREc5SlFBTURsNDJiYVJEekczUk5vM2thbGJOT1dJbUN1NXlNS2FTdnFFVFdrZ1Y1RHNVODByWHMxNE1GcEp2TGtWUUk0N2R6VV9ubDl2S29Ka1BKWmExcXd1dzdHTFdnODBYY016UGFHXzFMak1qUkVLRTc0LW5ZUklpOEltLVFDVlZzOA?oc=5",
+      "source": "rss:google"
+    },
+    {
+      "symbol": "HCTI",
+      "kind": "8-K",
+      "date": "2026-01-28",
+      "title": "8-K بند 1.01,2.01,3.02,7.01,9.01 — اتفاقية/إصدار أسهم",
+      "severity": "medium",
+      "url": "https://www.sec.gov/Archives/edgar/data/1839285/000121390026008594/ea0274373-8k_healthcare.htm",
+      "source": "sec-edgar"
+    },
+    {
+      "symbol": "HCTI",
+      "kind": "8-K",
+      "date": "2025-11-21",
+      "title": "8-K بند 1.01,2.03,3.02,9.01 — اتفاقية/إصدار أسهم",
+      "severity": "medium",
+      "url": "https://www.sec.gov/Archives/edgar/data/1839285/000121390025113672/ea0266767-8k_healthcare.htm",
+      "source": "sec-edgar"
+    },
+    {
+      "symbol": "HCTI",
+      "kind": "S-3",
+      "date": "2025-11-19",
+      "title": "إفصاح S-3/A — AMENDMENT NO. 1 TO FORM S-3",
+      "severity": "medium",
+      "url": "https://www.sec.gov/Archives/edgar/data/1839285/000121390025112651/ea0266386-s3a1_healthcare.htm",
+      "source": "sec-edgar"
+    },
+    {
+      "symbol": "HCTI",
+      "kind": "8-K",
+      "date": "2025-10-08",
+      "title": "8-K بند 1.01,3.02,3.03,8.01,9.01 — اتفاقية/إصدار أسهم",
+      "severity": "medium",
+      "url": "https://www.sec.gov/Archives/edgar/data/1839285/000121390025097464/ea0260718-8k_healthcare.htm",
+      "source": "sec-edgar"
+    },
+    {
+      "symbol": "HCTI",
+      "kind": "8-K",
+      "date": "2025-06-23",
+      "title": "8-K بند 1.01,2.01,2.03,3.02,7.01,9.01 — اتفاقية/إصدار أسهم",
+      "severity": "medium",
+      "url": "https://www.sec.gov/Archives/edgar/data/1839285/000121390025056774/ea0246603-8k_healthcare.htm",
+      "source": "sec-edgar"
+    },
+    {
+      "symbol": "HCTI",
+      "kind": "delay",
+      "date": "2025-05-09",
+      "title": "تأخير في تقديم NT 10-Q (مخاطر امتثال)",
+      "severity": "high",
+      "url": "https://www.sec.gov/Archives/edgar/data/1839285/000121390025041453/ea0241564-nt10q_healthcare.htm",
+      "source": "sec-edgar"
+    },
+    {
+      "symbol": "HCTI",
+      "kind": "S-1",
+      "date": "2025-05-09",
+      "title": "إفصاح S-1/A — AMENDMENT NO. 2 TO FORM S-1",
+      "severity": "medium",
+      "url": "https://www.sec.gov/Archives/edgar/data/1839285/000121390025041190/ea0241468-s1a2_health.htm",
+      "source": "sec-edgar"
+    },
+    {
+      "symbol": "HCTI",
+      "kind": "S-1",
+      "date": "2025-04-22",
+      "title": "إفصاح S-1/A — AMENDMENT NO. 1 TO FORM S-1",
+      "severity": "medium",
+      "url": "https://www.sec.gov/Archives/edgar/data/1839285/000121390025034248/ea0238906-s1a1_health.htm",
+      "source": "sec-edgar"
+    }
+  ],
+  "risk_flags": [
+    "سيولة منخفضة — تنبيه فقط وليس شرط استبعاد"
+  ],
+  "positive_news": [
+    {
+      "symbol": "HCTI",
+      "date": "2026-10-20",
+      "type": "contract",
+      "title": "HCTI Expands AI Business with 6 New Contracts, Targeting approx. $4.65M in Annual Run Rate Revenue",
+      "sentiment": "positive",
+      "impact": "medium",
+      "source": "rss:yahoo",
+      "url": "https://finance.yahoo.com/technology/ai/articles/hcti-expands-ai-business-6-132000982.html?.tsrc=rss"
+    },
+    {
+      "symbol": "HCTI",
+      "date": "2026-09-03",
+      "type": "earnings",
+      "title": "Healthcare Triangle, Inc. to Distribute Minority Interest of Teyame AI Holdings Inc. Common Shares in Stock Dividend Distribution to HCTI Shareholders, In Connection with its Planned Direct Listing. - Yahoo Finance",
+      "sentiment": "positive",
+      "impact": "medium",
+      "source": "rss:google",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPYkREWHZrM3FjMTlRYkNQX24tN3lvbzlEMklNSzREZXBJeVNtWU9xNm1nWnZ4SXpubkNldkxhc01XUU9JaWItNTNtVUJrV1Jqd1U4Q3hZZ0ZyaEF5dWVfZ3lLUnFzelZJeDkwbmo3dVloczJqeVZTMXc4UWlKQlpYMW1vdWRZUktKUXZFMkRyQlE3Yk0wd2tnVTkxREhZbGxYSWxsT1d5OA?oc=5"
+    }
+  ],
+  "negative_news": [
+    {
+      "symbol": "HCTI",
+      "date": "2026-10-22",
+      "type": "offering",
+      "title": "Healthcare Triangle, Inc. Announces 1-for-20 Reverse Stock Split as Part of Nasdaq Compliance Plan",
+      "sentiment": "negative",
+      "impact": "high",
+      "source": "rss:yahoo",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/healthcare-triangle-inc-announces-1-020000592.html?.tsrc=rss"
+    },
+    {
+      "symbol": "HCTI",
+      "date": "2026-10-22",
+      "type": "offering",
+      "title": "Healthcare Triangle To Carry Out 1-for-20 Reverse Stock Split On October 26th, 2026 - Moomoo",
+      "sentiment": "negative",
+      "impact": "high",
+      "source": "rss:google",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPYWVpNjMwMGdwSXhEa2FtRG9nYTVBbldhVDJZVUYzRUdnSm1kQ2hybjlBZFQ3RTlmS0VpSnMyQXNCQ0IwMGVteGdtOEY1X0dzc01RT2toVmZFUEhGVXJEeW82eWppMGpjV3UyMHg0T1p3VnZTTWg2WHVWVEJQcVdZQklnWnNRWFM1QUQ0Y3d5aklFTjlCM1ZPUUxsSmVrdXFn?oc=5"
+    },
+    {
+      "symbol": "HCTI",
+      "date": "2026-10-21",
+      "type": "offering",
+      "title": "Healthcare Triangle: Expects Reverse Stock Split to Increase Share Price >HCTI - Moomoo",
+      "sentiment": "negative",
+      "impact": "high",
+      "source": "rss:google",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQdmI4MG9lTEp1YUhHX3RSdUFuX2swNlQ0UzB1UEFOVG5NMWV1Z1hnQlBwaHJwb3hkS0wtYkJGTE5lbU1VNnRKVExMQmVXS3ZZcHlCNTJrZnExTVRCUnRlOG1EN0xURGNKLU54eHJDSXZKb1dFTGVCSTJ3cUZ0bEZ1NWVycUpLbXJHTVp3OHZiazF0T0hGQVAtNTRGd3dqLXJhMUhxZDJyTzRxY1JkODNjeVpMY1VJZw?oc=5"
+    },
+    {
+      "symbol": "HCTI",
+      "date": "2026-10-02",
+      "type": "offering",
+      "title": "Healthcare Triangle Received Notice of Delisting - TradingView",
+      "sentiment": "negative",
+      "impact": "high",
+      "source": "rss:google",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPVW5JUldHWUlZOEgwSWJ3MWFNUjNSSWFDczBVM0dnUUJ3U2g0dTI3X3F2OVBGQ0w3endLVjhwR3dkNmE5TE1WUGs0Vmo5T0hwQS10WXg0c1FXX3pQMHZZODVkbWg4XzNEa21ONV9YbllfUXJ6Mk1SREpFaWoyRkszcEtwYWZtaFFhdlB5eWFoLWxrTlY1VFhvQWZPMDNYWHJYRzBHekpVMHRpNUxiNVFN?oc=5"
+    },
+    {
+      "symbol": "HCTI",
+      "date": "2026-07-16",
+      "type": "offering",
+      "title": "إفصاح SEC: 424B3 — PROSPECTUS",
+      "sentiment": "negative",
+      "impact": "high",
+      "source": "sec-edgar",
+      "url": "https://www.sec.gov/Archives/edgar/data/1839285/000121390026078700/ea0298207-424b3_healthcare.htm"
+    },
+    {
+      "symbol": "HCTI",
+      "date": "2026-07-10",
+      "type": "offering",
+      "title": "إفصاح SEC: S-1 — REGISTRATION STATEMENT",
+      "sentiment": "negative",
+      "impact": "high",
+      "source": "sec-edgar",
+      "url": "https://www.sec.gov/Archives/edgar/data/1839285/000121390026077268/ea0297552-s1_healthcare.htm"
+    },
+    {
+      "symbol": "HCTI",
+      "date": "2026-07-06",
+      "type": "offering",
+      "title": "إفصاح SEC: S-3 — REGISTRATION STATEMENT",
+      "sentiment": "negative",
+      "impact": "high",
+      "source": "sec-edgar",
+      "url": "https://www.sec.gov/Archives/edgar/data/1839285/000121390026075601/ea0297056-s3_healthcare.htm"
+    },
+    {
+      "symbol": "HCTI",
+      "date": "2026-03-31",
+      "type": "offering",
+      "title": "إفصاح SEC: 424B5 — PROSPECTUS SUPPLEMENT",
+      "sentiment": "negative",
+      "impact": "high",
+      "source": "sec-edgar",
+      "url": "https://www.sec.gov/Archives/edgar/data/1839285/000121390026037401/ea0284441-424b5_health.htm"
+    }
+  ],
+  "phase": 7,
+  "display_phase": 7,
+  "phase_key": "REJECTED",
+  "phase_ar": "مستبعد",
+  "eligible": false,
+  "watchlist": false,
+  "gam_candidate": false,
+  "gam_reasons": [],
+  "gam_rsi_scope": "current_scan_price_series",
+  "rejection_codes": [
+    "price",
+    "short_shares"
+  ],
+  "rejections": [
+    "سعر الإقفال 0.383$ خارج نطاق الاستراتيجية (1.0$ - 5.0$)",
+    "الأسهم المكشوفة 51,790 ليست أقل من 20,000"
+  ],
+  "core_filters": [
+    {
+      "key": "price",
+      "label_ar": "السعر ضمن نطاق البيني",
+      "rule_ar": "1$ ≤ آخر إغلاق ≤ 5$ (الحدان مشمولان)",
+      "value": 0.383,
+      "display": "0.3830$",
+      "ok": false,
+      "data_available": true,
+      "reason": "سعر الإقفال 0.383$ خارج نطاق الاستراتيجية (1.0$ - 5.0$)"
+    },
+    {
+      "key": "reverse_split",
+      "label_ar": "تقسيم عكسي منفّذ حديثاً",
+      "rule_ar": "تقسيم عكسي منفّذ خلال ≤ 60 يوماً وبعامل > 1",
+      "value": 40,
+      "display": "1-for-20 · 2026-10-26 · عمر 40 يوم",
+      "ok": true,
+      "data_available": true,
+      "reason": ""
+    },
+    {
+      "key": "decline",
+      "label_ar": "هبوط كافٍ من قمة ما بعد التقسيم",
+      "rule_ar": "هبوط ≥ 30% من أعلى قمة بعد التقسيم",
+      "value": -96.568,
+      "display": "96.57% من قمة ما بعد التقسيم · القمة 7.4300$",
+      "ok": true,
+      "data_available": true,
+      "reason": ""
+    },
+    {
+      "key": "rsi",
+      "label_ar": "تشبع بيعي أثناء تكوّن القاع",
+      "rule_ar": "RSI(14) < 30 أثناء تكوّن القاع",
+      "value": 15.3135,
+      "display": "أدنى RSI 15.31 (2026-11-27)",
+      "ok": true,
+      "data_available": true,
+      "reason": ""
+    },
+    {
+      "key": "short_shares",
+      "label_ar": "انخفاض الأسهم المكشوفة",
+      "rule_ar": "عدد الأسهم المكشوفة < 20,000 سهم (حصرياً)",
+      "value": 51790.0,
+      "display": "51,790 سهم",
+      "ok": false,
+      "data_available": true,
+      "reason": "الأسهم المكشوفة 51,790 ليست أقل من 20,000"
+    }
+  ],
+  "notes": [
+    "حدث تاريخي متجاهَل: تقسيم عكسي عمره 298 يوماً (1-for-60) — خارج نافذة 60 يوماً المطلوبة",
+    "حدث تاريخي متجاهَل: تقسيم عكسي عمره 491 يوماً (1-for-249) — خارج نافذة 60 يوماً المطلوبة",
+    "حدث تاريخي متجاهَل: تقسيم عكسي عمره 1289 يوماً (1-for-10) — خارج نافذة 60 يوماً المطلوبة",
+    "الثبات على القاع جلسة واحدة — لم يكتمل شرط 3 جلسات بعد (مرحلة تكوّن القاعدة)",
+    "مستبعد من قائمة الفرص — راجع أسباب الاستبعاد"
+  ],
+  "score": 25.0,
+  "grade": "D",
+  "breakdown": [
+    {
+      "key": "volume",
+      "ar": "جفاف الحجم",
+      "score": 100.0,
+      "weight": 25,
+      "detail": "أدنى جفاف مستخدم (3 جلسات / 20 سابقة): 0.10 · قاعدة القاع: 0.96",
+      "points": 25.0
+    },
+    {
+      "key": "patterns",
+      "ar": "النماذج الفنية البديلة",
+      "score": 0.0,
+      "weight": 35,
+      "detail": "لا نموذج مؤكد/متكوّن — صفر نقاط؛ لا استبعاد",
+      "points": 0.0
+    },
+    {
+      "key": "support",
+      "ar": "اختبار الدعم وسحب السيولة",
+      "score": 0,
+      "weight": 25,
+      "detail": "اختبار دعم: لا · سحب واستعادة: لا",
+      "points": 0.0
+    },
+    {
+      "key": "ema",
+      "ar": "تفاعل EMA 20 / 30 / 50",
+      "score": 0.0,
+      "weight": 15,
+      "detail": "EMA20: تحته / غير صاعد · EMA30: تحته / غير صاعد · EMA50: تحته / غير صاعد",
+      "points": 0.0
+    }
+  ],
+  "confirmations": [
+    "MACD يتجه للتحسّن",
+    "انطلاقة +43% بعد الثبات (التسلسل قيد التكوين)"
+  ],
+  "levels": {
+    "trigger": 0.4788,
+    "entry_zone": [
+      0.3753,
+      0.4788
+    ],
+    "stop": 0.383,
+    "stop_pct": -20.0,
+    "stop_structural": 0.2397,
+    "stop_structural_pct": -49.93,
+    "targets": {
+      "t1_382": 2.9958,
+      "t2_618": 4.6891,
+      "t3_full": 7.43
+    },
+    "rr_t1": 26.29,
+    "rr_t2": 43.97,
+    "risk_per_share": 0.0958,
+    "reward_t2_per_share": 4.2104,
+    "atr_pct": 167.05,
+    "bottom": 0.255,
+    "peak": 7.43,
+    "last": 0.383,
+    "base_high": 0.404,
+    "ema9": 0.9699,
+    "ema20": 2.35,
+    "support": 0.255,
+    "impulse_high": 0.5,
+    "resistance": 0.424,
+    "sweep_low": null,
+    "reclaim_level": 0.2563,
+    "position_note_ar": "مخاطرة السهم عالية (ATR 167.1%) — استخدم حجم مركز صغير؛ مثال: مخاطرة 0.5-1% من رأس المال لكل صفقة، والوقف عند 0.383$ (-20.0% من نقطة الدخول)."
+  },
+  "patterns_daily": [
+    {
+      "name": "descending_channel",
+      "name_ar": "قناة هابطة",
+      "tf": "1D",
+      "confidence": 0.65,
+      "bias": "bearish",
+      "description_ar": "قناة هابطة بانحدار -10.87% للشمعة (30 شمعة). سقف القناة عند 7.263 والسعر أسفله بفارق 94.7% — ننتظر اختراقاً بإغلاق.",
+      "levels": {
+        "channel_upper": 7.2628,
+        "channel_mid": 2.4898,
+        "channel_lower": 0.8535
+      },
+      "status": "forming"
+    },
+    {
+      "name": "volume_dryup",
+      "name_ar": "جفاف حجم ثم انفجار",
+      "tf": "1D",
+      "confidence": 0.65,
+      "bias": "neutral",
+      "description_ar": "جفاف الحجم: أدنى حجم في النصف الأخير من النافذة = 11% من متوسط ما قبله ، ولم يحدث بعد انفجار حجمي (ننتظر تأكيد السيولة).",
+      "levels": null,
+      "status": "forming"
+    },
+    {
+      "name": "candlestick_reversal",
+      "name_ar": "شموع انعكاسية (ابتلاع شرائي)",
+      "tf": "1D",
+      "confidence": 0.55,
+      "bias": "bullish",
+      "description_ar": "ظهرت شموع انعكاسية إيجابية عند منطقة القاع بتاريخ 2026-12-04 — دليل دخول مشترين.",
+      "levels": null,
+      "status": "confirmed"
+    }
+  ],
+  "patterns_4h": [
+    {
+      "name": "candlestick_reversal",
+      "name_ar": "شموع انعكاسية (ابتلاع شرائي، نجمة الصباح)",
+      "tf": "4H",
+      "confidence": 0.7,
+      "bias": "bullish",
+      "description_ar": "ظهرت شموع انعكاسية إيجابية عند منطقة القاع بتاريخ 2026-12-03، 2026-12-04 — دليل دخول مشترين.",
+      "levels": null,
+      "status": "confirmed"
+    },
+    {
+      "name": "descending_channel",
+      "name_ar": "قناة هابطة",
+      "tf": "4H",
+      "confidence": 0.65,
+      "bias": "bearish",
+      "description_ar": "قناة هابطة بانحدار -8.23% للشمعة (30 شمعة). سقف القناة عند 3.760 والسعر أسفله بفارق 89.4% — ننتظر اختراقاً بإغلاق.",
+      "levels": {
+        "channel_upper": 3.7599,
+        "channel_mid": 1.4214,
+        "channel_lower": 0.5373
+      },
+      "status": "forming"
+    },
+    {
+      "name": "volume_dryup",
+      "name_ar": "جفاف حجم ثم انفجار",
+      "tf": "4H",
+      "confidence": 0.65,
+      "bias": "neutral",
+      "description_ar": "جفاف الحجم: أدنى حجم في النصف الأخير من النافذة = 0% من متوسط ما قبله ، ولم يحدث بعد انفجار حجمي (ننتظر تأكيد السيولة).",
+      "levels": null,
+      "status": "forming"
+    },
+    {
+      "name": "higher_lows",
+      "name_ar": "بنية قيعان صاعدة",
+      "tf": "4H",
+      "confidence": 0.55,
+      "bias": "bullish",
+      "description_ar": "بنية قيعان صاعدة: 1 قاع صاعد منذ بداية القاعدة (2.790 → 0.350) وهو أول دليل على انتقال العرض إلى الطلب.",
+      "levels": {
+        "first_low": 2.7901,
+        "last_low": 0.3499
+      },
+      "status": "confirmed"
+    }
+  ],
+  "h4": {
+    "available": true,
+    "last": 0.399,
+    "rsi": 17.14,
+    "trend": "down",
+    "ema20": 0.8912,
+    "ema50": 2.4402,
+    "rvol": 0.08,
+    "macd_hist": 0.10758,
+    "channel_broken": false,
+    "higher_lows": 2,
+    "bullish_divergence": false,
+    "aligned": false
+  },
+  "why_ar": [
+    "تقسيم عكسي 1-for-20 منفّذ في 2026-10-26 (عمر 40 يوماً) — داخل نافذة الشهرين المطلوبة بالاستراتيجية.",
+    "افتتح يوم التقسيم على 6.85$ وصعد إلى 7.43$ (+8.5%) ثم فشل في الثبات فوق الصعود.",
+    "موجة هبوط 96.6% من القمة 7.43$ إلى القاع المرجعي 0.255$ بتاريخ 2026-11-27 — هبوط يتجاوز شرط 50% (سيناريو مثالي).",
+    "RSI وصل إلى 15.31 (تشبع بيعي متطرف و 18 جلسة تحت 30) والحالي 16.44 ولم يتأكد التحسّن بعد.",
+    "ثبات جلسة واحدة على القاع 0.255$ داخل نطاق 58.4% مع جفاف حجم (96% من المتوسط)، والقاع صامد.",
+    "الانطلاقة بعد الثبات: +42.9% من إغلاق القاعدة (0.35$) إلى 0.5$ (2026-12-04) — أعلى من المستهدف قليلاً.",
+    "أقرب مقاومة عند 0.424$ (تشكّلت 2026-12-01) — على 66.3% من الدعم الرئيسي، واختُبرها السعر في 2026-12-04 عند 0.5$ وتوقف عندها بفارق 17.9% ثم تراجع.",
+    "حالة التسلسل: تجاوز المقاومة بقوة (17.9% فوقها) دون التوقف عندها — بانتظار مقاومة جديدة.",
+    "تأكيدات فنية: MACD يتجه للتحسّن، انطلاقة +43% بعد الثبات (التسلسل قيد التكوين).",
+    "فريم 4 ساعات: الاتجاه هابط، RSI 17.14",
+    "عدد الأسهم 915.2K — الفلوت 530.7K سهم.",
+    "البيع المكشوف 6.2% من الفلوت (أيام التغطية 0.63).",
+    "أبرز نموذج فني: قناة هابطة — قناة هابطة بانحدار -10.87% للشمعة (30 شمعة). سقف القناة عند 7.263 والسعر أسفله بفارق 94.7% — ننتظر اختراقاً بإغلاق.",
+    "أخبار سلبية: Healthcare Triangle, Inc. Announces 1-for-20 Reverse Stock Split as Part of Nasd | Healthcare Triangle To Carry Out 1-for-20 Reverse Stock Split On October 26th, 2",
+    "محفزات إيجابية: HCTI Expands AI Business with 6 New Contracts, Targeting approx. $4.65M in Annua | Healthcare Triangle, Inc. to Distribute Minority Interest of Teyame AI Holdings "
+  ],
+  "action_ar": "غير مؤهل حالياً — يبقى في الجدول العام كمستبعد، ولا توجد إشارة دخول أو توصية.",
+  "note_ar": "",
+  "phase_info": {
+    "key": "REJECTED",
+    "ar": "مستبعد",
+    "color": "#5b6472",
+    "desc": "لم يستوفِ شروط الاستراتيجية (راجع أسباب الاستبعاد)."
+  },
+  "phase_color": "#5b6472"
+}

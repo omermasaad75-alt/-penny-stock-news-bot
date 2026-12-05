@@ -1,0 +1,1129 @@
+{
+  "symbol": "VBIO",
+  "name": "Valion Bio, Inc.",
+  "sector": "Healthcare",
+  "industry": "Biotechnology",
+  "exchange": "NCM",
+  "data_source": "live",
+  "price_source": "yahoo-finance",
+  "split_source": "yahoo-finance",
+  "fundamentals_source": "yahoo-finance",
+  "news_source": "rss:google+rss:yahoo+sec-edgar+yahoo-finance",
+  "synthetic": false,
+  "as_of": "2026-12-04",
+  "last_close": 1.54,
+  "change_pct": -29.36,
+  "dollar_volume": 826518.0,
+  "rs_found": true,
+  "rs_date": "2026-11-30",
+  "rs_age_days": 5,
+  "rs_ratio_str": "1-for-4",
+  "rs_ratio": 4.0,
+  "rs_source": "yahoo-finance",
+  "rs_url": "",
+  "rs_open": 1.81,
+  "spike_high": 2.5,
+  "spike_pct": 38.1216,
+  "spike_date": "2026-12-01",
+  "decline_pct": -48.00000190734863,
+  "peak_date": "2026-12-01",
+  "bottom_price": 1.93,
+  "bottom_date": "2026-12-01",
+  "base_sessions": 1,
+  "base_high": 2.365,
+  "base_low": 1.93,
+  "base_range_pct": 22.5389,
+  "base_broken": false,
+  "volume_dryup": 0.52,
+  "atr_pct": 31.55,
+  "rsi_now": 27.8,
+  "rsi_trough": 38.01417258633673,
+  "rsi_trough_date": "2026-12-01",
+  "rsi_sessions_below_30": 0,
+  "rsi_recovered": false,
+  "above_ema9_sessions": 0,
+  "macd_turning": false,
+  "macd_hist": 0.21809,
+  "channel_slope_pct": -1.36,
+  "channel_upper": 2.8968,
+  "channel_broken": false,
+  "rvol": 17.92,
+  "higher_lows": 0,
+  "squeeze": true,
+  "lifecycle_stage": "انطلاقة ضعيفة (+2% — المستهدف ≈20%)",
+  "lifecycle_ready": false,
+  "lifecycle_failed": false,
+  "lifecycle_checks": [
+    {
+      "key": "support_hold",
+      "ar": "ثبات على الدعم (أقلها 3 جلسات تداول)",
+      "std": "≥ 3 جلسات داخل ±9% حول الدعم دون كسره",
+      "ok": false,
+      "detail": "جلسة واحدة ثبات على الدعم 1.930",
+      "state": "active"
+    },
+    {
+      "key": "impulse",
+      "ar": "الانطلاقة بعد الثبات (≈20%)",
+      "std": "≥ 15% (المثالي 20%)",
+      "ok": false,
+      "detail": "+2.1% من 2.350 إلى 2.400",
+      "state": "pending"
+    },
+    {
+      "key": "resistance",
+      "ar": "اختبار مقاومة قريبة",
+      "std": "مقاومة ≤ 28% فوق الدعم",
+      "ok": true,
+      "detail": "أقرب مقاومة 2.365 (على 22.5% من الدعم 1.930) — توقف السعر عندها بفارق 1.5%",
+      "state": "ok"
+    },
+    {
+      "key": "pullback",
+      "ar": "العودة لاختبار الدعم الرئيسي",
+      "std": "ملامسة الدعم (تسامح 2%)",
+      "ok": true,
+      "detail": "أدنى نقطة بعد القمة 1.300 مقابل الدعم 1.930",
+      "state": "ok"
+    },
+    {
+      "key": "sweep",
+      "ar": "سحب سيولة تحت الدعم ثم العودة فوقه (أو إعادة اختبار الدعم)",
+      "std": "كسر الدعم ≥ 1% ثم إغلاق فوقه",
+      "ok": false,
+      "detail": "لم يتحقق بعد",
+      "state": "pending"
+    },
+    {
+      "key": "reclaim",
+      "ar": "الاستقرار فوق الدعم بعد السحب",
+      "std": "≥ 1 إغلاق فوق الدعم +0.5%",
+      "ok": false,
+      "detail": "لا يوجد إغلاق استعادة بعد",
+      "state": "pending"
+    }
+  ],
+  "impulse_pct": 2.13,
+  "impulse_high": 2.4,
+  "impulse_date": "2026-12-03",
+  "resistance_level": 2.365,
+  "resistance_distance_pct": 22.54,
+  "resistance_date": "2026-12-02",
+  "pullback_type": "breakdown",
+  "pullback_low": 1.3,
+  "pullback_date": "2026-12-04",
+  "sweep_low": 1.3,
+  "sweep_depth_pct": 32.64,
+  "sweep_date": "2026-12-04",
+  "reclaim_level": 1.9396,
+  "reclaim_sessions": 0,
+  "reclaim_date": null,
+  "support_level": 1.93,
+  "support_hold_ok": false,
+  "base_close": 2.35,
+  "lifecycle_sequence_ok": false,
+  "resistance_kind": "swing",
+  "spark": [
+    8.56,
+    6.72,
+    6.2,
+    5.8,
+    4.92,
+    4.68,
+    4.64,
+    4.76,
+    4.48,
+    3.824,
+    3.76,
+    3.36,
+    3.128,
+    2.716,
+    2.468,
+    2.2,
+    2.124,
+    2.124,
+    2.068,
+    2.008,
+    2.04,
+    2.168,
+    2.116,
+    2.012,
+    2.036,
+    2.116,
+    2.116,
+    2.172,
+    2.008,
+    2.16,
+    1.924,
+    1.912,
+    1.844,
+    1.868,
+    1.892,
+    1.95,
+    2.35,
+    2.33,
+    2.18,
+    1.54
+  ],
+  "resistance_tested": true,
+  "resistance_stall_pct": 1.48,
+  "shares_out": 573600.0,
+  "float_shares": 571696.0,
+  "market_cap": 883344.0,
+  "avg_volume": 437443.0,
+  "insider_pct": null,
+  "institutional_pct": null,
+  "short_pct_float": 5.53,
+  "short_as_of": "1794528000",
+  "short_shares": 7437.5,
+  "days_to_cover": 0.08,
+  "short_change_pct": 3.0,
+  "short_volume_ratio": 0.522,
+  "short_source": "yahoo-finance+finra-regsho",
+  "catalysts": [
+    {
+      "symbol": "VBIO",
+      "date": "2026-12-05",
+      "type": "other",
+      "title": "Valion Bio (VBIO) General Counsel Melinda Lackey becomes reporting insider with Form 3 - Stock Titan",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "rss:google",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQOU1pbmg3VXhqOTQwZnV3Wk5UVWo3OG1LME9OQkN0MVRxRlV3RnZyTzQ0VjZwVFF5RnNpV2VGYWtZdFpfY3FYTjJWLUpoSmwybE1pVE8yN1p2b2FNb3pQZUM5OVAwaWRzNzJwTHp1dFk2a0lUSUx6UThIZzJuZjhqS1hpMnJDcWIxZDV4TkM4eG1GUV9zdklfby1YczVsakRINDVLRndJQTBkeUViY19kbjBVeUpUTUY0NUZpSGY1SzYxZmNKRFdnRWxWYw?oc=5"
+    },
+    {
+      "symbol": "VBIO",
+      "date": "2026-12-04",
+      "type": "other",
+      "title": "Valion Bio Accelerates Strategic Pivot to Pure-Play Biologics Developer via Exit from, and Potential Sale of, CDMO Business",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "rss:yahoo",
+      "url": "https://finance.yahoo.com/healthcare/articles/valion-bio-accelerates-strategic-pivot-124500289.html?.tsrc=rss"
+    },
+    {
+      "symbol": "VBIO",
+      "date": "2026-12-04",
+      "type": "other",
+      "title": "Valion Bio, Inc. (VBIO) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "rss:google",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE54RXRnWkhyYWtPUG9Ddlp5TTZ4eU9WVlNNNXY1Z1h5YzB4dTFFVVZEUkhWQWl4c0owenRVU0FyWUZWdUFaX0dEQU03dWdUQXZsZHc?oc=5"
+    },
+    {
+      "symbol": "VBIO",
+      "date": "2026-12-04",
+      "type": "other",
+      "title": "Manufacturing operations are set to end as Valion Bio refocuses on its lead drug, Entolimod. - Stock Titan",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "rss:google",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPaGZ1MzFiUU1FV1ZKcTN6QlU1dUtjVDJ2UnNsdlZ0VVB2TWoxbVBpTGw2eHdtdlhiR1J0QXJhcWdUVGhrM0hVWmN1QUhLSGwtcm9pbFhFaUJSQ1VVc3pVY3RfMTZxSG9GTnpPS1E3QXMzX1RNRnU4LW5vLTFEZEhvTlZ4aUZLSlJncElRUEtMWmFYTDRYN1FTQWVKUVhKSkliV3pLMnFjLThVaW5nNXEtOFU2dmxEc0E?oc=5"
+    },
+    {
+      "symbol": "VBIO",
+      "date": "2026-12-04",
+      "type": "other",
+      "title": "Valion Bio to exit CDMO business, cut operating expenses by 50%; shares down - TradingView",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "rss:google",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNYzZPTXhJTkoyMXo4cjRlaVVOT3RlQllxZDlhVXlDS0hVV2RHbFVsV1RGM0ZOeDhxTnVJVmVZZzNkUmFFZ2k2N0RuSHEyMG5mYnY0ZU1rLXRULTZRZllSOW1zVFFySlBOdDFjdUIwbzdPdkRrMmxBdXUwWW1Fa05zTEVZMTBjZEY2dlNvV2RXaHJyUjBqRE95R29KTE85cUZ4OTRaaW5Kb1MyUVB4c0lTbXE5WkF6a1dzbmIzZjk4am9yQXZSUV9pYWJZSDNSZHJMdUE?oc=5"
+    },
+    {
+      "symbol": "VBIO",
+      "date": "2026-12-04",
+      "type": "earnings",
+      "title": "With a shutdown and job cuts planned, Valion Bio (VBIO) expects annualized operating expenses to roughly halve. - Stock Titan",
+      "sentiment": "negative",
+      "impact": "medium",
+      "source": "rss:google",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNc1RTd0luM1lIMldYVmxhY3RabHYwTXZ4TEtyMGcwQTVlMTYzYVNVTmFGMGZ2dFd1S1RZdXZqeWRZRzRXQ0JzdXJGSXFYZkViamhVNF9rVTh3Y0FsNy1WLU1kdThSRmdWZE5kWlBCSm9od0w4MWNlTmRvbUJPQ2pYWEdfdFZMXzNSU1ZZWnZNdlV1cWlmdTlzNnhFQzcwU1R2RnZZbmp3?oc=5"
+    },
+    {
+      "symbol": "VBIO",
+      "date": "2026-12-04",
+      "type": "other",
+      "title": "إفصاح SEC: 8-K",
+      "sentiment": "neutral",
+      "impact": "medium",
+      "source": "sec-edgar",
+      "url": "https://www.sec.gov/Archives/edgar/data/1787740/000168316826009294/valion_8k.htm"
+    },
+    {
+      "symbol": "VBIO",
+      "date": "2026-12-03",
+      "type": "other",
+      "title": "TMDX vs VBIO stock comparison - side by side - Quantisnow",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "rss:google",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBHbUpBRlZaN29lQk5Pa0FKdVVuRURMeHBhTVc0V0lCUDJ4dGhUcFF0TXY1STgxNVB6S2x4SVA5ZXNIOHk0YUxJTF9PTzNXVzZWbThDcFlyUDZYRWs?oc=5"
+    },
+    {
+      "symbol": "VBIO",
+      "date": "2026-11-26",
+      "type": "offering",
+      "title": "Valion Bio Announces One-for-Four Reverse Stock Split - The Globe and Mail",
+      "sentiment": "negative",
+      "impact": "high",
+      "source": "rss:google",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQQ3JOSF90Y2V1U2Y0TkZHZUxxblQ5WTRhUldiYkdhek9GX3ptVG1Zc1RBbUtZMEZ2WlM0WmxDZGFFd3BPWVQzZ1I2OW1ZbTNicXZsZTcwRkozTS1jNVJXN2lxbUk3ZW1PbzFYbThyV2ljbkt6MmpyeldBd2IxaWwxb3E0dDlGWG91YXZuR2lvQm5SRmMyOTBnUlhwcFVEUGFTNC1BNDBQVWZCNFZycWRRbThjNDVDdmVFb2JLbG5GdFNpSUJXenhJQUVLSmtfRGdIaUdZNXBlTQ?oc=5"
+    },
+    {
+      "symbol": "VBIO",
+      "date": "2026-11-25",
+      "type": "offering",
+      "title": "Valion Bio Announces 1-for-4 Reverse Stock Split Intended to Broaden Institutional Investor Access",
+      "sentiment": "negative",
+      "impact": "high",
+      "source": "rss:yahoo",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/valion-bio-announces-1-4-133000820.html?.tsrc=rss"
+    },
+    {
+      "symbol": "VBIO",
+      "date": "2026-11-25",
+      "type": "offering",
+      "title": "Valion Bio launches 1-for-4 reverse stock split - TradingView",
+      "sentiment": "negative",
+      "impact": "high",
+      "source": "rss:google",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPUjZNVF9FQ3p0bTY1QmloUlJrVm1XMEhwZnlXaWFPWi1yTXJBb2NtbUZKQ3NNeEJPQU41MEJHdnpPQkxWMDh3Z1VGR094V2tWZVdGcFltWlRHS3M2UVZTVmFHNEJwRGRJbk1IaWRKdWNWczhMdEdzaXBSM1JISEFhQVlWNnQyUkU4VF83SF9FUWM3MFI4bmhkZG1ROU1JdkJySDRLWDkwd2RCd05IOGc3alpxSldKTWk1SG5xc3QzOUNMWU1nYTdUcg?oc=5"
+    },
+    {
+      "symbol": "VBIO",
+      "date": "2026-11-25",
+      "type": "other",
+      "title": "إفصاح SEC: 8-K — CURRENT REPORT",
+      "sentiment": "neutral",
+      "impact": "medium",
+      "source": "sec-edgar",
+      "url": "https://www.sec.gov/Archives/edgar/data/1787740/000168316826009146/valion_8k.htm"
+    },
+    {
+      "symbol": "VBIO",
+      "date": "2026-11-24",
+      "type": "other",
+      "title": "Valion Bio (VBIO) stock price, news and earnings - Quantisnow",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "rss:google",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE04MW1kNjRDU2dBZEl6OW9tNlhvMnV3V0M2RWhUWUNhUnhhNFhLb1pXM2tSSU8xcUxhQjJnVm52N0UxZEphQUNtZVhHN1N5WWxz?oc=5"
+    },
+    {
+      "symbol": "VBIO",
+      "date": "2026-11-24",
+      "type": "other",
+      "title": "إفصاح SEC: SCHEDULE 13G",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "sec-edgar",
+      "url": "https://www.sec.gov/Archives/edgar/data/1787740/000208848826000034/xslSCHEDULE_13G_X02/primary_doc.xml"
+    },
+    {
+      "symbol": "VBIO",
+      "date": "2026-11-23",
+      "type": "other",
+      "title": "Valion Bio Advancing Radiation Countermeasure Amid Heightened Nuclear Alerts",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "rss:yahoo",
+      "url": "https://finance.yahoo.com/healthcare/articles/valion-bio-advancing-radiation-countermeasure-130000595.html?.tsrc=rss"
+    },
+    {
+      "symbol": "VBIO",
+      "date": "2026-11-23",
+      "type": "earnings",
+      "title": "إفصاح SEC: 10-Q — FORM 10-Q",
+      "sentiment": "neutral",
+      "impact": "medium",
+      "source": "sec-edgar",
+      "url": "https://www.sec.gov/Archives/edgar/data/1787740/000143774926038066/vbio20260930_10q.htm"
+    },
+    {
+      "symbol": "VBIO",
+      "date": "2026-11-19",
+      "type": "other",
+      "title": "Valion Bio Welcomes Former U.S. Army Regulatory Leader and Biotech CEO Dr. Armand Balboni as Advisor in Run-up to Entolimod Therapeutic Efficacy Data Readout",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "rss:yahoo",
+      "url": "https://finance.yahoo.com/healthcare/articles/valion-bio-welcomes-former-u-124500210.html?.tsrc=rss"
+    },
+    {
+      "symbol": "VBIO",
+      "date": "2026-11-17",
+      "type": "other",
+      "title": "Valion Bio Reports Completion of 200-Liter Entolimod Production Run; Material Supplying Ongoing AFRRI Study",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "rss:yahoo",
+      "url": "https://finance.yahoo.com/healthcare/articles/valion-bio-reports-completion-200-130500014.html?.tsrc=rss"
+    },
+    {
+      "symbol": "VBIO",
+      "date": "2026-11-17",
+      "type": "other",
+      "title": "Valion Bio Stockholders Approve Equity Plan and Reverse Split - The Globe and Mail",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "rss:google",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQOVo0LVNXcXdtQlhiVjBMWXphOGpEcmhjcU5MaEJET2RkNlQ0T3l4Xy0zbWQwdFdkY2lSMXJVRnVwc3BLME9BZElzeFduMFVRMFM3ZndkMmZTTFRjN1RhTy1ya1gtcndTcGdCZVNITmFwTENTdFZLQXJ5cHZPREpnSUtOalZ3RmF5X1QxZVVCRjZSRUtaZGM5ZkNHLUlESGh0WGxaTnVUNGExSk5wMEU0aGoyX3N0ZURtTkYwMEZlazM2UUQyS1p0QVE0Z3pCN2pxQUhuVVl3SVA5X1VKYTNV?oc=5"
+    },
+    {
+      "symbol": "VBIO",
+      "date": "2026-11-16",
+      "type": "other",
+      "title": "إفصاح SEC: 8-K — FORM 8-K",
+      "sentiment": "neutral",
+      "impact": "medium",
+      "source": "sec-edgar",
+      "url": "https://www.sec.gov/Archives/edgar/data/1787740/000168316826008851/valion_8k.htm"
+    },
+    {
+      "symbol": "VBIO",
+      "date": "2026-11-16",
+      "type": "other",
+      "title": "إفصاح SEC: NT 10-Q — 10-Q EXTENSION FOR SEP 2026",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "sec-edgar",
+      "url": "https://www.sec.gov/Archives/edgar/data/1787740/000168316826008846/valion_ext.htm"
+    },
+    {
+      "symbol": "VBIO",
+      "date": "2026-11-12",
+      "type": "other",
+      "title": "إفصاح SEC: SCHEDULE 13G/A",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "sec-edgar",
+      "url": "https://www.sec.gov/Archives/edgar/data/1787740/000110465926126218/xslSCHEDULE_13G_X02/primary_doc.xml"
+    },
+    {
+      "symbol": "VBIO",
+      "date": "2026-11-11",
+      "type": "other",
+      "title": "Valion Bio Reinforces Commitment to American Troops; Discusses Entolimod with Attendees at RW Baird's National Security Conference",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "rss:yahoo",
+      "url": "https://finance.yahoo.com/healthcare/articles/valion-bio-reinforces-commitment-american-131000112.html?.tsrc=rss"
+    },
+    {
+      "symbol": "VBIO",
+      "date": "2026-10-30",
+      "type": "other",
+      "title": "Valion Bio Advancing Entolimod into U.S. Government-Funded Therapeutic Efficacy Study Following Positive Safety Results",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "rss:yahoo",
+      "url": "https://finance.yahoo.com/healthcare/articles/valion-bio-advancing-entolimod-u-115000622.html?.tsrc=rss"
+    },
+    {
+      "symbol": "VBIO",
+      "date": "2026-10-28",
+      "type": "other",
+      "title": "Valion Bio Announces Positive Safety Results From U.S. Government-Funded Entolimod Study, Paving Way For Therapeutic Efficacy Evaluation",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "rss:yahoo",
+      "url": "https://finance.yahoo.com/healthcare/articles/valion-bio-announces-positive-safety-114500383.html?.tsrc=rss"
+    },
+    {
+      "symbol": "VBIO",
+      "date": "2026-10-26",
+      "type": "other",
+      "title": "Valion Bio Receives Unsolicited Acquisition Interest in Velocity Bioworks; Weighs Strategic Options",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "rss:yahoo",
+      "url": "https://finance.yahoo.com/healthcare/articles/valion-bio-receives-unsolicited-acquisition-120000142.html?.tsrc=rss"
+    },
+    {
+      "symbol": "VBIO",
+      "date": "2026-10-21",
+      "type": "other",
+      "title": "Valion Bio's New Leadership Unveils 30-Day Agenda to Accelerate Clinical Pipeline and Unlock Shareholder Value",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "rss:yahoo",
+      "url": "https://finance.yahoo.com/healthcare/articles/valion-bios-leadership-unveils-30-120000828.html?.tsrc=rss"
+    },
+    {
+      "symbol": "VBIO",
+      "date": "2026-10-21",
+      "type": "offering",
+      "title": "إفصاح SEC: 424B3 — 424B3",
+      "sentiment": "negative",
+      "impact": "high",
+      "source": "sec-edgar",
+      "url": "https://www.sec.gov/Archives/edgar/data/1787740/000168316826007998/valion_424b3.htm"
+    },
+    {
+      "symbol": "VBIO",
+      "date": "2026-10-20",
+      "type": "other",
+      "title": "إفصاح SEC: EFFECT",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "sec-edgar",
+      "url": "https://www.sec.gov/Archives/edgar/data/1787740/999999999526003301/xslEFFECTX01/primary_doc.xml"
+    },
+    {
+      "symbol": "VBIO",
+      "date": "2026-10-16",
+      "type": "offering",
+      "title": "إفصاح SEC: S-3 — REGISTRATION STATEMENT",
+      "sentiment": "negative",
+      "impact": "high",
+      "source": "sec-edgar",
+      "url": "https://www.sec.gov/Archives/edgar/data/1787740/000168316826007936/valion_s3.htm"
+    },
+    {
+      "symbol": "VBIO",
+      "date": "2026-10-16",
+      "type": "other",
+      "title": "إفصاح SEC: DEF 14A — DEFINITIVE PROXY STATEMENT",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "sec-edgar",
+      "url": "https://www.sec.gov/Archives/edgar/data/1787740/000168316826007932/valion_def14a.htm"
+    },
+    {
+      "symbol": "VBIO",
+      "date": "2026-10-15",
+      "type": "contract",
+      "title": "Valion Bio's Next-Generation NMR Partnership with LarmorBio Delivers Initial Feasibility Milestone",
+      "sentiment": "positive",
+      "impact": "medium",
+      "source": "rss:yahoo",
+      "url": "https://finance.yahoo.com/healthcare/articles/valion-bios-next-generation-nmr-120000477.html?.tsrc=rss"
+    },
+    {
+      "symbol": "VBIO",
+      "date": "2026-10-14",
+      "type": "other",
+      "title": "With Section 232 Tariffs Reshaping Biotech, Valion Bio's Velocity Bioworks Capitalizes on Domestic CDMO Surge",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "rss:yahoo",
+      "url": "https://finance.yahoo.com/healthcare/articles/section-232-tariffs-reshaping-biotech-121500137.html?.tsrc=rss"
+    },
+    {
+      "symbol": "VBIO",
+      "date": "2026-10-09",
+      "type": "other",
+      "title": "Valion Bio (Nasdaq:VBIO): Oral Mucosal Entolimod Could Offer a New Needle-Free Deployment Path to Support Growing Need for Scalable Civilian Radiation Preparedness Should Nuclear Infrastructure Expand to Support Data Centers",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "rss:yahoo",
+      "url": "https://finance.yahoo.com/healthcare/articles/valion-bio-nasdaq-vbio-oral-114500234.html?.tsrc=rss"
+    },
+    {
+      "symbol": "VBIO",
+      "date": "2026-10-05",
+      "type": "other",
+      "title": "New Valion Bio Board Chair Thomas Jensen Brings Biotech Turnaround Experience to the Advancement of Entolimod",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "rss:yahoo",
+      "url": "https://finance.yahoo.com/healthcare/articles/valion-bio-board-chair-thomas-123000146.html?.tsrc=rss"
+    },
+    {
+      "symbol": "VBIO",
+      "date": "2026-10-05",
+      "type": "other",
+      "title": "إفصاح SEC: DRS",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "sec-edgar",
+      "url": "https://www.sec.gov/Archives/edgar/data/1787740/000168316826007617/filename1.htm"
+    },
+    {
+      "symbol": "VBIO",
+      "date": "2026-10-02",
+      "type": "other",
+      "title": "إفصاح SEC: PRE 14A — PRELIMINARY PROXY STATEMENT",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "sec-edgar",
+      "url": "https://www.sec.gov/Archives/edgar/data/1787740/000168316826007588/valion_pre14a.htm"
+    },
+    {
+      "symbol": "VBIO",
+      "date": "2026-09-30",
+      "type": "other",
+      "title": "Valion Bio Completes Oral Mucosal Entolimod Formulation, Opening Potential Needle-Free Development Pathway",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "yahoo-finance",
+      "url": "https://investorshub.advfn.com/market-news/article/37255/valion-bio-completes-oral-mucosal-entolimod-formulation-opening-potential-needle-free-development-pathway"
+    },
+    {
+      "symbol": "VBIO",
+      "date": "2026-09-30",
+      "type": "other",
+      "title": "Valion Bio and Shear Kershman Laboratories Successfully Formulate Oral Mucosal Entolimod; Valion Sees Potential for Multi-Fold Expansion of Long-Term Opportunity",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "rss:yahoo",
+      "url": "https://finance.yahoo.com/healthcare/articles/valion-bio-shear-kershman-laboratories-114500544.html?.tsrc=rss"
+    },
+    {
+      "symbol": "VBIO",
+      "date": "2026-09-23",
+      "type": "other",
+      "title": "Valion Appoints Life Sciences Veteran Dean Zikria as Interim CEO and Announces Board Leadership Transitions",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "rss:yahoo",
+      "url": "https://finance.yahoo.com/healthcare/articles/valion-appoints-life-sciences-veteran-120000043.html?.tsrc=rss"
+    }
+  ],
+  "dilution": [
+    {
+      "symbol": "VBIO",
+      "kind": "news-offering",
+      "date": "2026-11-26",
+      "title": "Valion Bio Announces One-for-Four Reverse Stock Split - The Globe and Mail",
+      "severity": "high",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQQ3JOSF90Y2V1U2Y0TkZHZUxxblQ5WTRhUldiYkdhek9GX3ptVG1Zc1RBbUtZMEZ2WlM0WmxDZGFFd3BPWVQzZ1I2OW1ZbTNicXZsZTcwRkozTS1jNVJXN2lxbUk3ZW1PbzFYbThyV2ljbkt6MmpyeldBd2IxaWwxb3E0dDlGWG91YXZuR2lvQm5SRmMyOTBnUlhwcFVEUGFTNC1BNDBQVWZCNFZycWRRbThjNDVDdmVFb2JLbG5GdFNpSUJXenhJQUVLSmtfRGdIaUdZNXBlTQ?oc=5",
+      "source": "rss:google"
+    },
+    {
+      "symbol": "VBIO",
+      "kind": "news-offering",
+      "date": "2026-11-25",
+      "title": "Valion Bio Announces 1-for-4 Reverse Stock Split Intended to Broaden Institutional Investor Access",
+      "severity": "high",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/valion-bio-announces-1-4-133000820.html?.tsrc=rss",
+      "source": "rss:yahoo"
+    },
+    {
+      "symbol": "VBIO",
+      "kind": "news-offering",
+      "date": "2026-11-25",
+      "title": "Valion Bio launches 1-for-4 reverse stock split - TradingView",
+      "severity": "high",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPUjZNVF9FQ3p0bTY1QmloUlJrVm1XMEhwZnlXaWFPWi1yTXJBb2NtbUZKQ3NNeEJPQU41MEJHdnpPQkxWMDh3Z1VGR094V2tWZVdGcFltWlRHS3M2UVZTVmFHNEJwRGRJbk1IaWRKdWNWczhMdEdzaXBSM1JISEFhQVlWNnQyUkU4VF83SF9FUWM3MFI4bmhkZG1ROU1JdkJySDRLWDkwd2RCd05IOGc3alpxSldKTWk1SG5xc3QzOUNMWU1nYTdUcg?oc=5",
+      "source": "rss:google"
+    },
+    {
+      "symbol": "VBIO",
+      "kind": "delay",
+      "date": "2026-11-16",
+      "title": "تأخير في تقديم NT 10-Q (مخاطر امتثال)",
+      "severity": "high",
+      "url": "https://www.sec.gov/Archives/edgar/data/1787740/000168316826008846/valion_ext.htm",
+      "source": "sec-edgar"
+    },
+    {
+      "symbol": "VBIO",
+      "kind": "8-K",
+      "date": "2026-11-09",
+      "title": "8-K بند 1.01,3.02,9.01 — اتفاقية/إصدار أسهم",
+      "severity": "medium",
+      "url": "https://www.sec.gov/Archives/edgar/data/1787740/000168316826008390/valion_8k.htm",
+      "source": "sec-edgar"
+    },
+    {
+      "symbol": "VBIO",
+      "kind": "424B3",
+      "date": "2026-10-21",
+      "title": "إفصاح 424B3 — 424B3",
+      "severity": "medium",
+      "url": "https://www.sec.gov/Archives/edgar/data/1787740/000168316826007998/valion_424b3.htm",
+      "source": "sec-edgar"
+    },
+    {
+      "symbol": "VBIO",
+      "kind": "effectiveness",
+      "date": "2026-10-20",
+      "title": "إفصاح EFFECT",
+      "severity": "medium",
+      "url": "https://www.sec.gov/Archives/edgar/data/1787740/999999999526003301/xslEFFECTX01/primary_doc.xml",
+      "source": "sec-edgar"
+    },
+    {
+      "symbol": "VBIO",
+      "kind": "S-3",
+      "date": "2026-10-16",
+      "title": "إفصاح S-3 — REGISTRATION STATEMENT",
+      "severity": "medium",
+      "url": "https://www.sec.gov/Archives/edgar/data/1787740/000168316826007936/valion_s3.htm",
+      "source": "sec-edgar"
+    },
+    {
+      "symbol": "VBIO",
+      "kind": "8-K",
+      "date": "2026-09-01",
+      "title": "8-K بند 1.01,3.02,5.02,7.01,9.01 — اتفاقية/إصدار أسهم",
+      "severity": "medium",
+      "url": "https://www.sec.gov/Archives/edgar/data/1787740/000168316826006848/valion_8k.htm",
+      "source": "sec-edgar"
+    },
+    {
+      "symbol": "VBIO",
+      "kind": "news-offering",
+      "date": "2026-08-27",
+      "title": "Valion Bio Announces Reverse Stock Split",
+      "severity": "high",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/valion-bio-announces-reverse-stock-123000657.html?.tsrc=rss",
+      "source": "rss:yahoo"
+    },
+    {
+      "symbol": "VBIO",
+      "kind": "news-offering",
+      "date": "2026-08-27",
+      "title": "Valion Bio Announces Reverse Stock Split - Moomoo",
+      "severity": "high",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNOHpud09JVWxtREZiX2tEVjhuY0hkVHZ2c053UVRicENKZTVrSll4OEVHVkZDTGs2dlA3UjNLdXBud2s4OWxvemtBREhtUjljNG5lWnNLb1oxci1vYkEtMnJtUEFiSWJMSEFQVVBJQURHd2JZMlBHNmVuSDc1OFJPeVp3eDNmN2kyMkE?oc=5",
+      "source": "rss:google"
+    },
+    {
+      "symbol": "VBIO",
+      "kind": "news-offering",
+      "date": "2026-08-27",
+      "title": "Valion Bio Announces Reverse Stock Split - Yahoo Finance",
+      "severity": "high",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPRUMtYVB5OFJ5Q2NUX1JELTNyRmJvR0ZBSVJtUUZjYVB3OWcwMW8tNkJfaUxOa2FLcXZhMWp3ZC1UVnoxN29yZDdIVG1mNzdOa3ZuYUtVX1BHUjJJbG9tLXlWWkloVEtzSnZKMjNBN29Fd0NWeXV5cm9iQnA0VWNnTjlkUFlQQnpnM1ZYNjd6VDhVUFJaMDhuZ2ItWEZkQXBy?oc=5",
+      "source": "rss:google"
+    },
+    {
+      "symbol": "VBIO",
+      "kind": "8-K",
+      "date": "2026-08-17",
+      "title": "8-K بند 3.02,5.02,5.07,8.01,9.01 — اتفاقية/إصدار أسهم",
+      "severity": "medium",
+      "url": "https://www.sec.gov/Archives/edgar/data/1787740/000168316826006501/valion_8k.htm",
+      "source": "sec-edgar"
+    },
+    {
+      "symbol": "VBIO",
+      "kind": "8-K",
+      "date": "2026-08-06",
+      "title": "8-K بند 1.01,3.02,8.01 — اتفاقية/إصدار أسهم",
+      "severity": "medium",
+      "url": "https://www.sec.gov/Archives/edgar/data/1787740/000168316826006049/valion_8k.htm",
+      "source": "sec-edgar"
+    },
+    {
+      "symbol": "VBIO",
+      "kind": "S-1",
+      "date": "2026-07-17",
+      "title": "إفصاح S-1 — DRAFT REGISTRATION STATEMENT",
+      "severity": "medium",
+      "url": "https://www.sec.gov/Archives/edgar/data/1787740/000168316826005613/valion_s1.htm",
+      "source": "sec-edgar"
+    },
+    {
+      "symbol": "VBIO",
+      "kind": "8-K",
+      "date": "2026-06-18",
+      "title": "8-K بند 3.02,8.01 — اتفاقية/إصدار أسهم",
+      "severity": "medium",
+      "url": "https://www.sec.gov/Archives/edgar/data/1787740/000168316826004956/valion_8k.htm",
+      "source": "sec-edgar"
+    },
+    {
+      "symbol": "VBIO",
+      "kind": "424B3",
+      "date": "2026-04-15",
+      "title": "إفصاح 424B3 — PROSPECTUS",
+      "severity": "medium",
+      "url": "https://www.sec.gov/Archives/edgar/data/1787740/000168316826003004/tivic_424b3.htm",
+      "source": "sec-edgar"
+    },
+    {
+      "symbol": "VBIO",
+      "kind": "S-1",
+      "date": "2026-04-13",
+      "title": "إفصاح S-1 — FORM S-1",
+      "severity": "medium",
+      "url": "https://www.sec.gov/Archives/edgar/data/1787740/000168316826002867/tivic_s1.htm",
+      "source": "sec-edgar"
+    },
+    {
+      "symbol": "VBIO",
+      "kind": "8-K",
+      "date": "2026-03-13",
+      "title": "8-K بند 1.01,9.01 — اتفاقية/إصدار أسهم",
+      "severity": "medium",
+      "url": "https://www.sec.gov/Archives/edgar/data/1787740/000168316826001781/tivic_8k.htm",
+      "source": "sec-edgar"
+    },
+    {
+      "symbol": "VBIO",
+      "kind": "S-3",
+      "date": "2025-12-29",
+      "title": "إفصاح S-3 — FORM S-3 REGISTRATION STATEMENT",
+      "severity": "medium",
+      "url": "https://www.sec.gov/Archives/edgar/data/1787740/000168316825009390/tivicpreferred_s3.htm",
+      "source": "sec-edgar"
+    },
+    {
+      "symbol": "VBIO",
+      "kind": "8-K",
+      "date": "2025-12-11",
+      "title": "8-K بند 1.01,1.02,2.01,2.03,3.02,3.03,5.03,7.01,9.01 — اتفاقية/إصدار أسهم",
+      "severity": "medium",
+      "url": "https://www.sec.gov/Archives/edgar/data/1787740/000168316825009079/tivic_8k.htm",
+      "source": "sec-edgar"
+    },
+    {
+      "symbol": "VBIO",
+      "kind": "424B3",
+      "date": "2025-11-06",
+      "title": "إفصاح 424B3 — FORM 424B3",
+      "severity": "medium",
+      "url": "https://www.sec.gov/Archives/edgar/data/1787740/000168316825008037/tivic_424b3.htm",
+      "source": "sec-edgar"
+    }
+  ],
+  "risk_flags": [
+    "⚠ طرح أسهم/تخفيف عالي الخطورة خلال 10 أيام: Valion Bio Announces One-for-Four Reverse Stock Split - The Globe and  | Valion Bio Announces 1-for-4 Reverse Stock Split Intended to Broaden I",
+    "محفزات قادمة: 2026-12-05 Valion Bio (VBIO) General Counsel Melinda Lac"
+  ],
+  "positive_news": [
+    {
+      "symbol": "VBIO",
+      "date": "2026-10-15",
+      "type": "contract",
+      "title": "Valion Bio's Next-Generation NMR Partnership with LarmorBio Delivers Initial Feasibility Milestone",
+      "sentiment": "positive",
+      "impact": "medium",
+      "source": "rss:yahoo",
+      "url": "https://finance.yahoo.com/healthcare/articles/valion-bios-next-generation-nmr-120000477.html?.tsrc=rss"
+    }
+  ],
+  "negative_news": [
+    {
+      "symbol": "VBIO",
+      "date": "2026-12-04",
+      "type": "earnings",
+      "title": "With a shutdown and job cuts planned, Valion Bio (VBIO) expects annualized operating expenses to roughly halve. - Stock Titan",
+      "sentiment": "negative",
+      "impact": "medium",
+      "source": "rss:google",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNc1RTd0luM1lIMldYVmxhY3RabHYwTXZ4TEtyMGcwQTVlMTYzYVNVTmFGMGZ2dFd1S1RZdXZqeWRZRzRXQ0JzdXJGSXFYZkViamhVNF9rVTh3Y0FsNy1WLU1kdThSRmdWZE5kWlBCSm9od0w4MWNlTmRvbUJPQ2pYWEdfdFZMXzNSU1ZZWnZNdlV1cWlmdTlzNnhFQzcwU1R2RnZZbmp3?oc=5"
+    },
+    {
+      "symbol": "VBIO",
+      "date": "2026-11-26",
+      "type": "offering",
+      "title": "Valion Bio Announces One-for-Four Reverse Stock Split - The Globe and Mail",
+      "sentiment": "negative",
+      "impact": "high",
+      "source": "rss:google",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQQ3JOSF90Y2V1U2Y0TkZHZUxxblQ5WTRhUldiYkdhek9GX3ptVG1Zc1RBbUtZMEZ2WlM0WmxDZGFFd3BPWVQzZ1I2OW1ZbTNicXZsZTcwRkozTS1jNVJXN2lxbUk3ZW1PbzFYbThyV2ljbkt6MmpyeldBd2IxaWwxb3E0dDlGWG91YXZuR2lvQm5SRmMyOTBnUlhwcFVEUGFTNC1BNDBQVWZCNFZycWRRbThjNDVDdmVFb2JLbG5GdFNpSUJXenhJQUVLSmtfRGdIaUdZNXBlTQ?oc=5"
+    },
+    {
+      "symbol": "VBIO",
+      "date": "2026-11-25",
+      "type": "offering",
+      "title": "Valion Bio Announces 1-for-4 Reverse Stock Split Intended to Broaden Institutional Investor Access",
+      "sentiment": "negative",
+      "impact": "high",
+      "source": "rss:yahoo",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/valion-bio-announces-1-4-133000820.html?.tsrc=rss"
+    },
+    {
+      "symbol": "VBIO",
+      "date": "2026-11-25",
+      "type": "offering",
+      "title": "Valion Bio launches 1-for-4 reverse stock split - TradingView",
+      "sentiment": "negative",
+      "impact": "high",
+      "source": "rss:google",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPUjZNVF9FQ3p0bTY1QmloUlJrVm1XMEhwZnlXaWFPWi1yTXJBb2NtbUZKQ3NNeEJPQU41MEJHdnpPQkxWMDh3Z1VGR094V2tWZVdGcFltWlRHS3M2UVZTVmFHNEJwRGRJbk1IaWRKdWNWczhMdEdzaXBSM1JISEFhQVlWNnQyUkU4VF83SF9FUWM3MFI4bmhkZG1ROU1JdkJySDRLWDkwd2RCd05IOGc3alpxSldKTWk1SG5xc3QzOUNMWU1nYTdUcg?oc=5"
+    },
+    {
+      "symbol": "VBIO",
+      "date": "2026-10-21",
+      "type": "offering",
+      "title": "إفصاح SEC: 424B3 — 424B3",
+      "sentiment": "negative",
+      "impact": "high",
+      "source": "sec-edgar",
+      "url": "https://www.sec.gov/Archives/edgar/data/1787740/000168316826007998/valion_424b3.htm"
+    },
+    {
+      "symbol": "VBIO",
+      "date": "2026-10-16",
+      "type": "offering",
+      "title": "إفصاح SEC: S-3 — REGISTRATION STATEMENT",
+      "sentiment": "negative",
+      "impact": "high",
+      "source": "sec-edgar",
+      "url": "https://www.sec.gov/Archives/edgar/data/1787740/000168316826007936/valion_s3.htm"
+    }
+  ],
+  "phase": 3,
+  "display_phase": 3,
+  "phase_key": "REJECTED",
+  "phase_ar": "مستبعد",
+  "eligible": false,
+  "watchlist": false,
+  "gam_candidate": true,
+  "gam_reasons": [
+    "RSI لم ينزل تحت 30 (أدنى قيمة 38.01) — لا يوجد تشبع بيعي"
+  ],
+  "gam_rsi_scope": "current_scan_price_series",
+  "rejection_codes": [
+    "rsi"
+  ],
+  "rejections": [
+    "RSI لم ينزل تحت 30 (أدنى قيمة 38.01) — لا يوجد تشبع بيعي"
+  ],
+  "core_filters": [
+    {
+      "key": "price",
+      "label_ar": "السعر ضمن نطاق البيني",
+      "rule_ar": "1$ ≤ آخر إغلاق ≤ 5$ (الحدان مشمولان)",
+      "value": 1.54,
+      "display": "1.5400$",
+      "ok": true,
+      "data_available": true,
+      "reason": ""
+    },
+    {
+      "key": "reverse_split",
+      "label_ar": "تقسيم عكسي منفّذ حديثاً",
+      "rule_ar": "تقسيم عكسي منفّذ خلال ≤ 60 يوماً وبعامل > 1",
+      "value": 5,
+      "display": "1-for-4 · 2026-11-30 · عمر 5 يوم",
+      "ok": true,
+      "data_available": true,
+      "reason": ""
+    },
+    {
+      "key": "decline",
+      "label_ar": "هبوط كافٍ من قمة ما بعد التقسيم",
+      "rule_ar": "هبوط ≥ 30% من أعلى قمة بعد التقسيم",
+      "value": -48.0,
+      "display": "48.00% من قمة ما بعد التقسيم · القمة 2.5000$",
+      "ok": true,
+      "data_available": true,
+      "reason": ""
+    },
+    {
+      "key": "rsi",
+      "label_ar": "تشبع بيعي أثناء تكوّن القاع",
+      "rule_ar": "RSI(14) < 30 أثناء تكوّن القاع",
+      "value": 38.0142,
+      "display": "أدنى RSI 38.01 (2026-12-01)",
+      "ok": false,
+      "data_available": true,
+      "reason": "RSI لم ينزل تحت 30 (أدنى قيمة 38.01) — لا يوجد تشبع بيعي"
+    },
+    {
+      "key": "short_shares",
+      "label_ar": "انخفاض الأسهم المكشوفة",
+      "rule_ar": "عدد الأسهم المكشوفة < 20,000 سهم (حصرياً)",
+      "value": 7437.5,
+      "display": "7,438 سهم",
+      "ok": true,
+      "data_available": true,
+      "reason": ""
+    }
+  ],
+  "notes": [
+    "حدث تاريخي متجاهَل: تقسيم عكسي عمره 96 يوماً (1-for-25) — خارج نافذة 60 يوماً المطلوبة",
+    "حدث تاريخي متجاهَل: تقسيم عكسي عمره 638 يوماً (1-for-17) — خارج نافذة 60 يوماً المطلوبة",
+    "حدث تاريخي متجاهَل: تقسيم عكسي عمره 1200 يوماً (1-for-100) — خارج نافذة 60 يوماً المطلوبة",
+    "تسلسل «جاهز فنياً» قيد التكوّن — انطلاقة ضعيفة (+2% — المستهدف ≈20%)",
+    "الثبات على القاع جلسة واحدة — لم يكتمل شرط 3 جلسات بعد (مرحلة تكوّن القاعدة)",
+    "تقرير الأسهم المكشوفة (2026-11-13) سابق للتقسيم العكسي (2026-11-30) — عُدّل 29,750 ÷ 4 = 7,438 سهماً",
+    "مرشح GAM للمراجعة فقط — غير مؤهل وفق الشروط الصارمة، وليس فرصة أو توصية. تقييم RSI مبني على بيانات السعر في المسح الحالي ولا تُحفظ حالات رفض تاريخية بين المسوح."
+  ],
+  "score": 21.1,
+  "grade": "D",
+  "breakdown": [
+    {
+      "key": "volume",
+      "ar": "جفاف الحجم",
+      "score": 84.4,
+      "weight": 25,
+      "detail": "أدنى جفاف مستخدم (3 جلسات / 20 سابقة): 0.52 · قاعدة القاع: 0.52",
+      "points": 21.11
+    },
+    {
+      "key": "patterns",
+      "ar": "النماذج الفنية البديلة",
+      "score": 0.0,
+      "weight": 35,
+      "detail": "لا نموذج مؤكد/متكوّن — صفر نقاط؛ لا استبعاد",
+      "points": 0.0
+    },
+    {
+      "key": "support",
+      "ar": "اختبار الدعم وسحب السيولة",
+      "score": 0,
+      "weight": 25,
+      "detail": "اختبار دعم: لا · سحب واستعادة: لا",
+      "points": 0.0
+    },
+    {
+      "key": "ema",
+      "ar": "تفاعل EMA 20 / 30 / 50",
+      "score": 0.0,
+      "weight": 15,
+      "detail": "EMA20: تحته / غير صاعد · EMA30: تحته / غير صاعد · EMA50: تحته / غير صاعد",
+      "points": 0.0
+    }
+  ],
+  "confirmations": [
+    "حجم نسبي 17.92x يدعم الحركة"
+  ],
+  "levels": {
+    "trigger": 1.925,
+    "entry_zone": [
+      1.9396,
+      1.925
+    ],
+    "stop": 1.8142,
+    "stop_pct": -5.76,
+    "stop_structural": 1.8142,
+    "stop_structural_pct": -5.76,
+    "targets": {
+      "t1_382": 2.1477,
+      "t2_618": 2.2823,
+      "t3_full": 2.5
+    },
+    "rr_t1": 2.01,
+    "rr_t2": 3.22,
+    "risk_per_share": 0.1108,
+    "reward_t2_per_share": 0.3573,
+    "atr_pct": 31.55,
+    "bottom": 1.93,
+    "peak": 2.5,
+    "last": 1.54,
+    "base_high": 2.365,
+    "ema9": 2.0022,
+    "ema20": 2.3093,
+    "support": 1.93,
+    "impulse_high": 2.4,
+    "resistance": 2.365,
+    "sweep_low": 1.3,
+    "reclaim_level": 1.9396,
+    "position_note_ar": "مخاطرة السهم عالية (ATR 31.6%) — استخدم حجم مركز صغير؛ مثال: مخاطرة 0.5-1% من رأس المال لكل صفقة، والوقف عند 1.8142$ (-5.76% من نقطة الدخول)."
+  },
+  "patterns_daily": [
+    {
+      "name": "candlestick_reversal",
+      "name_ar": "شموع انعكاسية (شمعة المطرقة)",
+      "tf": "1D",
+      "confidence": 0.55,
+      "bias": "bullish",
+      "description_ar": "ظهرت شموع انعكاسية إيجابية عند منطقة القاع بتاريخ 2026-12-02 — دليل دخول مشترين.",
+      "levels": null,
+      "status": "confirmed"
+    }
+  ],
+  "patterns_4h": [
+    {
+      "name": "higher_lows",
+      "name_ar": "بنية قيعان صاعدة",
+      "tf": "4H",
+      "confidence": 0.7,
+      "bias": "bullish",
+      "description_ar": "بنية قيعان صاعدة: 2 قاع صاعد منذ بداية القاعدة (1.640 → 1.300) وهو أول دليل على انتقال العرض إلى الطلب.",
+      "levels": {
+        "first_low": 1.64,
+        "last_low": 1.3
+      },
+      "status": "confirmed"
+    },
+    {
+      "name": "volume_dryup",
+      "name_ar": "جفاف حجم ثم انفجار",
+      "tf": "4H",
+      "confidence": 0.65,
+      "bias": "neutral",
+      "description_ar": "جفاف الحجم: أدنى حجم في النصف الأخير من النافذة = 4% من متوسط ما قبله ، ولم يحدث بعد انفجار حجمي (ننتظر تأكيد السيولة).",
+      "levels": null,
+      "status": "forming"
+    },
+    {
+      "name": "double_bottom",
+      "name_ar": "قاع مزدوج (W)",
+      "tf": "4H",
+      "confidence": 0.6,
+      "bias": "bullish",
+      "description_ar": "قاع مزدوج: قاع 1.640 بتاريخ 2026-11-25 وقاع 1.722 بتاريخ 2026-11-30 بفارق 5.0%، وخط العنق عند 1.964 (19.8% فوق القاع). ننتظر إغلاقاً فوق 1.964 لتأكيد الاختراق.",
+      "levels": {
+        "bottom1": 1.64,
+        "bottom2": 1.722,
+        "neckline": 1.964
+      },
+      "status": "forming"
+    },
+    {
+      "name": "candlestick_reversal",
+      "name_ar": "شموع انعكاسية (شمعة المطرقة)",
+      "tf": "4H",
+      "confidence": 0.55,
+      "bias": "bullish",
+      "description_ar": "ظهرت شموع انعكاسية إيجابية عند منطقة القاع بتاريخ 2026-12-03 — دليل دخول مشترين.",
+      "levels": null,
+      "status": "confirmed"
+    },
+    {
+      "name": "descending_channel",
+      "name_ar": "قناة هابطة",
+      "tf": "4H",
+      "confidence": 0.5401095048110108,
+      "bias": "bearish",
+      "description_ar": "قناة هابطة بانحدار -0.12% للشمعة (30 شمعة). سقف القناة عند 2.480 والسعر أسفله بفارق 37.5% — ننتظر اختراقاً بإغلاق.",
+      "levels": {
+        "channel_upper": 2.4797,
+        "channel_mid": 1.9877,
+        "channel_lower": 1.5934
+      },
+      "status": "forming"
+    }
+  ],
+  "h4": {
+    "available": true,
+    "last": 1.55,
+    "rsi": 33.72,
+    "trend": "down",
+    "ema20": 1.9775,
+    "ema50": 2.2146,
+    "rvol": 0.16,
+    "macd_hist": -0.06958,
+    "channel_broken": false,
+    "higher_lows": 3,
+    "bullish_divergence": false,
+    "aligned": false
+  },
+  "why_ar": [
+    "تقسيم عكسي 1-for-4 منفّذ في 2026-11-30 (عمر 5 يوماً) — داخل نافذة الشهرين المطلوبة بالاستراتيجية.",
+    "افتتح يوم التقسيم على 1.81$ وصعد إلى 2.5$ (+38.1%) ثم فشل في الثبات فوق الصعود.",
+    "موجة هبوط 48.0% من القمة 2.5$ إلى القاع المرجعي 1.93$ بتاريخ 2026-12-01 — يحقق شرط 30% على الأقل.",
+    "RSI وصل إلى 38.01 (تشبع بيعي و 0 جلسة تحت 30) والحالي 27.8 ولم يتأكد التحسّن بعد.",
+    "ثبات جلسة واحدة على القاع 1.93$ داخل نطاق 22.5% مع جفاف حجم (52% من المتوسط)، والقاع صامد.",
+    "الانطلاقة بعد الثبات: +2.1% من إغلاق القاعدة (2.35$) إلى 2.4$ (2026-12-03) — أقل من المستهدف (20%) قليلاً.",
+    "أقرب مقاومة عند 2.365$ (تشكّلت 2026-12-02) — على 22.5% من الدعم الرئيسي، واختُبرها السعر في 2026-12-03 عند 2.4$ وتوقف عندها بفارق 1.5% ثم تراجع.",
+    "⚠ كسر الدعم الرئيسي إلى 1.3$ دون استعادة — فشل التسلسل وإلغاء السيناريو.",
+    "حالة التسلسل: انطلاقة ضعيفة (+2% — المستهدف ≈20%).",
+    "تأكيدات فنية: حجم نسبي 17.92x يدعم الحركة.",
+    "فريم 4 ساعات: الاتجاه هابط، RSI 33.72",
+    "عدد الأسهم 573.6K — الفلوت 571.7K سهم.",
+    "البيع المكشوف 5.5% من الفلوت (أيام التغطية 0.08).",
+    "أبرز نموذج فني: شموع انعكاسية (شمعة المطرقة) — ظهرت شموع انعكاسية إيجابية عند منطقة القاع بتاريخ 2026-12-02 — دليل دخول مشترين.",
+    "أخبار سلبية: With a shutdown and job cuts planned, Valion Bio (VBIO) expects annualized opera | Valion Bio Announces One-for-Four Reverse Stock Split - The Globe and Mail",
+    "محفزات إيجابية: Valion Bio's Next-Generation NMR Partnership with LarmorBio Delivers Initial Fea"
+  ],
+  "action_ar": "مرشح GAM للمراجعة في المسار الثانوي فقط؛ لم يجتز الأهلية الصارمة بسبب RSI لم ينزل تحت 30 (أدنى قيمة 38.01) — لا يوجد تشبع بيعي. لا يُعرض كفرصة مؤهلة أو في قائمة المتابعة، وليس توصية أو إشارة دخول.",
+  "note_ar": "",
+  "phase_info": {
+    "key": "REJECTED",
+    "ar": "مستبعد",
+    "color": "#5b6472",
+    "desc": "لم يستوفِ شروط الاستراتيجية (راجع أسباب الاستبعاد)."
+  },
+  "phase_color": "#5b6472"
+}

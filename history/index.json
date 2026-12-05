@@ -1,0 +1,29 @@
+[
+ {
+  "stamp": "2026-12-05_0556",
+  "generated_at_riyadh": "2026-12-05 05:56",
+  "mode": "live",
+  "summary": {
+   "scanned": 24,
+   "with_reverse_split": 24,
+   "eligible": 4,
+   "watchlist": 0,
+   "gam_candidates": 2,
+   "ready": 0,
+   "failed": 2,
+   "avg_score_watchlist": 0,
+   "top_symbol": "SXTC",
+   "eligible_symbols": [
+    "SXTC",
+    "BDRX",
+    "CODX",
+    "LICN"
+   ],
+   "gam_symbols": [
+    "SPWR",
+    "VBIO"
+   ],
+   "ready_symbols": []
+  }
+ }
+]

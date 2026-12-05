@@ -1,0 +1,1125 @@
+{
+  "symbol": "SPWR",
+  "name": "SunPower Inc.",
+  "sector": "Technology",
+  "industry": "Solar",
+  "exchange": "NGM",
+  "data_source": "live",
+  "price_source": "yahoo-finance",
+  "split_source": "yahoo-finance",
+  "fundamentals_source": "yahoo-finance",
+  "news_source": "rss:google+rss:yahoo+sec-edgar+yahoo-finance",
+  "synthetic": false,
+  "as_of": "2026-12-04",
+  "last_close": 3.6,
+  "change_pct": 55.17,
+  "dollar_volume": 2268477.0,
+  "rs_found": true,
+  "rs_date": "2026-11-18",
+  "rs_age_days": 17,
+  "rs_ratio_str": "1-for-35",
+  "rs_ratio": 35.0,
+  "rs_source": "yahoo-finance",
+  "rs_url": "",
+  "rs_open": 3.43,
+  "spike_high": 4.449,
+  "spike_pct": 29.7084,
+  "spike_date": "2026-11-18",
+  "decline_pct": -63.92447602304294,
+  "peak_date": "2026-11-18",
+  "bottom_price": 1.605,
+  "bottom_date": "2026-11-27",
+  "base_sessions": 1,
+  "base_high": 1.96,
+  "base_low": 1.605,
+  "base_range_pct": 22.1184,
+  "base_broken": false,
+  "volume_dryup": 0.072,
+  "atr_pct": 16.27,
+  "rsi_now": 69.99,
+  "rsi_trough": 56.81773953882243,
+  "rsi_trough_date": "2026-11-27",
+  "rsi_sessions_below_30": 0,
+  "rsi_recovered": true,
+  "above_ema9_sessions": 4,
+  "macd_turning": true,
+  "macd_hist": 0.07781,
+  "channel_slope_pct": 11.646,
+  "channel_upper": 2.5248,
+  "channel_broken": true,
+  "rvol": 2.5,
+  "higher_lows": 1,
+  "squeeze": false,
+  "lifecycle_stage": "تجاوز المقاومة بقوة (73.5% فوقها) دون التوقف عندها — بانتظار مقاومة جديدة",
+  "lifecycle_ready": false,
+  "lifecycle_failed": false,
+  "lifecycle_checks": [
+    {
+      "key": "support_hold",
+      "ar": "ثبات على الدعم (أقلها 3 جلسات تداول)",
+      "std": "≥ 3 جلسات داخل ±9% حول الدعم دون كسره",
+      "ok": false,
+      "detail": "جلسة واحدة ثبات على الدعم 1.605",
+      "state": "active"
+    },
+    {
+      "key": "impulse",
+      "ar": "الانطلاقة بعد الثبات (≈20%)",
+      "std": "≥ 15% (المثالي 20%)",
+      "ok": true,
+      "detail": "+129.3% من 1.880 إلى 4.310",
+      "state": "ok"
+    },
+    {
+      "key": "resistance",
+      "ar": "اختبار مقاومة قريبة",
+      "std": "مقاومة ≤ 28% فوق الدعم",
+      "ok": false,
+      "detail": "أقرب مقاومة 2.484 (على 54.8% من الدعم 1.605) — توقف السعر عندها بفارق 73.5%",
+      "state": "pending"
+    },
+    {
+      "key": "pullback",
+      "ar": "العودة لاختبار الدعم الرئيسي",
+      "std": "ملامسة الدعم (تسامح 2%)",
+      "ok": false,
+      "detail": "لم تحدث موجة عائدة بعد",
+      "state": "pending"
+    },
+    {
+      "key": "sweep",
+      "ar": "سحب سيولة تحت الدعم ثم العودة فوقه (أو إعادة اختبار الدعم)",
+      "std": "كسر الدعم ≥ 1% ثم إغلاق فوقه",
+      "ok": false,
+      "detail": "لم يتحقق بعد",
+      "state": "pending"
+    },
+    {
+      "key": "reclaim",
+      "ar": "الاستقرار فوق الدعم بعد السحب",
+      "std": "≥ 1 إغلاق فوق الدعم +0.5%",
+      "ok": false,
+      "detail": "لا يوجد إغلاق استعادة بعد",
+      "state": "pending"
+    }
+  ],
+  "impulse_pct": 129.26,
+  "impulse_high": 4.31,
+  "impulse_date": "2026-12-04",
+  "resistance_level": 2.484,
+  "resistance_distance_pct": 54.77,
+  "resistance_date": "2026-12-03",
+  "pullback_type": null,
+  "pullback_low": null,
+  "pullback_date": null,
+  "sweep_low": null,
+  "sweep_depth_pct": null,
+  "sweep_date": null,
+  "reclaim_level": 1.613,
+  "reclaim_sessions": 0,
+  "reclaim_date": null,
+  "support_level": 1.605,
+  "support_hold_ok": false,
+  "base_close": 1.88,
+  "lifecycle_sequence_ok": false,
+  "resistance_kind": "pivot",
+  "spark": [
+    0.285,
+    0.266,
+    0.271,
+    0.254,
+    0.263,
+    0.246,
+    0.235,
+    0.234,
+    0.233,
+    0.228,
+    0.226,
+    0.227,
+    0.241,
+    0.238,
+    0.243,
+    0.23,
+    0.227,
+    0.226,
+    0.242,
+    0.245,
+    0.275,
+    0.243,
+    0.234,
+    0.23,
+    0.212,
+    0.16,
+    0.123,
+    0.097,
+    4.19,
+    3.8,
+    2.59,
+    2.88,
+    2.57,
+    1.95,
+    1.88,
+    1.74,
+    1.98,
+    2.09,
+    2.32,
+    3.6
+  ],
+  "resistance_tested": false,
+  "resistance_stall_pct": 73.51,
+  "shares_out": 9353225.0,
+  "float_shares": 2658519.0,
+  "market_cap": 33671608.0,
+  "avg_volume": 151223.0,
+  "insider_pct": 20.07,
+  "institutional_pct": 29.9,
+  "short_pct_float": 8.35,
+  "short_as_of": "1794528000",
+  "short_shares": 16083.657142857142,
+  "days_to_cover": 5.75,
+  "short_change_pct": 13.1,
+  "short_volume_ratio": 0.672,
+  "short_source": "yahoo-finance+finra-regsho",
+  "catalysts": [
+    {
+      "symbol": "SPWR",
+      "date": "2027-03-30",
+      "type": "earnings",
+      "title": "موعد الإعلان عن النتائج (تقويم Yahoo)",
+      "sentiment": "neutral",
+      "impact": "high",
+      "source": "yahoo-finance",
+      "url": ""
+    },
+    {
+      "symbol": "SPWR",
+      "date": "2026-12-02",
+      "type": "other",
+      "title": "SunPower Inc. (SPWRW) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "rss:google",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1pak14QzZSMUJSUVROamNKOGw0bktud1FfZ0R5eWw4ZHh4YUU4QVRxbnRRM2paOENZR2pQRl9OaHYxdThyQTRwOG5qWXBadVluZGtj?oc=5"
+    },
+    {
+      "symbol": "SPWR",
+      "date": "2026-12-02",
+      "type": "other",
+      "title": "Stock splits calendar for: - Yahoo Finance UK",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "rss:google",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQNTFHVGhFbEQ1OTNiY2FJXzN1YmxzTmROeEdwbWMtZ1p2R211aEEwdXl4YW5icUl0eGtjbUxkOHEzcFNkS1JaWWlQTzJScktBUEJmb0Y1NDRBTWliV2RFNlNIcW1rZWZLbFlOVVppYkt0NTE3TlRXNGVtWlN4N2dOTk5LY2RkX2VPNVZoWjNSRF8zRVU?oc=5"
+    },
+    {
+      "symbol": "SPWR",
+      "date": "2026-12-02",
+      "type": "other",
+      "title": "Stock splits calendar for: - Yahoo Finance Australia",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "rss:google",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOQUd3Yno4TE9LV0xwSnhzeEtYVDV4Q2Jjbkt6U0pHOS1aeFozaHBJUmFnOElmQXB3LVhaa0ExSjdWNk5sdzM5aDBVZVVEOWQ1Yk9GaFZoZnh2WGc2VDhBd0F5emU0SC1vYl9Hc21VMnJlVjJmLW84T2J3SEdJNkttZmd5Vl9BSDMwMkFvd1RrY0J1RXM?oc=5"
+    },
+    {
+      "symbol": "SPWR",
+      "date": "2026-12-01",
+      "type": "other",
+      "title": "SunPower (SPWR) Stock Gets Fair Value Boost As Analysts Weigh Demand And Cash Pressure",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "yahoo-finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/sunpower-spwr-stock-gets-fair-181019257.html"
+    },
+    {
+      "symbol": "SPWR",
+      "date": "2026-11-27",
+      "type": "offering",
+      "title": "SunPower Receives Notice of Deficiency from Nasdaq Related to Delayed Filing of Quarterly Report on Form 10-Q for Third Quarter 2026",
+      "sentiment": "negative",
+      "impact": "high",
+      "source": "rss:yahoo",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/sunpower-receives-notice-deficiency-nasdaq-182000465.html?.tsrc=rss"
+    },
+    {
+      "symbol": "SPWR",
+      "date": "2026-11-27",
+      "type": "other",
+      "title": "إفصاح SEC: 8-K — CURRENT REPORT",
+      "sentiment": "neutral",
+      "impact": "medium",
+      "source": "sec-edgar",
+      "url": "https://www.sec.gov/Archives/edgar/data/1838987/000121390026124574/ea0313709-8k_sunpower.htm"
+    },
+    {
+      "symbol": "SPWR",
+      "date": "2026-11-22",
+      "type": "other",
+      "title": "SunPower: 3 Key Takeaways for Long-Term Investors",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "yahoo-finance",
+      "url": "https://www.fool.com/earnings/takeaways/2026/11/21/sunpower-3-key-takeaways-for-long-term-investors/"
+    },
+    {
+      "symbol": "SPWR",
+      "date": "2026-11-20",
+      "type": "other",
+      "title": "SunPower (SPWR) Q3 2026 Earnings Call Transcript",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "yahoo-finance",
+      "url": "https://www.fool.com/earnings/call-transcripts/2026/11/20/sunpower-spwr-q3-2026-earnings-call-transcript/"
+    },
+    {
+      "symbol": "SPWR",
+      "date": "2026-11-20",
+      "type": "other",
+      "title": "SunPower Inc. Q3 2026 Earnings Call Summary",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "yahoo-finance",
+      "url": "https://app.moby.co/home/research/tools/earningsCalendar/earnings-sunpower-inc-q3-2026-earnings-call-summary?utm_source=yahoo_finance&utm_medium=rss"
+    },
+    {
+      "symbol": "SPWR",
+      "date": "2026-11-20",
+      "type": "other",
+      "title": "SunPower (SPWR) Q3 2026 Earnings Call Transcript - The Motley Fool",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "rss:google",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQZGRCZnVlVVAxeUVqV29HVzJmenZIRDJrRldSWXRJTUNsd28ySmd1R2oxcVVka19WSi1RS3luRXUxWGdlLWpKcDhhQWVQbXV6NnFPTU5abGdkT3ctVEJuQzJKSEJpNlZhblA1Vl9HWXUydzVxaGZ5UUlpOHl4ckRJZWZzc05HdWJnVUN3RTAwb1hVMlU5Wi00bjd0Um1pd3NFb1NtaFNKUnI?oc=5"
+    },
+    {
+      "symbol": "SPWR",
+      "date": "2026-11-19",
+      "type": "other",
+      "title": "SunPower Reports 18.6% Sequential Revenue Growth to $65.1 Million as Adjusted Operating Loss Narrows",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "yahoo-finance",
+      "url": "https://investorshub.advfn.com/market-news/article/40364/sunpower-reports-18-6-sequential-revenue-growth-to-65-1-million-as-adjusted-operating-loss-narrows"
+    },
+    {
+      "symbol": "SPWR",
+      "date": "2026-11-19",
+      "type": "other",
+      "title": "SunPower Q3’26 Financial Recovery",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "rss:yahoo",
+      "url": "https://finance.yahoo.com/energy/articles/sunpower-q3-26-financial-recovery-120000268.html?.tsrc=rss"
+    },
+    {
+      "symbol": "SPWR",
+      "date": "2026-11-19",
+      "type": "other",
+      "title": "Sunpower Inc earnings missed by $0.70, revenue fell short of estimates - Investing.com",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "rss:google",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPWkxsUXlSSEw0VmpPRTFRdW91YXp3Nk56RU9mYldERTBfYnU2eWxkYXZvVklYQWo5Y1RoQjVVemxXcGIzLTk4dVV1cVE5bFRBT0RMUFJHNTZQTHUxR0NncmxVcnlZTnEtZjdsS2ZibWtKSWUzZW9LZjNFYXVSYk5VRFhKNlhCWTNDUzIzTDhsOVFyUUpaLWJtMDB2amlTLWhhQWVScWxCSV9nMk91bnJnWHExSWpxQQ?oc=5"
+    },
+    {
+      "symbol": "SPWR",
+      "date": "2026-11-19",
+      "type": "other",
+      "title": "A $61.8 million Q4 revenue target is below SunPower's preliminary Q3 revenue of $65.1 million. - Stock Titan",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "rss:google",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOUjJDdnh4a1pGSlF0dUEyOC04aFNBcEp4M2RwRkdvUVNiRjlrcXdZRUI3LXZld3BwUEVCUXB1WEdvU1Zwb2lYUS1RUXFEUDVqcWMzWnFQd244UmtlMWkyY2oyckozUVlrS2VISVBuRWR2WEVvUWZ1M29lZ3Q4a1RRQ0Z4bm0xVUE?oc=5"
+    },
+    {
+      "symbol": "SPWR",
+      "date": "2026-11-18",
+      "type": "earnings",
+      "title": "Helmerich & Payne (HP) Beats Q4 Earnings and Revenue Estimates",
+      "sentiment": "positive",
+      "impact": "medium",
+      "source": "yahoo-finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/helmerich-payne-hp-beats-q4-213002072.html"
+    },
+    {
+      "symbol": "SPWR",
+      "date": "2026-11-18",
+      "type": "other",
+      "title": "SunPower's 1-for-35 reverse split fixes its Nasdaq price but not its quarter - Startup Fortune",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "rss:google",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNRi1wRHRzZS1IdExadlgwZVFIN0ZRWE9pbFBMR2xVa1hqOGdIU3ZRSDB5Y0I5U2tla2FXRXMwM2NETGd2a0JJdzd0R2JfVDRRWXlodWRET2h5X1dBb3FNX0FvQ2F4VzBHdFVuVnJUcExzTnQzT3ZWeWxRZlllaTdaYjZyV0xJN1cwUFJ2QzJPRmdwVXhpWUk3MEpvRFFiblNvSnVfa2Zn?oc=5"
+    },
+    {
+      "symbol": "SPWR",
+      "date": "2026-11-18",
+      "type": "other",
+      "title": "Stock Splits Calendar for: - Yahoo Finance",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "rss:google",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNeFNiM29oWnBjVTMyeS1UZkZpZndKYkJYeExBenp0V2dkNDUwYUZtaVZDUURrLUR0S0ZQcUxJdjRiWjkwd1E5b3MtYXR4LTIxaGctQWxmY2h4eHVnQ1cxNHJaNW9CNWdSMDVCTFljbVNWSHhQVVRIZlpfdzVteXloZzFuWlEyNlI1VXRzR3IzMA?oc=5"
+    },
+    {
+      "symbol": "SPWR",
+      "date": "2026-11-17",
+      "type": "other",
+      "title": "CSLM Acquisition Corp. (SPWR) Dips More Than Broader Market: What You Should Know",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "yahoo-finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/cslm-acquisition-corp-spwr-dips-220002814.html"
+    },
+    {
+      "symbol": "SPWR",
+      "date": "2026-11-17",
+      "type": "other",
+      "title": "SunPower to Report Q3’26 Results November 19",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "rss:yahoo",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/sunpower-report-q3-26-results-213700668.html?.tsrc=rss"
+    },
+    {
+      "symbol": "SPWR",
+      "date": "2026-11-17",
+      "type": "offering",
+      "title": "SunPower Announces 1-for-35 Reverse Stock Split to Regain Nasdaq Compliance - The Globe and Mail",
+      "sentiment": "negative",
+      "impact": "high",
+      "source": "rss:google",
+      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQLWI4MWE3eDJYMnhoR3pIVWFwN0dpUWtnTlRHRHhfTERQZW5hVnVCYkpBZXU3dncxM2o2ZmltMUE0NmpFemctYmhEVXBPejgxM0VReWpQamNySXdZaU54djdGYnhoTTQ2WTdzSzEtdkpySjFYMV96dTQ5MUVOaTZlQzlUejVYUjVXblpJQ3pFdWdXRzhVWE9YVFF2TWticlp5N1ZmZlN3SnNLbGNlTWdDQTJoVjByaEswYzV0d3doYWQzNVRqNnF3Q0l3QUV6TGtOb0kzNWN6bDZkWjVneU9LV2xxY3lzaHJxY0M3dXNLcGFYdw?oc=5"
+    },
+    {
+      "symbol": "SPWR",
+      "date": "2026-11-16",
+      "type": "offering",
+      "title": "SunPower Announces Reverse Stock Split",
+      "sentiment": "negative",
+      "impact": "high",
+      "source": "rss:yahoo",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/sunpower-announces-reverse-stock-split-140400539.html?.tsrc=rss"
+    },
+    {
+      "symbol": "SPWR",
+      "date": "2026-11-16",
+      "type": "offering",
+      "title": "SunPower Announces Reverse Stock Split - WBOC TV",
+      "sentiment": "negative",
+      "impact": "high",
+      "source": "rss:google",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQQThTUEZXSzQzWnJpWHN2SFJMVXdmTlZTTzdDc3ZZTWNfV1lqZDZwc3BXaFBOSG44WmdkemJ2dTh2ZXhydWxRcl9uYVp2ZHhMVUZvVGN2VWRra2pvdXROdjRnSlRpS0JkbnZBOG5xcWN1NTdrYnpmZXRoRXZqSXZ2cllXOHVramdHSHVtWTU5X2JreXNhcDR1cHM2V2xod01NNjFta1FXUnhKQnNLSzhBRjRXZmN5Y0o0M1l4RFFuT0ZqQy1DcjdMUHFCdlJMZTk4M0N4Y0FhQQ?oc=5"
+    },
+    {
+      "symbol": "SPWR",
+      "date": "2026-11-12",
+      "type": "other",
+      "title": "إفصاح SEC: NT 10-Q — NOTIFICATION OF LATE FILING",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "sec-edgar",
+      "url": "https://www.sec.gov/Archives/edgar/data/1838987/000121390026118944/ea0312097-nt10q_sunpower.htm"
+    },
+    {
+      "symbol": "SPWR",
+      "date": "2026-11-11",
+      "type": "other",
+      "title": "CSLM Acquisition Corp. (SPWR) Stock Dips While Market Gains: Key Facts",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "yahoo-finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/cslm-acquisition-corp-spwr-stock-220002973.html"
+    },
+    {
+      "symbol": "SPWR",
+      "date": "2026-11-09",
+      "type": "other",
+      "title": "إفصاح SEC: EFFECT",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "sec-edgar",
+      "url": "https://www.sec.gov/Archives/edgar/data/1838987/999999999526003489/xslEFFECTX01/primary_doc.xml"
+    },
+    {
+      "symbol": "SPWR",
+      "date": "2026-11-09",
+      "type": "offering",
+      "title": "إفصاح SEC: 424B3 — PROSPECTUS",
+      "sentiment": "negative",
+      "impact": "high",
+      "source": "sec-edgar",
+      "url": "https://www.sec.gov/Archives/edgar/data/1838987/000121390026117554/ea0311538-424b3_sunpower.htm"
+    },
+    {
+      "symbol": "SPWR",
+      "date": "2026-11-05",
+      "type": "other",
+      "title": "CSLM Acquisition Corp. (SPWR) Rises As Market Takes a Dip: Key Facts",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "yahoo-finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/cslm-acquisition-corp-spwr-rises-220003071.html"
+    },
+    {
+      "symbol": "SPWR",
+      "date": "2026-11-04",
+      "type": "other",
+      "title": "Why Did Enphase Stock Jump?",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "yahoo-finance",
+      "url": "https://www.trefis.com/stock/enph/articles/622645/why-did-enphase-stock-jump/2026-11-04"
+    },
+    {
+      "symbol": "SPWR",
+      "date": "2026-11-02",
+      "type": "other",
+      "title": "Menlo Microsystems Appoints John B. Kennedy as Chief Financial Officer",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "rss:yahoo",
+      "url": "https://finance.yahoo.com/technology/articles/menlo-microsystems-appoints-john-b-130000288.html?.tsrc=rss"
+    },
+    {
+      "symbol": "SPWR",
+      "date": "2026-11-02",
+      "type": "other",
+      "title": "إفصاح SEC: S-8 — REGISTRATION STATEMENT",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "sec-edgar",
+      "url": "https://www.sec.gov/Archives/edgar/data/1838987/000121390026114543/ea0308685-s8_sunpower.htm"
+    },
+    {
+      "symbol": "SPWR",
+      "date": "2026-11-02",
+      "type": "offering",
+      "title": "إفصاح SEC: S-1 — REGISTRATION STATEMENT",
+      "sentiment": "negative",
+      "impact": "high",
+      "source": "sec-edgar",
+      "url": "https://www.sec.gov/Archives/edgar/data/1838987/000121390026114542/ea0308685-s1_sunpower.htm"
+    },
+    {
+      "symbol": "SPWR",
+      "date": "2026-10-29",
+      "type": "other",
+      "title": "CSLM Acquisition Corp. (SPWR) Increases Despite Market Slip: Here's What You Need to Know",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "yahoo-finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/cslm-acquisition-corp-spwr-increases-210002720.html"
+    },
+    {
+      "symbol": "SPWR",
+      "date": "2026-10-29",
+      "type": "other",
+      "title": "TCL Zhonghuan Showcases Next-Gen Solar Technology and Smart Energy Solutions at All Energy 2026",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "rss:yahoo",
+      "url": "https://finance.yahoo.com/energy/articles/tcl-zhonghuan-showcases-next-gen-104000770.html?.tsrc=rss"
+    },
+    {
+      "symbol": "SPWR",
+      "date": "2026-10-28",
+      "type": "other",
+      "title": "CSLM Acquisition Corp. (SPWR) Stock Sinks As Market Gains: What You Should Know",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "yahoo-finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/cslm-acquisition-corp-spwr-stock-211501752.html"
+    },
+    {
+      "symbol": "SPWR",
+      "date": "2026-10-27",
+      "type": "contract",
+      "title": "This Week In Energy Transition - SunPower Expands in Texas with Strategic Solar Collaborations",
+      "sentiment": "positive",
+      "impact": "medium",
+      "source": "yahoo-finance",
+      "url": "https://finance.yahoo.com/energy/articles/week-energy-transition-sunpower-expands-113719902.html"
+    },
+    {
+      "symbol": "SPWR",
+      "date": "2026-10-27",
+      "type": "contract",
+      "title": "SunPower Expands in Texas with SOLRITE Virtual Power Plant Partnership",
+      "sentiment": "positive",
+      "impact": "medium",
+      "source": "rss:yahoo",
+      "url": "https://finance.yahoo.com/energy/articles/sunpower-expands-texas-solrite-virtual-110000180.html?.tsrc=rss"
+    },
+    {
+      "symbol": "SPWR",
+      "date": "2026-10-25",
+      "type": "earnings",
+      "title": "SunPower (SPWR) Stock Fair Value Moves Lower After Analyst Target Cuts",
+      "sentiment": "negative",
+      "impact": "medium",
+      "source": "yahoo-finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/sunpower-spwr-stock-fair-value-032016204.html"
+    },
+    {
+      "symbol": "SPWR",
+      "date": "2026-10-05",
+      "type": "other",
+      "title": "إفصاح SEC: ARS — FORM ARS",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "sec-edgar",
+      "url": "https://www.sec.gov/Archives/edgar/data/1838987/000121390026106631/ea0305623-04.pdf"
+    },
+    {
+      "symbol": "SPWR",
+      "date": "2026-09-28",
+      "type": "other",
+      "title": "إفصاح SEC: DEF 14A — PROXY STATEMENT",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "sec-edgar",
+      "url": "https://www.sec.gov/Archives/edgar/data/1838987/000121390026104038/ea0305623-03.htm"
+    }
+  ],
+  "dilution": [
+    {
+      "symbol": "SPWR",
+      "kind": "news-offering",
+      "date": "2026-11-27",
+      "title": "SunPower Receives Notice of Deficiency from Nasdaq Related to Delayed Filing of Quarterly Report on Form 10-Q for Third Quarter 2026",
+      "severity": "high",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/sunpower-receives-notice-deficiency-nasdaq-182000465.html?.tsrc=rss",
+      "source": "rss:yahoo"
+    },
+    {
+      "symbol": "SPWR",
+      "kind": "news-offering",
+      "date": "2026-11-17",
+      "title": "SunPower Announces 1-for-35 Reverse Stock Split to Regain Nasdaq Compliance - The Globe and Mail",
+      "severity": "high",
+      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQLWI4MWE3eDJYMnhoR3pIVWFwN0dpUWtnTlRHRHhfTERQZW5hVnVCYkpBZXU3dncxM2o2ZmltMUE0NmpFemctYmhEVXBPejgxM0VReWpQamNySXdZaU54djdGYnhoTTQ2WTdzSzEtdkpySjFYMV96dTQ5MUVOaTZlQzlUejVYUjVXblpJQ3pFdWdXRzhVWE9YVFF2TWticlp5N1ZmZlN3SnNLbGNlTWdDQTJoVjByaEswYzV0d3doYWQzNVRqNnF3Q0l3QUV6TGtOb0kzNWN6bDZkWjVneU9LV2xxY3lzaHJxY0M3dXNLcGFYdw?oc=5",
+      "source": "rss:google"
+    },
+    {
+      "symbol": "SPWR",
+      "kind": "news-offering",
+      "date": "2026-11-16",
+      "title": "SunPower Announces Reverse Stock Split",
+      "severity": "high",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/sunpower-announces-reverse-stock-split-140400539.html?.tsrc=rss",
+      "source": "rss:yahoo"
+    },
+    {
+      "symbol": "SPWR",
+      "kind": "news-offering",
+      "date": "2026-11-16",
+      "title": "SunPower Announces Reverse Stock Split - WBOC TV",
+      "severity": "high",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQQThTUEZXSzQzWnJpWHN2SFJMVXdmTlZTTzdDc3ZZTWNfV1lqZDZwc3BXaFBOSG44WmdkemJ2dTh2ZXhydWxRcl9uYVp2ZHhMVUZvVGN2VWRra2pvdXROdjRnSlRpS0JkbnZBOG5xcWN1NTdrYnpmZXRoRXZqSXZ2cllXOHVramdHSHVtWTU5X2JreXNhcDR1cHM2V2xod01NNjFta1FXUnhKQnNLSzhBRjRXZmN5Y0o0M1l4RFFuT0ZqQy1DcjdMUHFCdlJMZTk4M0N4Y0FhQQ?oc=5",
+      "source": "rss:google"
+    },
+    {
+      "symbol": "SPWR",
+      "kind": "delay",
+      "date": "2026-11-12",
+      "title": "تأخير في تقديم NT 10-Q (مخاطر امتثال)",
+      "severity": "high",
+      "url": "https://www.sec.gov/Archives/edgar/data/1838987/000121390026118944/ea0312097-nt10q_sunpower.htm",
+      "source": "sec-edgar"
+    },
+    {
+      "symbol": "SPWR",
+      "kind": "effectiveness",
+      "date": "2026-11-09",
+      "title": "إفصاح EFFECT",
+      "severity": "medium",
+      "url": "https://www.sec.gov/Archives/edgar/data/1838987/999999999526003489/xslEFFECTX01/primary_doc.xml",
+      "source": "sec-edgar"
+    },
+    {
+      "symbol": "SPWR",
+      "kind": "424B3",
+      "date": "2026-11-09",
+      "title": "إفصاح 424B3 — PROSPECTUS",
+      "severity": "medium",
+      "url": "https://www.sec.gov/Archives/edgar/data/1838987/000121390026117554/ea0311538-424b3_sunpower.htm",
+      "source": "sec-edgar"
+    },
+    {
+      "symbol": "SPWR",
+      "kind": "S-1",
+      "date": "2026-11-02",
+      "title": "إفصاح S-1 — REGISTRATION STATEMENT",
+      "severity": "medium",
+      "url": "https://www.sec.gov/Archives/edgar/data/1838987/000121390026114542/ea0308685-s1_sunpower.htm",
+      "source": "sec-edgar"
+    },
+    {
+      "symbol": "SPWR",
+      "kind": "424B3",
+      "date": "2026-09-18",
+      "title": "إفصاح 424B3 — PROSPECTUS SUPPLEMENT",
+      "severity": "medium",
+      "url": "https://www.sec.gov/Archives/edgar/data/1838987/000121390026101076/ea030582408-424b3_sunpower.htm",
+      "source": "sec-edgar"
+    },
+    {
+      "symbol": "SPWR",
+      "kind": "news-offering",
+      "date": "2026-09-04",
+      "title": "SunPower Shares Fall 17.2% Following $26.2 Million Private Placement - Yahoo Finance",
+      "severity": "high",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNSlFtZkhVcHFOS2g3TC1nNjdOU1dNZk9YdVhLT3d4TzFIdTRURzhkMHRhR05vd2hCX2I5QWxUbE5CRTBKNXBub2NOSzVmbVlmb2VTNEJMREd4U19YX1poT3F1ZTBHZEpiWGoxQWxhMmZ3UW5IcHVIZGE0UFpYbmtOR29WenU3a0UxZlRPR1RSUkdjS1pi?oc=5",
+      "source": "rss:google"
+    },
+    {
+      "symbol": "SPWR",
+      "kind": "offering",
+      "date": "2026-09-04",
+      "title": "SunPower Shares Fall 17.2% Following $26.2 Million Private Placement",
+      "severity": "high",
+      "url": "https://investorshub.advfn.com/market-news/article/35688/sunpower-shares-fall-17-2-following-26-2-million-private-placement",
+      "source": "yahoo-finance"
+    },
+    {
+      "symbol": "SPWR",
+      "kind": "8-K",
+      "date": "2026-09-03",
+      "title": "8-K بند 1.01,3.02,7.01,9.01 — اتفاقية/إصدار أسهم",
+      "severity": "medium",
+      "url": "https://www.sec.gov/Archives/edgar/data/1838987/000121390026097221/ea0304479-8k_sunpower.htm",
+      "source": "sec-edgar"
+    },
+    {
+      "symbol": "SPWR",
+      "kind": "8-K",
+      "date": "2026-08-28",
+      "title": "8-K بند 1.01,3.02,9.01 — اتفاقية/إصدار أسهم",
+      "severity": "medium",
+      "url": "https://www.sec.gov/Archives/edgar/data/1838987/000121390026095088/ea0303825-8k_sunpower.htm",
+      "source": "sec-edgar"
+    },
+    {
+      "symbol": "SPWR",
+      "kind": "8-K",
+      "date": "2026-08-10",
+      "title": "8-K بند 1.01,3.02 — اتفاقية/إصدار أسهم",
+      "severity": "medium",
+      "url": "https://www.sec.gov/Archives/edgar/data/1838987/000121390026087285/ea0301340-8k_sunpower.htm",
+      "source": "sec-edgar"
+    },
+    {
+      "symbol": "SPWR",
+      "kind": "offering",
+      "date": "2026-08-04",
+      "title": "SunPower bankruptcy left one homebuyer with rooftop panels, title questions, and possible debt",
+      "severity": "high",
+      "url": "https://finance.yahoo.com/real-estate/articles/sunpower-bankruptcy-left-one-homebuyer-054100830.html",
+      "source": "yahoo-finance"
+    }
+  ],
+  "risk_flags": [
+    "⚠ طرح أسهم/تخفيف عالي الخطورة خلال 10 أيام: SunPower Receives Notice of Deficiency from Nasdaq Related to Delayed ",
+    "محفزات قادمة: 2027-03-30 موعد الإعلان عن النتائج (تقويم Yahoo)"
+  ],
+  "positive_news": [
+    {
+      "symbol": "SPWR",
+      "date": "2026-11-18",
+      "type": "earnings",
+      "title": "Helmerich & Payne (HP) Beats Q4 Earnings and Revenue Estimates",
+      "sentiment": "positive",
+      "impact": "medium",
+      "source": "yahoo-finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/helmerich-payne-hp-beats-q4-213002072.html"
+    },
+    {
+      "symbol": "SPWR",
+      "date": "2026-10-27",
+      "type": "contract",
+      "title": "This Week In Energy Transition - SunPower Expands in Texas with Strategic Solar Collaborations",
+      "sentiment": "positive",
+      "impact": "medium",
+      "source": "yahoo-finance",
+      "url": "https://finance.yahoo.com/energy/articles/week-energy-transition-sunpower-expands-113719902.html"
+    },
+    {
+      "symbol": "SPWR",
+      "date": "2026-10-27",
+      "type": "contract",
+      "title": "SunPower Expands in Texas with SOLRITE Virtual Power Plant Partnership",
+      "sentiment": "positive",
+      "impact": "medium",
+      "source": "rss:yahoo",
+      "url": "https://finance.yahoo.com/energy/articles/sunpower-expands-texas-solrite-virtual-110000180.html?.tsrc=rss"
+    }
+  ],
+  "negative_news": [
+    {
+      "symbol": "SPWR",
+      "date": "2026-11-27",
+      "type": "offering",
+      "title": "SunPower Receives Notice of Deficiency from Nasdaq Related to Delayed Filing of Quarterly Report on Form 10-Q for Third Quarter 2026",
+      "sentiment": "negative",
+      "impact": "high",
+      "source": "rss:yahoo",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/sunpower-receives-notice-deficiency-nasdaq-182000465.html?.tsrc=rss"
+    },
+    {
+      "symbol": "SPWR",
+      "date": "2026-11-17",
+      "type": "offering",
+      "title": "SunPower Announces 1-for-35 Reverse Stock Split to Regain Nasdaq Compliance - The Globe and Mail",
+      "sentiment": "negative",
+      "impact": "high",
+      "source": "rss:google",
+      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQLWI4MWE3eDJYMnhoR3pIVWFwN0dpUWtnTlRHRHhfTERQZW5hVnVCYkpBZXU3dncxM2o2ZmltMUE0NmpFemctYmhEVXBPejgxM0VReWpQamNySXdZaU54djdGYnhoTTQ2WTdzSzEtdkpySjFYMV96dTQ5MUVOaTZlQzlUejVYUjVXblpJQ3pFdWdXRzhVWE9YVFF2TWticlp5N1ZmZlN3SnNLbGNlTWdDQTJoVjByaEswYzV0d3doYWQzNVRqNnF3Q0l3QUV6TGtOb0kzNWN6bDZkWjVneU9LV2xxY3lzaHJxY0M3dXNLcGFYdw?oc=5"
+    },
+    {
+      "symbol": "SPWR",
+      "date": "2026-11-16",
+      "type": "offering",
+      "title": "SunPower Announces Reverse Stock Split",
+      "sentiment": "negative",
+      "impact": "high",
+      "source": "rss:yahoo",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/sunpower-announces-reverse-stock-split-140400539.html?.tsrc=rss"
+    },
+    {
+      "symbol": "SPWR",
+      "date": "2026-11-16",
+      "type": "offering",
+      "title": "SunPower Announces Reverse Stock Split - WBOC TV",
+      "sentiment": "negative",
+      "impact": "high",
+      "source": "rss:google",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQQThTUEZXSzQzWnJpWHN2SFJMVXdmTlZTTzdDc3ZZTWNfV1lqZDZwc3BXaFBOSG44WmdkemJ2dTh2ZXhydWxRcl9uYVp2ZHhMVUZvVGN2VWRra2pvdXROdjRnSlRpS0JkbnZBOG5xcWN1NTdrYnpmZXRoRXZqSXZ2cllXOHVramdHSHVtWTU5X2JreXNhcDR1cHM2V2xod01NNjFta1FXUnhKQnNLSzhBRjRXZmN5Y0o0M1l4RFFuT0ZqQy1DcjdMUHFCdlJMZTk4M0N4Y0FhQQ?oc=5"
+    },
+    {
+      "symbol": "SPWR",
+      "date": "2026-11-09",
+      "type": "offering",
+      "title": "إفصاح SEC: 424B3 — PROSPECTUS",
+      "sentiment": "negative",
+      "impact": "high",
+      "source": "sec-edgar",
+      "url": "https://www.sec.gov/Archives/edgar/data/1838987/000121390026117554/ea0311538-424b3_sunpower.htm"
+    },
+    {
+      "symbol": "SPWR",
+      "date": "2026-11-02",
+      "type": "offering",
+      "title": "إفصاح SEC: S-1 — REGISTRATION STATEMENT",
+      "sentiment": "negative",
+      "impact": "high",
+      "source": "sec-edgar",
+      "url": "https://www.sec.gov/Archives/edgar/data/1838987/000121390026114542/ea0308685-s1_sunpower.htm"
+    },
+    {
+      "symbol": "SPWR",
+      "date": "2026-10-25",
+      "type": "earnings",
+      "title": "SunPower (SPWR) Stock Fair Value Moves Lower After Analyst Target Cuts",
+      "sentiment": "negative",
+      "impact": "medium",
+      "source": "yahoo-finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/sunpower-spwr-stock-fair-value-032016204.html"
+    }
+  ],
+  "phase": 7,
+  "display_phase": 7,
+  "phase_key": "REJECTED",
+  "phase_ar": "مستبعد",
+  "eligible": false,
+  "watchlist": false,
+  "gam_candidate": true,
+  "gam_reasons": [
+    "RSI لم ينزل تحت 30 (أدنى قيمة 56.82) — لا يوجد تشبع بيعي"
+  ],
+  "gam_rsi_scope": "current_scan_price_series",
+  "rejection_codes": [
+    "rsi"
+  ],
+  "rejections": [
+    "RSI لم ينزل تحت 30 (أدنى قيمة 56.82) — لا يوجد تشبع بيعي"
+  ],
+  "core_filters": [
+    {
+      "key": "price",
+      "label_ar": "السعر ضمن نطاق البيني",
+      "rule_ar": "1$ ≤ آخر إغلاق ≤ 5$ (الحدان مشمولان)",
+      "value": 3.6,
+      "display": "3.6000$",
+      "ok": true,
+      "data_available": true,
+      "reason": ""
+    },
+    {
+      "key": "reverse_split",
+      "label_ar": "تقسيم عكسي منفّذ حديثاً",
+      "rule_ar": "تقسيم عكسي منفّذ خلال ≤ 60 يوماً وبعامل > 1",
+      "value": 17,
+      "display": "1-for-35 · 2026-11-18 · عمر 17 يوم",
+      "ok": true,
+      "data_available": true,
+      "reason": ""
+    },
+    {
+      "key": "decline",
+      "label_ar": "هبوط كافٍ من قمة ما بعد التقسيم",
+      "rule_ar": "هبوط ≥ 30% من أعلى قمة بعد التقسيم",
+      "value": -63.9245,
+      "display": "63.92% من قمة ما بعد التقسيم · القمة 4.4490$",
+      "ok": true,
+      "data_available": true,
+      "reason": ""
+    },
+    {
+      "key": "rsi",
+      "label_ar": "تشبع بيعي أثناء تكوّن القاع",
+      "rule_ar": "RSI(14) < 30 أثناء تكوّن القاع",
+      "value": 56.8177,
+      "display": "أدنى RSI 56.82 (2026-11-27)",
+      "ok": false,
+      "data_available": true,
+      "reason": "RSI لم ينزل تحت 30 (أدنى قيمة 56.82) — لا يوجد تشبع بيعي"
+    },
+    {
+      "key": "short_shares",
+      "label_ar": "انخفاض الأسهم المكشوفة",
+      "rule_ar": "عدد الأسهم المكشوفة < 20,000 سهم (حصرياً)",
+      "value": 16083.6571,
+      "display": "16,084 سهم",
+      "ok": true,
+      "data_available": true,
+      "reason": ""
+    }
+  ],
+  "notes": [
+    "تسلسل «جاهز فنياً» قيد التكوّن — تجاوز المقاومة بقوة (73.5% فوقها) دون التوقف عندها — بانتظار مقاومة جديدة",
+    "الثبات على القاع جلسة واحدة — لم يكتمل شرط 3 جلسات بعد (مرحلة تكوّن القاعدة)",
+    "تقرير الأسهم المكشوفة (2026-11-13) سابق للتقسيم العكسي (2026-11-18) — عُدّل 562,928 ÷ 35 = 16,084 سهماً",
+    "مرشح GAM للمراجعة فقط — غير مؤهل وفق الشروط الصارمة، وليس فرصة أو توصية. تقييم RSI مبني على بيانات السعر في المسح الحالي ولا تُحفظ حالات رفض تاريخية بين المسوح."
+  ],
+  "score": 40.0,
+  "grade": "D",
+  "breakdown": [
+    {
+      "key": "volume",
+      "ar": "جفاف الحجم",
+      "score": 100.0,
+      "weight": 25,
+      "detail": "أدنى جفاف مستخدم (3 جلسات / 20 سابقة): 0.07 · قاعدة القاع: 0.07",
+      "points": 25.0
+    },
+    {
+      "key": "patterns",
+      "ar": "النماذج الفنية البديلة",
+      "score": 0.0,
+      "weight": 35,
+      "detail": "لا نموذج مؤكد/متكوّن — صفر نقاط؛ لا استبعاد",
+      "points": 0.0
+    },
+    {
+      "key": "support",
+      "ar": "اختبار الدعم وسحب السيولة",
+      "score": 0,
+      "weight": 25,
+      "detail": "اختبار دعم: لا · سحب واستعادة: لا",
+      "points": 0.0
+    },
+    {
+      "key": "ema",
+      "ar": "تفاعل EMA 20 / 30 / 50",
+      "score": 100.0,
+      "weight": 15,
+      "detail": "EMA20: فوقه / صاعد · EMA30: فوقه / صاعد · EMA50: فوقه / صاعد",
+      "points": 15.0
+    }
+  ],
+  "confirmations": [
+    "إغلاق 4 جلسات فوق EMA9",
+    "MACD يتجه للتحسّن",
+    "اختراق سقف القناة الهابطة",
+    "RSI خرج من التشبع البيعي وتحسّن",
+    "1 قاع صاعد في البنية",
+    "حجم نسبي 2.5x يدعم الحركة",
+    "انطلاقة +129% بعد الثبات (التسلسل قيد التكوين)"
+  ],
+  "levels": {
+    "trigger": 4.3617,
+    "entry_zone": [
+      3.5243,
+      4.3617
+    ],
+    "stop": 3.4894,
+    "stop_pct": -20.0,
+    "stop_structural": 1.518,
+    "stop_structural_pct": -65.2,
+    "targets": {
+      "t1_382": 2.6914,
+      "t2_618": 3.3626,
+      "t3_full": 4.449
+    },
+    "rr_t1": -1.91,
+    "rr_t2": -1.15,
+    "risk_per_share": 0.8723,
+    "reward_t2_per_share": -0.9991,
+    "atr_pct": 16.27,
+    "bottom": 1.605,
+    "peak": 4.449,
+    "last": 3.6,
+    "base_high": 1.96,
+    "ema9": 2.3693,
+    "ema20": 1.8413,
+    "support": 1.605,
+    "impulse_high": 4.31,
+    "resistance": 2.484,
+    "sweep_low": null,
+    "reclaim_level": 1.613,
+    "position_note_ar": "مخاطرة السهم عالية (ATR 16.3%) — استخدم حجم مركز صغير؛ مثال: مخاطرة 0.5-1% من رأس المال لكل صفقة، والوقف عند 3.4894$ (-20.0% من نقطة الدخول)."
+  },
+  "patterns_daily": [
+    {
+      "name": "candlestick_reversal",
+      "name_ar": "شموع انعكاسية (شمعة المطرقة، ابتلاع شرائي)",
+      "tf": "1D",
+      "confidence": 0.7,
+      "bias": "bullish",
+      "description_ar": "ظهرت شموع انعكاسية إيجابية عند منطقة القاع بتاريخ 2026-11-27، 2026-12-01 — دليل دخول مشترين.",
+      "levels": null,
+      "status": "confirmed"
+    },
+    {
+      "name": "descending_channel",
+      "name_ar": "قناة هابطة",
+      "tf": "1D",
+      "confidence": 0.65,
+      "bias": "bearish",
+      "description_ar": "قناة هابطة بانحدار -2.08% للشمعة (30 شمعة). سقف القناة عند 3.981 والسعر أسفله بفارق 9.6% — ننتظر اختراقاً بإغلاق.",
+      "levels": {
+        "channel_upper": 3.981,
+        "channel_mid": 2.4629,
+        "channel_lower": 1.5238
+      },
+      "status": "forming"
+    },
+    {
+      "name": "higher_lows",
+      "name_ar": "بنية قيعان صاعدة",
+      "tf": "1D",
+      "confidence": 0.55,
+      "bias": "bullish",
+      "description_ar": "بنية قيعان صاعدة: 1 قاع صاعد منذ بداية القاعدة (1.605 → 1.670) وهو أول دليل على انتقال العرض إلى الطلب.",
+      "levels": {
+        "first_low": 1.605,
+        "last_low": 1.67
+      },
+      "status": "confirmed"
+    }
+  ],
+  "patterns_4h": [
+    {
+      "name": "double_bottom",
+      "name_ar": "قاع مزدوج (W)",
+      "tf": "4H",
+      "confidence": 0.9,
+      "bias": "bullish",
+      "description_ar": "قاع مزدوج: قاع 1.610 بتاريخ 2026-11-27 وقاع 1.670 بتاريخ 2026-12-01 بفارق 3.7%، وخط العنق عند 2.030 (26.1% فوق القاع). تم اختراق خط العنق → النموذج مكتمل.",
+      "levels": {
+        "bottom1": 1.6099,
+        "bottom2": 1.67,
+        "neckline": 2.03
+      },
+      "status": "confirmed"
+    },
+    {
+      "name": "candlestick_reversal",
+      "name_ar": "شموع انعكاسية (شمعة المطرقة، نجمة الصباح)",
+      "tf": "4H",
+      "confidence": 0.7,
+      "bias": "bullish",
+      "description_ar": "ظهرت شموع انعكاسية إيجابية عند منطقة القاع بتاريخ 2026-12-03، 2026-12-04 — دليل دخول مشترين.",
+      "levels": null,
+      "status": "confirmed"
+    },
+    {
+      "name": "higher_lows",
+      "name_ar": "بنية قيعان صاعدة",
+      "tf": "4H",
+      "confidence": 0.7,
+      "bias": "bullish",
+      "description_ar": "بنية قيعان صاعدة: 2 قاع صاعد منذ بداية القاعدة (1.610 → 2.050) وهو أول دليل على انتقال العرض إلى الطلب.",
+      "levels": {
+        "first_low": 1.6099,
+        "last_low": 2.05
+      },
+      "status": "confirmed"
+    },
+    {
+      "name": "descending_channel",
+      "name_ar": "قناة هابطة",
+      "tf": "4H",
+      "confidence": 0.65,
+      "bias": "bearish",
+      "description_ar": "قناة هابطة بانحدار -1.57% للشمعة (30 شمعة). سقف القناة عند 4.419 والسعر أسفله بفارق 18.3% — ننتظر اختراقاً بإغلاق.",
+      "levels": {
+        "channel_upper": 4.4194,
+        "channel_mid": 2.7745,
+        "channel_lower": 1.7418
+      },
+      "status": "forming"
+    },
+    {
+      "name": "volume_dryup",
+      "name_ar": "جفاف حجم ثم انفجار",
+      "tf": "4H",
+      "confidence": 0.65,
+      "bias": "neutral",
+      "description_ar": "جفاف الحجم: أدنى حجم في النصف الأخير من النافذة = 28% من متوسط ما قبله ، ولم يحدث بعد انفجار حجمي (ننتظر تأكيد السيولة).",
+      "levels": null,
+      "status": "forming"
+    }
+  ],
+  "h4": {
+    "available": true,
+    "last": 3.61,
+    "rsi": 63.04,
+    "trend": "neutral",
+    "ema20": 2.7026,
+    "ema50": 3.7659,
+    "rvol": 0.6,
+    "macd_hist": 0.31848,
+    "channel_broken": false,
+    "higher_lows": 4,
+    "bullish_divergence": false,
+    "aligned": false
+  },
+  "why_ar": [
+    "تقسيم عكسي 1-for-35 منفّذ في 2026-11-18 (عمر 17 يوماً) — داخل نافذة الشهرين المطلوبة بالاستراتيجية.",
+    "افتتح يوم التقسيم على 3.43$ وصعد إلى 4.449$ (+29.7%) ثم فشل في الثبات فوق الصعود.",
+    "موجة هبوط 63.9% من القمة 4.449$ إلى القاع المرجعي 1.605$ بتاريخ 2026-11-27 — هبوط يتجاوز شرط 50% (سيناريو مثالي).",
+    "RSI وصل إلى 56.82 (تشبع بيعي و 0 جلسة تحت 30) والحالي 69.99 مع بدء التحسّن.",
+    "ثبات جلسة واحدة على القاع 1.605$ داخل نطاق 22.1% مع جفاف حجم (7% من المتوسط)، والقاع صامد.",
+    "الانطلاقة بعد الثبات: +129.3% من إغلاق القاعدة (1.88$) إلى 4.31$ (2026-12-04) — أعلى من المستهدف قليلاً.",
+    "أقرب مقاومة عند 2.484$ (تشكّلت 2026-12-03) — على 54.8% من الدعم الرئيسي، واختُبرها السعر في 2026-12-04 عند 4.31$ وتوقف عندها بفارق 73.5% ثم تراجع.",
+    "حالة التسلسل: تجاوز المقاومة بقوة (73.5% فوقها) دون التوقف عندها — بانتظار مقاومة جديدة.",
+    "تأكيدات فنية: إغلاق 4 جلسات فوق EMA9، MACD يتجه للتحسّن، اختراق سقف القناة الهابطة، RSI خرج من التشبع البيعي وتحسّن، 1 قاع صاعد في البنية، حجم نسبي 2.5x يدعم الحركة، انطلاقة +129% بعد الثبات (التسلسل قيد التكوين).",
+    "فريم 4 ساعات: الاتجاه عرضي، RSI 63.04",
+    "عدد الأسهم 9.35M — الفلوت 2.66M سهم.",
+    "البيع المكشوف 8.3% من الفلوت (أيام التغطية 5.75).",
+    "أبرز نموذج فني: شموع انعكاسية (شمعة المطرقة، ابتلاع شرائي) — ظهرت شموع انعكاسية إيجابية عند منطقة القاع بتاريخ 2026-11-27، 2026-12-01 — دليل دخول مشترين.",
+    "أخبار سلبية: SunPower Receives Notice of Deficiency from Nasdaq Related to Delayed Filing of  | SunPower Announces 1-for-35 Reverse Stock Split to Regain Nasdaq Compliance - Th",
+    "محفزات إيجابية: Helmerich & Payne (HP) Beats Q4 Earnings and Revenue Estimates | This Week In Energy Transition - SunPower Expands in Texas with Strategic Solar "
+  ],
+  "action_ar": "مرشح GAM للمراجعة في المسار الثانوي فقط؛ لم يجتز الأهلية الصارمة بسبب RSI لم ينزل تحت 30 (أدنى قيمة 56.82) — لا يوجد تشبع بيعي. لا يُعرض كفرصة مؤهلة أو في قائمة المتابعة، وليس توصية أو إشارة دخول.",
+  "note_ar": "",
+  "phase_info": {
+    "key": "REJECTED",
+    "ar": "مستبعد",
+    "color": "#5b6472",
+    "desc": "لم يستوفِ شروط الاستراتيجية (راجع أسباب الاستبعاد)."
+  },
+  "phase_color": "#5b6472"
+}
