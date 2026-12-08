@@ -1,5 +1,5 @@
 {
- "generated_at_riyadh": "2026-12-08 06:09",
+ "generated_at_riyadh": "2026-12-08 08:39",
  "mode": "live",
  "sources": {
   "mode_setting": "live",
@@ -10,14 +10,14 @@
     "name": "yahoo-finance",
     "ok": true,
     "detail": "",
-    "latency_ms": 58,
+    "latency_ms": 60,
     "source_kind": "live"
    },
    {
     "name": "sec-edgar",
     "ok": true,
     "detail": "",
-    "latency_ms": 105,
+    "latency_ms": 191,
     "source_kind": "live"
    },
    {
@@ -235,7 +235,6 @@
    "JMIA": "لا تقسيم عكسي منفّذ مؤكّد خلال آخر 60 يوماً",
    "MSPC": "لا تقسيم عكسي منفّذ مؤكّد خلال آخر 60 يوماً",
    "COUR": "لا تقسيم عكسي منفّذ مؤكّد خلال آخر 60 يوماً",
-   "RC": "لا تقسيم عكسي منفّذ مؤكّد خلال آخر 60 يوماً",
    "WIT": "لا تقسيم عكسي منفّذ مؤكّد خلال آخر 60 يوماً",
    "VISN": "لا تقسيم عكسي منفّذ مؤكّد خلال آخر 60 يوماً",
    "NAUT": "لا تقسيم عكسي منفّذ مؤكّد خلال آخر 60 يوماً",
@@ -1027,7 +1026,7 @@
   "candidate_discovery": {
    "scope": "أسهم أمريكية (region=us) بسعر intraday > 0 وحتى 5$ عبر Yahoo Equity Screener، مرتبة بالنشاط — نطاق مقصود لأسهم البيني، وليس جرداً شاملاً لكل تقسيمات السوق",
    "price_ceiling": 5.0,
-   "total_matching_screener": 10576,
+   "total_matching_screener": 10579,
    "candidate_cap": 1000,
    "pages_fetched": 10,
    "truncated": true,
@@ -2036,10 +2035,10 @@
    "candidates_collected": 1000,
    "candidates_checked": 1000,
    "candidates_unchecked": 0,
-   "rows_after_split_filter": 21,
+   "rows_after_split_filter": 22,
    "partial": true,
    "stop_reason": "all_candidates_checked",
-   "total_matching_screener": 10576,
+   "total_matching_screener": 10579,
    "price_ceiling": 5.0,
    "pages_fetched": 10,
    "discovery_truncated": true,
@@ -2067,7 +2066,7 @@
      ]
     },
     "no_recent_split": {
-     "count": 966,
+     "count": 965,
      "symbols": [
       "AITX",
       "ZCMD",
@@ -2092,7 +2091,7 @@
      ]
     },
     "rs_technically_excluded": {
-     "count": 17,
+     "count": 18,
      "symbols": [
       "EHGO",
       "ZBAO",
@@ -2106,6 +2105,7 @@
       "GOVX",
       "ALBAF",
       "NIVF",
+      "RC",
       "RETO",
       "SRTM",
       "TOPP",
@@ -2324,7 +2324,6 @@
   "JMIA": "لا تقسيم عكسي منفّذ مؤكّد خلال آخر 60 يوماً",
   "MSPC": "لا تقسيم عكسي منفّذ مؤكّد خلال آخر 60 يوماً",
   "COUR": "لا تقسيم عكسي منفّذ مؤكّد خلال آخر 60 يوماً",
-  "RC": "لا تقسيم عكسي منفّذ مؤكّد خلال آخر 60 يوماً",
   "WIT": "لا تقسيم عكسي منفّذ مؤكّد خلال آخر 60 يوماً",
   "VISN": "لا تقسيم عكسي منفّذ مؤكّد خلال آخر 60 يوماً",
   "NAUT": "لا تقسيم عكسي منفّذ مؤكّد خلال آخر 60 يوماً",
@@ -3114,8 +3113,8 @@
   "PRCX": "لا تقسيم عكسي منفّذ مؤكّد خلال آخر 60 يوماً"
  },
  "summary": {
-  "scanned": 21,
-  "with_reverse_split": 21,
+  "scanned": 22,
+  "with_reverse_split": 22,
   "eligible": 1,
   "watchlist": 0,
   "gam_candidates": 3,
@@ -3707,7 +3706,7 @@
    "price_source": "yahoo-finance",
    "split_source": "yahoo-finance",
    "fundamentals_source": "yahoo-finance",
-   "news_source": "rss:google+rss:yahoo+sec-edgar",
+   "news_source": "rss:yahoo+sec-edgar",
    "synthetic": false,
    "phase_ar": "مستبعد",
    "rejections": [
@@ -3724,6 +3723,42 @@
    "short_as_of": "1794528000",
    "rs_date": "2026-11-30",
    "rs_ratio": 5.0
+  },
+  {
+   "symbol": "RC",
+   "phase": 2,
+   "score": 0.0,
+   "grade": "D",
+   "last_close": 4.45,
+   "eligible": false,
+   "watchlist": false,
+   "gam_candidate": false,
+   "gam_reasons": [],
+   "lifecycle_ready": false,
+   "lifecycle_failed": false,
+   "resistance_distance_pct": null,
+   "impulse_pct": null,
+   "price_source": "yahoo-finance",
+   "split_source": "yahoo-finance",
+   "fundamentals_source": "yahoo-finance",
+   "news_source": "rss:google+rss:yahoo+sec-edgar+yahoo-finance",
+   "synthetic": false,
+   "phase_ar": "مستبعد",
+   "rejections": [
+    "الهبوط 17.1% أقل من الحد المطلوب 30.0%",
+    "الأسهم المكشوفة 2,024,625 ليست أقل من 20,000"
+   ],
+   "missing_step": null,
+   "sequence_done": null,
+   "core_price": null,
+   "core_reverse_split": null,
+   "core_decline": null,
+   "core_rsi": null,
+   "core_short_shares": null,
+   "short_shares": 2024625.0,
+   "short_as_of": "1794528000",
+   "rs_date": "2026-12-08",
+   "rs_ratio": 10.0
   },
   {
    "symbol": "RETO",
@@ -3936,5 +3971,5 @@
    "detail": "معطّل — الوضع الحي لا يستخدم بيانات تجريبية"
   }
  ],
- "run_url": "https://github.com/omermasaad75-alt/-penny-stock-news-bot/actions/runs/47976399474"
+ "run_url": "https://github.com/omermasaad75-alt/-penny-stock-news-bot/actions/runs/47995875914"
 }
