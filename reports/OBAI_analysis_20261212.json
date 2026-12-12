@@ -1,0 +1,1021 @@
+{
+  "symbol": "OBAI",
+  "name": "Our Bond, Inc.",
+  "sector": "Technology",
+  "industry": "Software - Infrastructure",
+  "exchange": "NGM",
+  "data_source": "live",
+  "price_source": "yahoo-finance",
+  "split_source": "yahoo-finance",
+  "fundamentals_source": "yahoo-finance",
+  "news_source": "rss:google+rss:yahoo+sec-edgar+yahoo-finance",
+  "synthetic": false,
+  "as_of": "2026-12-11",
+  "last_close": 0.19,
+  "change_pct": -20.83,
+  "dollar_volume": 676837.0,
+  "rs_found": true,
+  "rs_date": "2026-10-19",
+  "rs_age_days": 54,
+  "rs_ratio_str": "1-for-20",
+  "rs_ratio": 20.0,
+  "rs_source": "yahoo-finance",
+  "rs_url": "",
+  "rs_open": 2.63,
+  "spike_high": 3.0,
+  "spike_pct": 14.0684,
+  "spike_date": "2026-10-19",
+  "decline_pct": -94.66666678587595,
+  "peak_date": "2026-10-19",
+  "bottom_price": 0.33,
+  "bottom_date": "2026-12-07",
+  "base_sessions": 1,
+  "base_high": 0.37,
+  "base_low": 0.33,
+  "base_range_pct": 12.1212,
+  "base_broken": false,
+  "volume_dryup": 1.486,
+  "atr_pct": 106.7,
+  "rsi_now": 14.59,
+  "rsi_trough": 16.317336517860213,
+  "rsi_trough_date": "2026-12-07",
+  "rsi_sessions_below_30": 34,
+  "rsi_recovered": false,
+  "above_ema9_sessions": 0,
+  "macd_turning": true,
+  "macd_hist": 0.02544,
+  "channel_slope_pct": -7.68,
+  "channel_upper": 1.5547,
+  "channel_broken": false,
+  "rvol": 17.34,
+  "higher_lows": 0,
+  "squeeze": false,
+  "lifecycle_stage": "فشل — كسر الدعم دون استعادة (إلغاء السيناريو)",
+  "lifecycle_ready": false,
+  "lifecycle_failed": true,
+  "lifecycle_checks": [
+    {
+      "key": "support_hold",
+      "ar": "ثبات على الدعم (أقلها 3 جلسات تداول)",
+      "std": "≥ 3 جلسات داخل ±9% حول الدعم دون كسره",
+      "ok": false,
+      "detail": "جلسة واحدة ثبات على الدعم 0.330",
+      "state": "active"
+    },
+    {
+      "key": "impulse",
+      "ar": "الانطلاقة بعد الثبات (≈20%)",
+      "std": "≥ 15% (المثالي 20%)",
+      "ok": true,
+      "detail": "+41.2% من 0.340 إلى 0.480",
+      "state": "ok"
+    },
+    {
+      "key": "resistance",
+      "ar": "اختبار مقاومة قريبة",
+      "std": "مقاومة ≤ 28% فوق الدعم",
+      "ok": false,
+      "detail": "أقرب مقاومة 0.370 (على 12.1% من الدعم 0.330) — توقف السعر عندها بفارق 29.7%",
+      "state": "pending"
+    },
+    {
+      "key": "pullback",
+      "ar": "العودة لاختبار الدعم الرئيسي",
+      "std": "ملامسة الدعم (تسامح 2%)",
+      "ok": true,
+      "detail": "أدنى نقطة بعد القمة 0.160 مقابل الدعم 0.330",
+      "state": "ok"
+    },
+    {
+      "key": "sweep",
+      "ar": "سحب سيولة تحت الدعم ثم العودة فوقه (أو إعادة اختبار الدعم)",
+      "std": "كسر الدعم ≥ 1% ثم إغلاق فوقه",
+      "ok": false,
+      "detail": "كسر الدعم دون استعادة ⚠",
+      "state": "pending"
+    },
+    {
+      "key": "reclaim",
+      "ar": "الاستقرار فوق الدعم بعد السحب",
+      "std": "≥ 1 إغلاق فوق الدعم +0.5%",
+      "ok": false,
+      "detail": "لا يوجد إغلاق استعادة بعد",
+      "state": "pending"
+    }
+  ],
+  "impulse_pct": 41.18,
+  "impulse_high": 0.48,
+  "impulse_date": "2026-12-09",
+  "resistance_level": 0.37,
+  "resistance_distance_pct": 12.12,
+  "resistance_date": "2026-12-08",
+  "pullback_type": "breakdown",
+  "pullback_low": 0.16,
+  "pullback_date": "2026-12-11",
+  "sweep_low": 0.16,
+  "sweep_depth_pct": 51.52,
+  "sweep_date": "2026-12-11",
+  "reclaim_level": 0.3317,
+  "reclaim_sessions": 0,
+  "reclaim_date": null,
+  "support_level": 0.33,
+  "support_hold_ok": false,
+  "base_close": 0.34,
+  "lifecycle_sequence_ok": false,
+  "resistance_kind": "pivot",
+  "spark": [
+    2.8,
+    2.78,
+    2.3,
+    2.41,
+    2.37,
+    2.05,
+    1.82,
+    2.07,
+    2.1,
+    2.09,
+    2.22,
+    2.31,
+    2.19,
+    1.91,
+    1.78,
+    1.68,
+    1.71,
+    1.6,
+    1.66,
+    1.66,
+    1.65,
+    1.59,
+    1.7,
+    1.54,
+    1.36,
+    1.19,
+    1.06,
+    0.82,
+    0.73,
+    0.66,
+    0.63,
+    0.7,
+    0.54,
+    0.44,
+    0.43,
+    0.34,
+    0.34,
+    0.34,
+    0.24,
+    0.19
+  ],
+  "resistance_tested": false,
+  "resistance_stall_pct": 29.73,
+  "shares_out": 8994311.0,
+  "float_shares": 231974.0,
+  "market_cap": 1699924.0,
+  "avg_volume": 188423.0,
+  "insider_pct": 49.99,
+  "institutional_pct": 1.26,
+  "short_pct_float": 0.52,
+  "short_as_of": "1795996800",
+  "short_shares": 46757.0,
+  "days_to_cover": 0.35,
+  "short_change_pct": 9.0,
+  "short_volume_ratio": 0.53,
+  "short_source": "yahoo-finance+finra-regsho",
+  "catalysts": [
+    {
+      "symbol": "OBAI",
+      "date": "2026-12-11",
+      "type": "other",
+      "title": "Premarket movers: Dec. 11, 2026 gainers and losers - ChartMill",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "rss:google",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNWlYtS0M2UDZBMGx6c2lXQlFQdzlNUTUzUlZEdkMxR3c4djZIRmdNeEJNa1J2WG9vTmxTX2w4eFRDa2E0NGJ0Y1lrM2hlMkdwdGNHNG5fYWNYQWcwa3dKODhKcjdkN1dmVnpxT0RFOGFCbkhLNWdBQkxWelB5SUU4SVhLRVNuQlB0N0hpT0s0VjRMTUw0WDl2NGRnel95MFdx?oc=5"
+    },
+    {
+      "symbol": "OBAI",
+      "date": "2026-12-11",
+      "type": "other",
+      "title": "OBAI: Our Bond Inc. filed SEC Form 8-K: Entry into a Material... - Quantisnow",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "rss:google",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOVFg0R29xUlRfRU5qLVkwODFnZEhwRDVpRFNiaWZOaHNqWUVhQURJTWs0QTJrY2Q3YmZOb21FdU1wUFZMVWRZaFNjT0QzNjFTYU9yVWdHRTFBMTc5czJJOFRZRnU0WjBDY3JzS3E1ZmtHdDFKaHRHMXo1NXhDZWZ4S3FTSEpOUzBybVluaDIydkM?oc=5"
+    },
+    {
+      "symbol": "OBAI",
+      "date": "2026-12-10",
+      "type": "other",
+      "title": "Our Bond (OBAI) Stock Chart & Technical Analysis - StockTitan",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "rss:google",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5LMDFVWFo0RWNaLURaV3RrVjVtamJDaGFvLWRlQ0E2alFYYkVaelZTTU5UdW5HM01hUTRyQzBvQTl2LU1mRTdmbDN1ZGVoa25q?oc=5"
+    },
+    {
+      "symbol": "OBAI",
+      "date": "2026-12-10",
+      "type": "other",
+      "title": "Our Bond Raises $500,000 Through Series H Preferred Stock Subscription - TradingView",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "rss:google",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxObUdmUmE0NURwaU9SeldDUmRnRVNlSUtia0JyOWVZZzUwVHFLSmQzTElUZm5hR0UzcWptSHJkcHNoS25ZMkppZWxHdzUwLUt6N05CREloV0F5OUZkeElsZzEwVTdDZ1dXbXZ3dTB0N1lkX2JHbXhaeWpMekVFX1g5MGJ1elBmRUxfbDZnQi1xQjZ6LUtQMkx0d084bzlIbEFpaC1aUGQ3RlJhUEVEVUxuLUpBaTlITjYydVlvTjZvM3cxX3VwWFY1T0NhYw?oc=5"
+    },
+    {
+      "symbol": "OBAI",
+      "date": "2026-12-10",
+      "type": "contract",
+      "title": "Our Bond Signs $500K Series H Preferred Share Agreement - StockTitan",
+      "sentiment": "positive",
+      "impact": "medium",
+      "source": "rss:google",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQOGtpaWl1UnFfZ2lPRU1LdkNEQkhWYkwtYllkUVNnMEFHaGRIQXBOd2NScllDWS0yNWs5SFBLRGFiTm1hRG1QVURhaEM1UF96NVNQX3JpMUZoMTFVak1mSmNteVVPdWZESzJGY01mMzdhQ2VlUkgzWXZlR3UxRlFmT0NyV0ZvZWNtUWplQXpET3NJbFJ1MDE1THAyM3ZoYVUzOGo4?oc=5"
+    },
+    {
+      "symbol": "OBAI",
+      "date": "2026-12-10",
+      "type": "other",
+      "title": "إفصاح SEC: 8-K — 8-K",
+      "sentiment": "neutral",
+      "impact": "medium",
+      "source": "sec-edgar",
+      "url": "https://www.sec.gov/Archives/edgar/data/1756064/000149315226056180/form8-k.htm"
+    },
+    {
+      "symbol": "OBAI",
+      "date": "2026-12-09",
+      "type": "other",
+      "title": "12 Industrials Stocks Moving In Wednesday's After-Market Session - Benzinga",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "rss:google",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQMXhucFU1eTAxSTRBZDZIRUJJekpZcVBnSEwwRXQ0d1RPSzllc2FhaFF4aXcwX1A5Tzk3ZmI4dm1ocVRVNGw5TzZlaE1MUkxDd0RLdVgxWDczS0dCaGt2R3Nfd0xMSUpCVjVXVUdxSXFoTl9kY09YLVpxZVNuYkI3Q205cVpfZzNWVGQ2NktBODVHSTdfTnRHOFJzelJXejVOeGd4bF81cEo1TDcwOENPSjBtREpiNlJkbjRzVUxaTQ?oc=5"
+    },
+    {
+      "symbol": "OBAI",
+      "date": "2026-12-07",
+      "type": "other",
+      "title": "Potential conversion shares exceed 20% of the common shares Our Bond (OBAI) had outstanding on Nov. 2, 2026. - StockTitan",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "rss:google",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOck50SnozS0xYTXdVRG5oTTRRV08yYXFMeV9hamFIVUtpUUpWYk03dVVkTHo4VzQtRzB2Y0k3MWhJRHVmZFh3UkRkTEhKRnFRaWIwbmgzRU9OTWczdUFsLWk5NzU4RF9VSzBQNkJPWGJTVWJ2NzlTOWFEZ1ZFUnN4bXF5RDBzZHlrSm9fcGNid2M1MjE2cG9JV01ZXzhqUWI3WkdaR1gwbU1SRHpOdFZOd2tGLXlWdw?oc=5"
+    },
+    {
+      "symbol": "OBAI",
+      "date": "2026-12-07",
+      "type": "other",
+      "title": "None of the proceeds from the registered stockholder resales will go to Our Bond (OBAI). - StockTitan",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "rss:google",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNeWpGTTRXZlkzNzFlQ3Jlcl9CZWExNFlGTWRVMTY4UjVqQWNKMVZfbW91djVDVXRiWTloYlJTRXJ2bmdlY1RtNHZ4dVZMSlJoSmFoaGxHZDFVbEVjWDNfT3hGUmZqQksyVUJTTklyWFFJdTNxUTBMWWlYZm91S0oxNGdYSHl2eUt5NnltX2kyWEZHSUM3MkJSTGhYaFpXdVVCeGZLYmF2UVdLc3haQVN3dmduczZ0TElrLS1Ba0xKOA?oc=5"
+    },
+    {
+      "symbol": "OBAI",
+      "date": "2026-12-07",
+      "type": "other",
+      "title": "إفصاح SEC: DEF 14C — DEF 14C",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "sec-edgar",
+      "url": "https://www.sec.gov/Archives/edgar/data/1756064/000149315226055545/formdef14c.htm"
+    },
+    {
+      "symbol": "OBAI",
+      "date": "2026-12-04",
+      "type": "other",
+      "title": "إفصاح SEC: EFFECT",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "sec-edgar",
+      "url": "https://www.sec.gov/Archives/edgar/data/1756064/999999999526003725/xslEFFECTX01/primary_doc.xml"
+    },
+    {
+      "symbol": "OBAI",
+      "date": "2026-12-02",
+      "type": "other",
+      "title": "Our Bond, Inc. SEC Filing (Dec 2, 2026) - StockTitan",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "rss:google",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQVG9lUkhDbnZFd2QwWDBKOVpzbUxNcTlnUVZ1eUd0aGdwYUF1b1ZZWHhJbXFmZWE3T3JYcnM2XzhZZ1lCdkNsMzdZOERrXzl0ZWlNc3k4TFhpLUI5SGFfN3hGcnVZSlVZaUhZYXhpMFEwUzYtc3JrSW5XMmFXbFpLTDFVMVktbVNoTkxKM3dUY21yVG4yUFBr?oc=5"
+    },
+    {
+      "symbol": "OBAI",
+      "date": "2026-12-01",
+      "type": "offering",
+      "title": "إفصاح SEC: S-1 — S-1",
+      "sentiment": "negative",
+      "impact": "high",
+      "source": "sec-edgar",
+      "url": "https://www.sec.gov/Archives/edgar/data/1756064/000149315226054864/forms-1.htm"
+    },
+    {
+      "symbol": "OBAI",
+      "date": "2026-11-27",
+      "type": "other",
+      "title": "إفصاح SEC: DRS",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "sec-edgar",
+      "url": "https://www.sec.gov/Archives/edgar/data/1756064/000149315226054512/filename1.htm"
+    },
+    {
+      "symbol": "OBAI",
+      "date": "2026-11-25",
+      "type": "other",
+      "title": "إفصاح SEC: PRER14C — PRER14C",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "sec-edgar",
+      "url": "https://www.sec.gov/Archives/edgar/data/1756064/000149315226054153/formprer14c.htm"
+    },
+    {
+      "symbol": "OBAI",
+      "date": "2026-11-19",
+      "type": "other",
+      "title": "إفصاح SEC: PRE 14C — PRE 14C",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "sec-edgar",
+      "url": "https://www.sec.gov/Archives/edgar/data/1756064/000149315226053282/formpre14c.htm"
+    },
+    {
+      "symbol": "OBAI",
+      "date": "2026-11-16",
+      "type": "other",
+      "title": "Bond Founder, CEO, and Long-Term Investors Agree to Eliminate Approximately $26.4 Million in Preferred Liquidation Preferences, Aligning Their Interests with Common Shareholders",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "rss:yahoo",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/bond-founder-ceo-long-term-130000758.html?.tsrc=rss"
+    },
+    {
+      "symbol": "OBAI",
+      "date": "2026-11-13",
+      "type": "other",
+      "title": "Bond Reports 41% Growth in Subscription Revenue for Third Quarter 2026 as Its Recurring Revenue Strategy Gains Momentum",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "rss:yahoo",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/bond-reports-41-growth-subscription-133000870.html?.tsrc=rss"
+    },
+    {
+      "symbol": "OBAI",
+      "date": "2026-11-13",
+      "type": "earnings",
+      "title": "إفصاح SEC: 10-Q — 10-Q",
+      "sentiment": "neutral",
+      "impact": "medium",
+      "source": "sec-edgar",
+      "url": "https://www.sec.gov/Archives/edgar/data/1756064/000149315226051714/form10-q.htm"
+    },
+    {
+      "symbol": "OBAI",
+      "date": "2026-11-12",
+      "type": "other",
+      "title": "Bond Reports Approximately 60% Adoption Among Residents Introduced to Its City-Funded Personal Security Program, About 12 Times the Industry Average",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "rss:yahoo",
+      "url": "https://finance.yahoo.com/technology/ai/articles/bond-reports-approximately-60-adoption-154500248.html?.tsrc=rss"
+    },
+    {
+      "symbol": "OBAI",
+      "date": "2026-11-11",
+      "type": "other",
+      "title": "Bond Introduces New Growth Engine with Expansion of Executive Protection Business, Pioneering Continuous Adaptive Protection for Executives and Their Families",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "rss:yahoo",
+      "url": "https://finance.yahoo.com/technology/articles/bond-introduces-growth-engine-expansion-154500396.html?.tsrc=rss"
+    },
+    {
+      "symbol": "OBAI",
+      "date": "2026-11-11",
+      "type": "other",
+      "title": "Bond Targets Upwards of $6 Million in Annual Operating Cost Savings and Projects 50% Revenue Growth in 2027, Accelerating Path to Positive Cash Flow",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "rss:yahoo",
+      "url": "https://finance.yahoo.com/technology/ai/articles/bond-targets-upwards-6-million-130700168.html?.tsrc=rss"
+    },
+    {
+      "symbol": "OBAI",
+      "date": "2026-11-09",
+      "type": "other",
+      "title": "Bond to Report Third Quarter 2026 Financial Results and Host Quarterly Business Update Webinar",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "rss:yahoo",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/bond-report-third-quarter-2026-133000429.html?.tsrc=rss"
+    },
+    {
+      "symbol": "OBAI",
+      "date": "2026-11-04",
+      "type": "other",
+      "title": "Bond CEO to Host Investor Webinar on Strategic Financial Realignment",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "rss:yahoo",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/bond-ceo-host-investor-webinar-130000979.html?.tsrc=rss"
+    },
+    {
+      "symbol": "OBAI",
+      "date": "2026-11-03",
+      "type": "other",
+      "title": "Bond Announces Strategic Financial Realignment, Converting Approximately $15 Million of Debt and Preferred Stock into Equity",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "rss:yahoo",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/bond-announces-strategic-financial-realignment-130000628.html?.tsrc=rss"
+    },
+    {
+      "symbol": "OBAI",
+      "date": "2026-10-20",
+      "type": "contract",
+      "title": "Our Bond Secures Contract with S&P 500 Financial Technology Company to Protect Executives and At-Risk Employees",
+      "sentiment": "positive",
+      "impact": "medium",
+      "source": "rss:yahoo",
+      "url": "https://finance.yahoo.com/technology/ai/articles/bond-secures-contract-p-500-120700568.html?.tsrc=rss"
+    },
+    {
+      "symbol": "OBAI",
+      "date": "2026-10-19",
+      "type": "other",
+      "title": "Over 70% of Eligible Jerusalem Municipal Welfare Workers Onboard Bond in First Phase of Citywide Rollout",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "rss:yahoo",
+      "url": "https://finance.yahoo.com/technology/ai/articles/over-70-eligible-jerusalem-municipal-140000679.html?.tsrc=rss"
+    },
+    {
+      "symbol": "OBAI",
+      "date": "2026-10-15",
+      "type": "other",
+      "title": "Bond CEO to Host Investor Webinar Highlighting Recent Business Momentum",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "rss:yahoo",
+      "url": "https://finance.yahoo.com/technology/ai/articles/bond-ceo-host-investor-webinar-133000140.html?.tsrc=rss"
+    },
+    {
+      "symbol": "OBAI",
+      "date": "2026-10-15",
+      "type": "offering",
+      "title": "Bond Announces Effective Date of Previously Announced 1-for-20 Reverse Stock Split",
+      "sentiment": "negative",
+      "impact": "high",
+      "source": "rss:yahoo",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/bond-announces-effective-date-previously-123000090.html?.tsrc=rss"
+    },
+    {
+      "symbol": "OBAI",
+      "date": "2026-10-01",
+      "type": "other",
+      "title": "Bond Reports Positive Leading Indicators Following GSX 2026 as Business Momentum Builds",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "rss:yahoo",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/bond-reports-positive-leading-indicators-123000111.html?.tsrc=rss"
+    },
+    {
+      "symbol": "OBAI",
+      "date": "2026-10-01",
+      "type": "other",
+      "title": "Facing Nasdaq’s $1 minimum bid requirement, Our Bond (NASDAQ: OBAI) approves a reverse split. - StockTitan",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "rss:google",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOaXhtZ01KMnJWMFlzcm8xQkkwTW84SWxzZjBFZHRoV3FxX3lleGp4WVA4RFZ2UzFvdzQ3cHZ5LXNxWkJKU3ltT2F2aUozVmZHS1VuMkpFdlNNTGxaaHZNRWxRZE5xakdQelZCUXhGVzRva3VKTHhQYm5qMEFwc1BtTEZ3WkZMNzhhOTU5YXBsU2FwSlNmbFNMREpSZ19qTXIzcE5F?oc=5"
+    },
+    {
+      "symbol": "OBAI",
+      "date": "2026-09-29",
+      "type": "other",
+      "title": "Bond CEO to Host Investor Webinar on Recent Corporate Developments and Strategic Priorities",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "rss:yahoo",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/bond-ceo-host-investor-webinar-123000199.html?.tsrc=rss"
+    },
+    {
+      "symbol": "OBAI",
+      "date": "2026-09-29",
+      "type": "other",
+      "title": "إفصاح SEC: SCHEDULE 13G",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "sec-edgar",
+      "url": "https://www.sec.gov/Archives/edgar/data/1756064/000110465926111928/xslSCHEDULE_13G_X02/primary_doc.xml"
+    },
+    {
+      "symbol": "OBAI",
+      "date": "2026-09-17",
+      "type": "other",
+      "title": "Bond Draws Over a Thousand Security Leaders to Its Booth at Global Security Exchange 2026 as Investments in Growth Begin to Take Hold",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "rss:yahoo",
+      "url": "https://finance.yahoo.com/technology/ai/articles/bond-draws-over-thousand-security-173700672.html?.tsrc=rss"
+    },
+    {
+      "symbol": "OBAI",
+      "date": "2026-09-11",
+      "type": "other",
+      "title": "Bond and Watson Realty Corp. Team Up to Transform Personal Security for the Real Estate Industry in the US and Globally",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "rss:yahoo",
+      "url": "https://finance.yahoo.com/real-estate/articles/bond-watson-realty-corp-team-122700450.html?.tsrc=rss"
+    },
+    {
+      "symbol": "OBAI",
+      "date": "2026-08-27",
+      "type": "contract",
+      "title": "Our Bond Signs Jerusalem Agreement Covering 10,000 Municipal Workers",
+      "sentiment": "positive",
+      "impact": "medium",
+      "source": "yahoo-finance",
+      "url": "https://investorshub.advfn.com/market-news/article/35227/our-bond-signs-jerusalem-agreement-covering-10000-municipal-workers"
+    },
+    {
+      "symbol": "OBAI",
+      "date": "2026-08-27",
+      "type": "other",
+      "title": "Bond Announces Major Presence at Global Security Exchange 2026 in Atlanta",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "rss:yahoo",
+      "url": "https://finance.yahoo.com/technology/ai/articles/bond-announces-major-presence-global-132700832.html?.tsrc=rss"
+    },
+    {
+      "symbol": "OBAI",
+      "date": "2026-08-27",
+      "type": "contract",
+      "title": "Bond Signs Definitive Citywide Agreement to Protect 10,000 Jerusalem Municipal Workers",
+      "sentiment": "positive",
+      "impact": "medium",
+      "source": "rss:yahoo",
+      "url": "https://finance.yahoo.com/technology/ai/articles/bond-signs-definitive-citywide-agreement-121700154.html?.tsrc=rss"
+    },
+    {
+      "symbol": "OBAI",
+      "date": "2026-08-26",
+      "type": "other",
+      "title": "Watson Realty Corp. Deploys Bond's AI-Powered Preventative Personal Security to Protect 800 Real Estate Agents",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "rss:yahoo",
+      "url": "https://finance.yahoo.com/real-estate/articles/watson-realty-corp-deploys-bonds-130000287.html?.tsrc=rss"
+    },
+    {
+      "symbol": "OBAI",
+      "date": "2026-08-17",
+      "type": "other",
+      "title": "OmniAb Jumps 18% as Lilly Deal Lifts Cash Outlook",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "yahoo-finance",
+      "url": "https://finance.yahoo.com/healthcare/articles/omniab-jumps-18-lilly-deal-204708905.html"
+    }
+  ],
+  "dilution": [
+    {
+      "symbol": "OBAI",
+      "kind": "8-K",
+      "date": "2026-12-10",
+      "title": "8-K بند 1.01,3.02,5.03,9.01 — اتفاقية/إصدار أسهم",
+      "severity": "medium",
+      "url": "https://www.sec.gov/Archives/edgar/data/1756064/000149315226056180/form8-k.htm",
+      "source": "sec-edgar"
+    },
+    {
+      "symbol": "OBAI",
+      "kind": "effectiveness",
+      "date": "2026-12-04",
+      "title": "إفصاح EFFECT",
+      "severity": "medium",
+      "url": "https://www.sec.gov/Archives/edgar/data/1756064/999999999526003725/xslEFFECTX01/primary_doc.xml",
+      "source": "sec-edgar"
+    },
+    {
+      "symbol": "OBAI",
+      "kind": "S-1",
+      "date": "2026-12-01",
+      "title": "إفصاح S-1 — S-1",
+      "severity": "medium",
+      "url": "https://www.sec.gov/Archives/edgar/data/1756064/000149315226054864/forms-1.htm",
+      "source": "sec-edgar"
+    },
+    {
+      "symbol": "OBAI",
+      "kind": "8-K",
+      "date": "2026-11-16",
+      "title": "8-K بند 1.01,3.02,9.01 — اتفاقية/إصدار أسهم",
+      "severity": "medium",
+      "url": "https://www.sec.gov/Archives/edgar/data/1756064/000149315226052033/form8-k.htm",
+      "source": "sec-edgar"
+    },
+    {
+      "symbol": "OBAI",
+      "kind": "8-K",
+      "date": "2026-11-10",
+      "title": "8-K بند 1.01,9.01 — اتفاقية/إصدار أسهم",
+      "severity": "medium",
+      "url": "https://www.sec.gov/Archives/edgar/data/1756064/000149315226051026/form8-k.htm",
+      "source": "sec-edgar"
+    },
+    {
+      "symbol": "OBAI",
+      "kind": "news-offering",
+      "date": "2026-10-15",
+      "title": "Bond Announces Effective Date of Previously Announced 1-for-20 Reverse Stock Split",
+      "severity": "high",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/bond-announces-effective-date-previously-123000090.html?.tsrc=rss",
+      "source": "rss:yahoo"
+    },
+    {
+      "symbol": "OBAI",
+      "kind": "8-K",
+      "date": "2026-06-16",
+      "title": "8-K بند 1.01,3.02,5.02,5.03,9.01 — اتفاقية/إصدار أسهم",
+      "severity": "medium",
+      "url": "https://www.sec.gov/Archives/edgar/data/1756064/000149315226028818/form8-k.htm",
+      "source": "sec-edgar"
+    },
+    {
+      "symbol": "OBAI",
+      "kind": "424B5",
+      "date": "2026-05-05",
+      "title": "إفصاح 424B5 — 424B5",
+      "severity": "high",
+      "url": "https://www.sec.gov/Archives/edgar/data/1756064/000149315226021188/form424b5.htm",
+      "source": "sec-edgar"
+    },
+    {
+      "symbol": "OBAI",
+      "kind": "8-K",
+      "date": "2026-05-04",
+      "title": "8-K بند 1.01,5.03,9.01 — اتفاقية/إصدار أسهم",
+      "severity": "medium",
+      "url": "https://www.sec.gov/Archives/edgar/data/1756064/000149315226020987/form8-k.htm",
+      "source": "sec-edgar"
+    },
+    {
+      "symbol": "OBAI",
+      "kind": "S-1",
+      "date": "2026-01-29",
+      "title": "إفصاح S-1/A — S-1/A",
+      "severity": "medium",
+      "url": "https://www.sec.gov/Archives/edgar/data/1756064/000149315226004108/forms-1a.htm",
+      "source": "sec-edgar"
+    }
+  ],
+  "risk_flags": [
+    "كسر الدعم دون استعادة — تنبيه فني فقط"
+  ],
+  "positive_news": [
+    {
+      "symbol": "OBAI",
+      "date": "2026-12-10",
+      "type": "contract",
+      "title": "Our Bond Signs $500K Series H Preferred Share Agreement - StockTitan",
+      "sentiment": "positive",
+      "impact": "medium",
+      "source": "rss:google",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQOGtpaWl1UnFfZ2lPRU1LdkNEQkhWYkwtYllkUVNnMEFHaGRIQXBOd2NScllDWS0yNWs5SFBLRGFiTm1hRG1QVURhaEM1UF96NVNQX3JpMUZoMTFVak1mSmNteVVPdWZESzJGY01mMzdhQ2VlUkgzWXZlR3UxRlFmT0NyV0ZvZWNtUWplQXpET3NJbFJ1MDE1THAyM3ZoYVUzOGo4?oc=5"
+    },
+    {
+      "symbol": "OBAI",
+      "date": "2026-10-20",
+      "type": "contract",
+      "title": "Our Bond Secures Contract with S&P 500 Financial Technology Company to Protect Executives and At-Risk Employees",
+      "sentiment": "positive",
+      "impact": "medium",
+      "source": "rss:yahoo",
+      "url": "https://finance.yahoo.com/technology/ai/articles/bond-secures-contract-p-500-120700568.html?.tsrc=rss"
+    },
+    {
+      "symbol": "OBAI",
+      "date": "2026-08-27",
+      "type": "contract",
+      "title": "Our Bond Signs Jerusalem Agreement Covering 10,000 Municipal Workers",
+      "sentiment": "positive",
+      "impact": "medium",
+      "source": "yahoo-finance",
+      "url": "https://investorshub.advfn.com/market-news/article/35227/our-bond-signs-jerusalem-agreement-covering-10000-municipal-workers"
+    },
+    {
+      "symbol": "OBAI",
+      "date": "2026-08-27",
+      "type": "contract",
+      "title": "Bond Signs Definitive Citywide Agreement to Protect 10,000 Jerusalem Municipal Workers",
+      "sentiment": "positive",
+      "impact": "medium",
+      "source": "rss:yahoo",
+      "url": "https://finance.yahoo.com/technology/ai/articles/bond-signs-definitive-citywide-agreement-121700154.html?.tsrc=rss"
+    }
+  ],
+  "negative_news": [
+    {
+      "symbol": "OBAI",
+      "date": "2026-12-01",
+      "type": "offering",
+      "title": "إفصاح SEC: S-1 — S-1",
+      "sentiment": "negative",
+      "impact": "high",
+      "source": "sec-edgar",
+      "url": "https://www.sec.gov/Archives/edgar/data/1756064/000149315226054864/forms-1.htm"
+    },
+    {
+      "symbol": "OBAI",
+      "date": "2026-10-15",
+      "type": "offering",
+      "title": "Bond Announces Effective Date of Previously Announced 1-for-20 Reverse Stock Split",
+      "sentiment": "negative",
+      "impact": "high",
+      "source": "rss:yahoo",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/bond-announces-effective-date-previously-123000090.html?.tsrc=rss"
+    }
+  ],
+  "phase": 3,
+  "display_phase": 3,
+  "phase_key": "REJECTED",
+  "phase_ar": "مستبعد",
+  "eligible": false,
+  "watchlist": false,
+  "gam_candidate": false,
+  "gam_reasons": [],
+  "gam_rsi_scope": "current_scan_price_series",
+  "rejection_codes": [
+    "price",
+    "short_shares"
+  ],
+  "rejections": [
+    "سعر الإقفال 0.19$ خارج نطاق الاستراتيجية (1.0$ - 5.0$)",
+    "الأسهم المكشوفة 46,757 ليست أقل من 20,000"
+  ],
+  "core_filters": [
+    {
+      "key": "price",
+      "label_ar": "السعر ضمن نطاق البيني",
+      "rule_ar": "1$ ≤ آخر إغلاق ≤ 5$ (الحدان مشمولان)",
+      "value": 0.19,
+      "display": "0.1900$",
+      "ok": false,
+      "data_available": true,
+      "reason": "سعر الإقفال 0.19$ خارج نطاق الاستراتيجية (1.0$ - 5.0$)"
+    },
+    {
+      "key": "reverse_split",
+      "label_ar": "تقسيم عكسي منفّذ حديثاً",
+      "rule_ar": "تقسيم عكسي منفّذ خلال ≤ 60 يوماً وبعامل > 1",
+      "value": 54,
+      "display": "1-for-20 · 2026-10-19 · عمر 54 يوم",
+      "ok": true,
+      "data_available": true,
+      "reason": ""
+    },
+    {
+      "key": "decline",
+      "label_ar": "هبوط كافٍ من قمة ما بعد التقسيم",
+      "rule_ar": "هبوط ≥ 30% من أعلى قمة بعد التقسيم",
+      "value": -94.6667,
+      "display": "94.67% من قمة ما بعد التقسيم · القمة 3.0000$",
+      "ok": true,
+      "data_available": true,
+      "reason": ""
+    },
+    {
+      "key": "rsi",
+      "label_ar": "تشبع بيعي أثناء تكوّن القاع",
+      "rule_ar": "RSI(14) < 30 أثناء تكوّن القاع",
+      "value": 16.3173,
+      "display": "أدنى RSI 16.32 (2026-12-07)",
+      "ok": true,
+      "data_available": true,
+      "reason": ""
+    },
+    {
+      "key": "short_shares",
+      "label_ar": "انخفاض الأسهم المكشوفة",
+      "rule_ar": "عدد الأسهم المكشوفة < 20,000 سهم (حصرياً)",
+      "value": 46757.0,
+      "display": "46,757 سهم",
+      "ok": false,
+      "data_available": true,
+      "reason": "الأسهم المكشوفة 46,757 ليست أقل من 20,000"
+    }
+  ],
+  "notes": [
+    "الثبات على القاع جلسة واحدة — لم يكتمل شرط 3 جلسات بعد (مرحلة تكوّن القاعدة)",
+    "مستبعد من قائمة الفرص — راجع أسباب الاستبعاد"
+  ],
+  "score": 61.2,
+  "grade": "C",
+  "breakdown": [
+    {
+      "key": "volume",
+      "ar": "جفاف الحجم",
+      "score": 87.8,
+      "weight": 25,
+      "detail": "أدنى جفاف مستخدم (3 جلسات / 20 سابقة): 0.51 · قاعدة القاع: 1.49 · آخر 3 جلسات: 92.58",
+      "points": 21.94
+    },
+    {
+      "key": "patterns",
+      "ar": "النماذج الفنية البديلة",
+      "score": 69.4,
+      "weight": 35,
+      "detail": "وتد هابط · قاع مزدوج W",
+      "points": 24.28
+    },
+    {
+      "key": "support",
+      "ar": "اختبار الدعم وسحب السيولة",
+      "score": 60,
+      "weight": 25,
+      "detail": "اختبار دعم: لا · سحب واستعادة: نعم",
+      "points": 15.0
+    },
+    {
+      "key": "ema",
+      "ar": "تفاعل EMA 20 / 30 / 50",
+      "score": 0.0,
+      "weight": 15,
+      "detail": "EMA20: تحته / غير صاعد · EMA30: تحته / غير صاعد · EMA50: تحته / غير صاعد",
+      "points": 0.0
+    }
+  ],
+  "confirmations": [
+    "MACD يتجه للتحسّن",
+    "حجم نسبي 17.34x يدعم الحركة",
+    "انطلاقة +41% بعد الثبات (التسلسل قيد التكوين)"
+  ],
+  "levels": {
+    "trigger": 0.2375,
+    "entry_zone": [
+      0.3317,
+      0.2375
+    ],
+    "stop": 0.2185,
+    "stop_pct": -8.0,
+    "stop_structural": 0.3102,
+    "stop_structural_pct": 30.61,
+    "targets": {
+      "t1_382": 1.3499,
+      "t2_618": 1.9801,
+      "t3_full": 3.0
+    },
+    "rr_t1": 58.55,
+    "rr_t2": 91.71,
+    "risk_per_share": 0.019,
+    "reward_t2_per_share": 1.7426,
+    "atr_pct": 106.7,
+    "bottom": 0.33,
+    "peak": 3.0,
+    "last": 0.19,
+    "base_high": 0.37,
+    "ema9": 0.4142,
+    "ema20": 0.8034,
+    "support": 0.33,
+    "impulse_high": 0.48,
+    "resistance": 0.37,
+    "sweep_low": 0.16,
+    "reclaim_level": 0.3317,
+    "position_note_ar": "مخاطرة السهم عالية (ATR 106.7%) — استخدم حجم مركز صغير؛ مثال: مخاطرة 0.5-1% من رأس المال لكل صفقة، والوقف عند 0.2185$ (-8.0% من نقطة الدخول)."
+  },
+  "patterns_daily": [
+    {
+      "name": "falling_wedge",
+      "name_ar": "وتد هابط",
+      "tf": "1D",
+      "confidence": 0.6938456931063117,
+      "bias": "bullish",
+      "description_ar": "وتد هابط يتشكل من 5 قمة و3 قاع؛ السقف ينحدر 6.61% للشمعة والقاع 1.30%، والسعر ما زال داخل الوتد وسقفه عند 0.459 — الاختراق فوقه هو الإشارة.",
+      "levels": {
+        "resistance": 0.4592,
+        "support": 1.1739
+      },
+      "status": "forming"
+    },
+    {
+      "name": "descending_channel",
+      "name_ar": "قناة هابطة",
+      "tf": "1D",
+      "confidence": 0.65,
+      "bias": "bearish",
+      "description_ar": "قناة هابطة بانحدار -5.92% للشمعة (30 شمعة). سقف القناة عند 2.082 والسعر أسفله بفارق 90.9% — ننتظر اختراقاً بإغلاق.",
+      "levels": {
+        "channel_upper": 2.0824,
+        "channel_mid": 1.1932,
+        "channel_lower": 0.6837
+      },
+      "status": "forming"
+    },
+    {
+      "name": "double_bottom",
+      "name_ar": "قاع مزدوج (W)",
+      "tf": "1D",
+      "confidence": 0.6,
+      "bias": "bullish",
+      "description_ar": "قاع مزدوج: قاع 1.560 بتاريخ 2026-11-10 وقاع 1.510 بتاريخ 2026-11-13 بفارق 3.3%، وخط العنق عند 1.960 (29.8% فوق القاع). ننتظر إغلاقاً فوق 1.960 لتأكيد الاختراق.",
+      "levels": {
+        "bottom1": 1.56,
+        "bottom2": 1.51,
+        "neckline": 1.96
+      },
+      "status": "forming"
+    },
+    {
+      "name": "candlestick_reversal",
+      "name_ar": "شموع انعكاسية (شمعة المطرقة)",
+      "tf": "1D",
+      "confidence": 0.55,
+      "bias": "bullish",
+      "description_ar": "ظهرت شموع انعكاسية إيجابية عند منطقة القاع بتاريخ 2026-12-04 — دليل دخول مشترين.",
+      "levels": null,
+      "status": "confirmed"
+    }
+  ],
+  "patterns_4h": [
+    {
+      "name": "descending_channel",
+      "name_ar": "قناة هابطة",
+      "tf": "4H",
+      "confidence": 0.65,
+      "bias": "bearish",
+      "description_ar": "قناة هابطة بانحدار -3.78% للشمعة (30 شمعة). سقف القناة عند 0.586 والسعر أسفله بفارق 67.1% — ننتظر اختراقاً بإغلاق.",
+      "levels": {
+        "channel_upper": 0.5863,
+        "channel_mid": 0.484,
+        "channel_lower": 0.3996
+      },
+      "status": "forming"
+    },
+    {
+      "name": "volume_dryup",
+      "name_ar": "جفاف حجم ثم انفجار",
+      "tf": "4H",
+      "confidence": 0.65,
+      "bias": "neutral",
+      "description_ar": "جفاف الحجم: أدنى حجم في النصف الأخير من النافذة = 19% من متوسط ما قبله ، ولم يحدث بعد انفجار حجمي (ننتظر تأكيد السيولة).",
+      "levels": null,
+      "status": "forming"
+    },
+    {
+      "name": "candlestick_reversal",
+      "name_ar": "شموع انعكاسية (شمعة المطرقة)",
+      "tf": "4H",
+      "confidence": 0.55,
+      "bias": "bullish",
+      "description_ar": "ظهرت شموع انعكاسية إيجابية عند منطقة القاع بتاريخ 2026-12-10 — دليل دخول مشترين.",
+      "levels": null,
+      "status": "confirmed"
+    }
+  ],
+  "h4": {
+    "available": true,
+    "last": 0.1928,
+    "rsi": 22.71,
+    "trend": "down",
+    "ema20": 0.3466,
+    "ema50": 0.7045,
+    "rvol": 0.19,
+    "macd_hist": 0.01141,
+    "channel_broken": false,
+    "higher_lows": 1,
+    "bullish_divergence": false,
+    "aligned": false
+  },
+  "why_ar": [
+    "تقسيم عكسي 1-for-20 منفّذ في 2026-10-19 (عمر 54 يوماً) — داخل نافذة الشهرين المطلوبة بالاستراتيجية.",
+    "افتتح يوم التقسيم على 2.63$ وصعد إلى 3.0$ (+14.1%) ثم فشل في الثبات فوق الصعود.",
+    "موجة هبوط 94.7% من القمة 3.0$ إلى القاع المرجعي 0.33$ بتاريخ 2026-12-07 — هبوط يتجاوز شرط 50% (سيناريو مثالي).",
+    "RSI وصل إلى 16.32 (تشبع بيعي متطرف و 34 جلسة تحت 30) والحالي 14.59 ولم يتأكد التحسّن بعد.",
+    "ثبات جلسة واحدة على القاع 0.33$ داخل نطاق 12.1% مع جفاف حجم (149% من المتوسط)، والقاع صامد.",
+    "الانطلاقة بعد الثبات: +41.2% من إغلاق القاعدة (0.34$) إلى 0.48$ (2026-12-09) — أعلى من المستهدف قليلاً.",
+    "أقرب مقاومة عند 0.37$ (تشكّلت 2026-12-08) — على 12.1% من الدعم الرئيسي، واختُبرها السعر في 2026-12-09 عند 0.48$ وتوقف عندها بفارق 29.7% ثم تراجع.",
+    "⚠ كسر الدعم الرئيسي إلى 0.16$ دون استعادة — فشل التسلسل وإلغاء السيناريو.",
+    "حالة التسلسل: فشل — كسر الدعم دون استعادة (إلغاء السيناريو).",
+    "تأكيدات فنية: MACD يتجه للتحسّن، حجم نسبي 17.34x يدعم الحركة، انطلاقة +41% بعد الثبات (التسلسل قيد التكوين).",
+    "فريم 4 ساعات: الاتجاه هابط، RSI 22.71",
+    "عدد الأسهم 8.99M — الفلوت 232.0K سهم.",
+    "البيع المكشوف 0.5% من الفلوت (أيام التغطية 0.35).",
+    "أبرز نموذج فني: وتد هابط — وتد هابط يتشكل من 5 قمة و3 قاع؛ السقف ينحدر 6.61% للشمعة والقاع 1.30%، والسعر ما زال داخل الوتد وسقفه عند 0.459 — الاختراق فوقه هو الإشارة.",
+    "أخبار سلبية: إفصاح SEC: S-1 — S-1 | Bond Announces Effective Date of Previously Announced 1-for-20 Reverse Stock Spl",
+    "محفزات إيجابية: Our Bond Signs $500K Series H Preferred Share Agreement - StockTitan | Our Bond Secures Contract with S&P 500 Financial Technology Company to Protect E"
+  ],
+  "action_ar": "غير مؤهل حالياً — يبقى في الجدول العام كمستبعد، ولا توجد إشارة دخول أو توصية.",
+  "note_ar": "",
+  "phase_info": {
+    "key": "REJECTED",
+    "ar": "مستبعد",
+    "color": "#5b6472",
+    "desc": "لم يستوفِ شروط الاستراتيجية (راجع أسباب الاستبعاد)."
+  },
+  "phase_color": "#5b6472"
+}

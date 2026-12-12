@@ -1,0 +1,1194 @@
+{
+  "symbol": "ONCO",
+  "name": "Onconetix, Inc.",
+  "sector": "Healthcare",
+  "industry": "Biotechnology",
+  "exchange": "NCM",
+  "data_source": "live",
+  "price_source": "yahoo-finance",
+  "split_source": "yahoo-finance",
+  "fundamentals_source": "yahoo-finance",
+  "news_source": "rss:google+rss:yahoo+sec-edgar+yahoo-finance",
+  "synthetic": false,
+  "as_of": "2026-12-11",
+  "last_close": 1.5,
+  "change_pct": -6.25,
+  "dollar_volume": 630106.0,
+  "rs_found": true,
+  "rs_date": "2026-11-06",
+  "rs_age_days": 36,
+  "rs_ratio_str": "1-for-10",
+  "rs_ratio": 10.0,
+  "rs_source": "yahoo-finance",
+  "rs_url": "",
+  "rs_open": 5.68,
+  "spike_high": 7.82,
+  "spike_pct": 37.6761,
+  "spike_date": "2026-11-06",
+  "decline_pct": -82.09718739864543,
+  "peak_date": "2026-11-06",
+  "bottom_price": 1.53,
+  "bottom_date": "2026-12-10",
+  "base_sessions": 0,
+  "base_high": 2.38,
+  "base_low": 1.53,
+  "base_range_pct": 55.5556,
+  "base_broken": true,
+  "volume_dryup": 7.783,
+  "atr_pct": 36.33,
+  "rsi_now": 30.21,
+  "rsi_trough": 30.23618862268127,
+  "rsi_trough_date": "2026-12-07",
+  "rsi_sessions_below_30": 0,
+  "rsi_recovered": false,
+  "above_ema9_sessions": 0,
+  "macd_turning": true,
+  "macd_hist": -0.02422,
+  "channel_slope_pct": -4.263,
+  "channel_upper": 4.3314,
+  "channel_broken": false,
+  "rvol": 5.6,
+  "higher_lows": 0,
+  "squeeze": false,
+  "lifecycle_stage": "المقاومة المختبرة بعيدة عن الدعم (أكثر من 28%)",
+  "lifecycle_ready": false,
+  "lifecycle_failed": false,
+  "lifecycle_checks": [
+    {
+      "key": "support_hold",
+      "ar": "ثبات على الدعم (أقلها 3 جلسات تداول)",
+      "std": "≥ 3 جلسات داخل ±9% حول الدعم دون كسره",
+      "ok": false,
+      "detail": "0 جلسة ثبات على الدعم 1.530 — القاع مكسور ⚠",
+      "state": "active"
+    },
+    {
+      "key": "impulse",
+      "ar": "الانطلاقة بعد الثبات (≈20%)",
+      "std": "≥ 15% (المثالي 20%)",
+      "ok": true,
+      "detail": "+48.8% من 1.600 إلى 2.380",
+      "state": "ok"
+    },
+    {
+      "key": "resistance",
+      "ar": "اختبار مقاومة قريبة",
+      "std": "مقاومة ≤ 28% فوق الدعم",
+      "ok": false,
+      "detail": "أقرب مقاومة 2.380 (على 55.6% من الدعم 1.530) — توقف السعر عندها بفارق 0.0%",
+      "state": "pending"
+    },
+    {
+      "key": "pullback",
+      "ar": "العودة لاختبار الدعم الرئيسي",
+      "std": "ملامسة الدعم (تسامح 2%)",
+      "ok": false,
+      "detail": "لم تحدث موجة عائدة بعد",
+      "state": "pending"
+    },
+    {
+      "key": "sweep",
+      "ar": "سحب سيولة تحت الدعم ثم العودة فوقه (أو إعادة اختبار الدعم)",
+      "std": "كسر الدعم ≥ 1% ثم إغلاق فوقه",
+      "ok": false,
+      "detail": "لم يتحقق بعد",
+      "state": "pending"
+    },
+    {
+      "key": "reclaim",
+      "ar": "الاستقرار فوق الدعم بعد السحب",
+      "std": "≥ 1 إغلاق فوق الدعم +0.5%",
+      "ok": false,
+      "detail": "لا يوجد إغلاق استعادة بعد",
+      "state": "pending"
+    }
+  ],
+  "impulse_pct": 48.75,
+  "impulse_high": 2.38,
+  "impulse_date": "2026-12-11",
+  "resistance_level": 2.38,
+  "resistance_distance_pct": 55.56,
+  "resistance_date": "2026-12-11",
+  "pullback_type": null,
+  "pullback_low": null,
+  "pullback_date": null,
+  "sweep_low": null,
+  "sweep_depth_pct": null,
+  "sweep_date": null,
+  "reclaim_level": 1.5376,
+  "reclaim_sessions": 0,
+  "reclaim_date": null,
+  "support_level": 1.53,
+  "support_hold_ok": false,
+  "base_close": 1.6,
+  "lifecycle_sequence_ok": false,
+  "resistance_kind": "pivot",
+  "spark": [
+    4.79,
+    4.3,
+    4.06,
+    4.35,
+    4.07,
+    4.18,
+    3.99,
+    4.75,
+    5.98,
+    5.86,
+    5.61,
+    5.43,
+    5.69,
+    6.58,
+    5.49,
+    6.95,
+    3.58,
+    3.47,
+    3.76,
+    3.03,
+    3.21,
+    2.91,
+    3.0,
+    3.15,
+    3.16,
+    2.89,
+    3.08,
+    3.01,
+    3.1,
+    2.97,
+    2.8,
+    2.68,
+    2.53,
+    2.14,
+    1.99,
+    1.7,
+    1.9,
+    1.82,
+    1.6,
+    1.5
+  ],
+  "resistance_tested": false,
+  "resistance_stall_pct": 0.0,
+  "shares_out": 820611.0,
+  "float_shares": 820603.0,
+  "market_cap": 1230916.0,
+  "avg_volume": 460998.0,
+  "insider_pct": 0.08,
+  "institutional_pct": 7.41,
+  "short_pct_float": 17.86,
+  "short_as_of": "1795996800",
+  "short_shares": 146525.0,
+  "days_to_cover": 0.66,
+  "short_change_pct": 53.0,
+  "short_volume_ratio": 0.579,
+  "short_source": "yahoo-finance+finra-regsho",
+  "catalysts": [
+    {
+      "symbol": "ONCO",
+      "date": "2026-12-11",
+      "type": "other",
+      "title": "Onconetix Revises Series F Preferred Terms, Citing Nasdaq Equity Compliance - TradingView",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "rss:google",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOdXZGU2FkQWJrSk9INUhDeFE2NmRqSGxlMTV3ODY0UEx4d0FFZzBYSi1UZEJhTDlpRERnSDllcXRiaFlLaS03VmU5NDJ1LTBjeF9RT1VDREdLcVlvbW1xcjN6QlgtaWJObFBialJrMkp2UzBUYjM1MHZLU2lXdXIwQmN2R1VYRnRQaHM0M0w5c0p6ZmhvWkpXRVVXbGw1Z1RrTzlCeDBYM3NXOHlBZm8ybXNyQkhUNTVzdU4yQUhVa3FLQzF0SklhajZ4RklPNTRVWFE?oc=5"
+    },
+    {
+      "symbol": "ONCO",
+      "date": "2026-12-11",
+      "type": "other",
+      "title": "ONCO: Onconetix Inc. filed SEC Form 8-K: Entry into a Material... - Quantisnow",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "rss:google",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPNVJ4bXB5SHdiYW1SYzNlVDJGY0R4dC10MWNkdDdFQ3ZWUG1pdnQ5YkxtbFhsVHlscWMtS29Rb1pkSkY5ZEdaUFlXVlFybzNkVXNiT1BOYWszNm9vMTIxRlMtTTZwWEpPWkEyQVZtaWRqYlBBc0RVZ0xKUGdGVjBwVVFTYUQzbGhYTjByUXJrZVRsampKWE5Kazl1azQwdw?oc=5"
+    },
+    {
+      "symbol": "ONCO",
+      "date": "2026-12-11",
+      "type": "other",
+      "title": "إفصاح SEC: 8-K — CURRENT REPORT",
+      "sentiment": "neutral",
+      "impact": "medium",
+      "source": "sec-edgar",
+      "url": "https://www.sec.gov/Archives/edgar/data/1782107/000121390026128612/ea0315206-8k_onconetix.htm"
+    },
+    {
+      "symbol": "ONCO",
+      "date": "2026-11-25",
+      "type": "other",
+      "title": "Onconetix Acquisition Target Realbotix Announces Expansion into AI-Powered Hospitality and Event Automation",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "rss:yahoo",
+      "url": "https://finance.yahoo.com/technology/ai/articles/onconetix-acquisition-target-realbotix-announces-133000004.html?.tsrc=rss"
+    },
+    {
+      "symbol": "ONCO",
+      "date": "2026-11-23",
+      "type": "earnings",
+      "title": "Weekly Recap: Cash shortfall and Proclarix study begins enrollment - TradingView",
+      "sentiment": "negative",
+      "impact": "medium",
+      "source": "rss:google",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQNGlXLVJCcldVMVN4YXZaZmZpVW9tRFU0RjVOMFMwNHNVMTNEa1Y5dlR2Unc4TFJCVENwUW5SSWJyXzkxLS1nTGpXLU8wdHpLb2pDdWFwakxKd3RVWVVtTXBLdHdXYUlpXzc0OURyVmZ4X2RuRzNnN1pRMU9BVjRiLUtjSHdGRUoyTHJORTYtcHRhMnZPUnBhdmZRaG52X2NTdE5ad2JTUVJIdFdIeDNWa3p4LWtwWW53QThqUFU1YmVNYzltOVE?oc=5"
+    },
+    {
+      "symbol": "ONCO",
+      "date": "2026-11-16",
+      "type": "earnings",
+      "title": "إفصاح SEC: 10-Q — QUARTERLY REPORT",
+      "sentiment": "neutral",
+      "impact": "medium",
+      "source": "sec-edgar",
+      "url": "https://www.sec.gov/Archives/edgar/data/1782107/000121390026120764/ea0311093-10q_onconetix.htm"
+    },
+    {
+      "symbol": "ONCO",
+      "date": "2026-11-09",
+      "type": "other",
+      "title": "Realbotix Provides Update on Nasdaq Listing Timeline",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "rss:yahoo",
+      "url": "https://finance.yahoo.com/technology/ai/articles/realbotix-provides-nasdaq-listing-timeline-152400207.html?.tsrc=rss"
+    },
+    {
+      "symbol": "ONCO",
+      "date": "2026-11-05",
+      "type": "other",
+      "title": "إفصاح SEC: SCHEDULE 13G/A",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "sec-edgar",
+      "url": "https://www.sec.gov/Archives/edgar/data/1782107/000121390026116262/xslSCHEDULE_13G_X02/primary_doc.xml"
+    },
+    {
+      "symbol": "ONCO",
+      "date": "2026-10-28",
+      "type": "other",
+      "title": "BC-Most Active Stocks",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "yahoo-finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/bc-most-active-stocks-143017600.html"
+    },
+    {
+      "symbol": "ONCO",
+      "date": "2026-10-27",
+      "type": "other",
+      "title": "Onconetix Acquisition Target Realbotix Launches Echo Humanoid Robot Line with Tabletop and Full Body Models Designed for Education, Wellness, and Social Engagement",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "rss:yahoo",
+      "url": "https://finance.yahoo.com/technology/ai/articles/onconetix-acquisition-target-realbotix-launches-123000544.html?.tsrc=rss"
+    },
+    {
+      "symbol": "ONCO",
+      "date": "2026-10-26",
+      "type": "offering",
+      "title": "Onconetix Announces Reverse Stock Split",
+      "sentiment": "negative",
+      "impact": "high",
+      "source": "rss:yahoo",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/onconetix-announces-reverse-stock-split-210300525.html?.tsrc=rss"
+    },
+    {
+      "symbol": "ONCO",
+      "date": "2026-10-26",
+      "type": "offering",
+      "title": "Onconetix Sets Nov. 6 Effective Date for 1-for-10 Reverse Stock Split - TradingView",
+      "sentiment": "negative",
+      "impact": "high",
+      "source": "rss:google",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNRUNKUE15ME5LbVl3bnFjN2FfRnh3dkFndzdSdjR0T2xpM0ZXbHNVWUNnR0RqaERaa2V5WUxPUWRfeFNQUmpobjRxbGVXWlZNeGJBOVpGNXRoTmhJTWh0azJmc3lvRktROUx5LWc2T2NZYVprbkdacjFNdG1zbEZKSjJKd2lZYjJReTJROXJxSGd6eXkyOUlTeE55dUk0OEpDc2ZBdk1TLWp0WlBIb0VDZjVNc2xQaC1oVmRTd2dQYVJYUFhBdkJFQWJR?oc=5"
+    },
+    {
+      "symbol": "ONCO",
+      "date": "2026-10-26",
+      "type": "offering",
+      "title": "Onconetix Announces Reverse Stock Split - Yahoo Finance",
+      "sentiment": "negative",
+      "impact": "high",
+      "source": "rss:google",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNY1NDUUduSXVtX2RQRU04Y29hYmxZN0x1UEtJWEpKZFVvNXBFVFJ2d2FtTlU5SmxBUk5pd1Y5UU82SmdvbHZoaXhTT1UtS2dERGthTVFPTEVUbjdfVUdFMmpMcUtiNkpkN1lHenR1bDlBYWtXcUtsTHpOSG1HMElxSGVrMXU5dlpjb2s5NlJWNmdLbnRoaHVqbkp2WjM0Vkc4WkV3ZEg1RQ?oc=5"
+    },
+    {
+      "symbol": "ONCO",
+      "date": "2026-10-26",
+      "type": "offering",
+      "title": "Onconetix announces 1-for-10 reverse stock split - TradingView",
+      "sentiment": "negative",
+      "impact": "high",
+      "source": "rss:google",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQQTlNTnVJY3Y0Rmd1Qjd4SmNvUWkxS0ZJa2NGeFVDRmlxaUdaM183YVBtcXJwNzJOdFpMT2VwY3RheVhabElFSmdjQkNqM3BzWlA0X0M2NlhpcmZYaDhVNWdDUTVxQ0ktM2RLdWRsNDZMeV9DWUZzaldKSndmR0UzX3c4M2g1ODJmdTgxd28tSVFKYzBOa081X2JJNHRiUXFEb29Ed3c2b1BVTGhTeFdWTw?oc=5"
+    },
+    {
+      "symbol": "ONCO",
+      "date": "2026-10-23",
+      "type": "other",
+      "title": "Onconetix Provides Additional Strategic Bridge Financing to Realbotix LLC in Continued Support of Pending Acquisition",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "rss:yahoo",
+      "url": "https://finance.yahoo.com/healthcare/articles/onconetix-provides-additional-strategic-bridge-123000948.html?.tsrc=rss"
+    },
+    {
+      "symbol": "ONCO",
+      "date": "2026-10-23",
+      "type": "other",
+      "title": "Realbotix Announces Additional Draw under Bridge Loan from Onconetix",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "rss:yahoo",
+      "url": "https://finance.yahoo.com/technology/ai/articles/realbotix-announces-additional-draw-under-113000050.html?.tsrc=rss"
+    },
+    {
+      "symbol": "ONCO",
+      "date": "2026-10-23",
+      "type": "other",
+      "title": "إفصاح SEC: DEFA14A — CURRENT REPORT",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "sec-edgar",
+      "url": "https://www.sec.gov/Archives/edgar/data/1782107/000121390026111951/ea0309517-8k_onconetix.htm"
+    },
+    {
+      "symbol": "ONCO",
+      "date": "2026-10-16",
+      "type": "other",
+      "title": "إفصاح SEC: ARS — FORM ARS",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "sec-edgar",
+      "url": "https://www.sec.gov/Archives/edgar/data/1782107/000121390026110045/ea0308810-ars_onconetix.pdf"
+    },
+    {
+      "symbol": "ONCO",
+      "date": "2026-10-13",
+      "type": "other",
+      "title": "How Investors May Respond To CG Oncology (CGON) Hiring a CCO Before Potential Bladder Cancer Launch - Yahoo Finance",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "rss:google",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQRjdQNEZJOEtkcnRTM1ltdmVKZElFR3JsZVRpRHNJQkx1VG1GVWNfcV8xSVRDdjVvRXVCVjBhUkZyNW1jTEhmSFp4eWRFX1VnaWw0RkVJdGR4dG1QYVl1ZnhMZk5QVm1tZGRDaUc4V3h1U0tIMzFnTHB1VmVveHhPc09qZEZ3d2drR1pXY3p5aS1ZcEx1Nk1yR1dWY1pFZVU?oc=5"
+    },
+    {
+      "symbol": "ONCO",
+      "date": "2026-10-08",
+      "type": "other",
+      "title": "Let's take a look at the stocks that are in motion in today's session. - ChartMill",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "rss:google",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQM0VIal9uR0hpd2V0Ni1UbW9DWlB1MlZ0V3luSWhzdTJvaWxiNGRwT3d0emZuY2RNc3paZmtlU0FhUjlhUkNJamtQY2hjY21CLTB6RnpiOTJIc0xJWk03X1cxN3Z4QTUzX2dranlxbWxWTHpMMUJ2eXA0VzljdWoxYl9EczFqcF9RZmN0SVNrNzBOTU05WVU3Ul9HcGswZU1ubW0zajh5SnhVM0VsZnVVa1dBNVdla3IzU05N?oc=5"
+    },
+    {
+      "symbol": "ONCO",
+      "date": "2026-10-07",
+      "type": "other",
+      "title": "إفصاح SEC: DEF 14A — DEFINITIVE PROXY STATEMENT",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "sec-edgar",
+      "url": "https://www.sec.gov/Archives/edgar/data/1782107/000121390026107480/ea0307907-def14a_onconetix.htm"
+    },
+    {
+      "symbol": "ONCO",
+      "date": "2026-09-28",
+      "type": "other",
+      "title": "ONCO Stock Jumps As Realbotix AI Robotics Deal Draws SRX Money - StocksToTrade",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "rss:google",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9IMnVwRFdpbGFMTmxzWTRnUThEZXBueER6T1Z4ME91eW1MWndnZmljUjRBeXNycEJRZVdOYkRqSllIMjcxdXcyT2pZV2VOLUJmYVdjdFB5RTNhQkc1Y3JvY1h6SW56Qk5sX3VOdXY4RXBNa2Zy?oc=5"
+    },
+    {
+      "symbol": "ONCO",
+      "date": "2026-09-25",
+      "type": "other",
+      "title": "ONCO Stock Jumps As Realbotix AI Robotics Deal Draws Strategic Money - StocksToTrade",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "rss:google",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5waHVscTBKMlBialh0Vm82eGNKYjNKeW5iN2xFOGo2bGZfcmo5bG5LaXJ1cmNUUHQ0eGc1LXNrbzk1azNFc09FZGZIbHJFamVJNkxEM0RSNWswSll5UERKdTNGQmRhT0YwZy1vSmZNYnNMRDQ0ejEw?oc=5"
+    },
+    {
+      "symbol": "ONCO",
+      "date": "2026-09-25",
+      "type": "other",
+      "title": "Curious about the stocks that are showing activity after the closing bell on Friday? - ChartMill",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "rss:google",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOR21LaDBObkhYTkpxTHIxclNFZzduLTcxbW8yR2tkNUQ5T24tVlIwNUIyWWhXOUc3R2hsWGZST1lvb1VwZVIycW9RdTFQV3VJd3JjRnRGMzJDc0RZcVJaSmZHeWdmdGhNeGs3SlI3RldzZnoyQUZLTVVObzFLc3liVTRob3hmczRYR01zRmNjOTZxNS1vRURpZlJZelhyNmFHRzlwOExlV3pRUG9HVm5NRXNoOGZmaXNJV25DNW03eVktWDUtTTVJdEl4MGF5S2lW?oc=5"
+    },
+    {
+      "symbol": "ONCO",
+      "date": "2026-09-25",
+      "type": "other",
+      "title": "Onconetix Stock Jumps As Realbotix AI Deal Draws SRX Cash - timothysykes.com",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "rss:google",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9QaTJfUFhHb3JSRm1CV3MzejJvblkwa056dUJ1VUw3RndRaTVXN1RaNHBUb3REVU9kT0hXYVJSVFNPelg5MXNrbVlma1UtN2xMMmFsUF9CZWxWM0NPYlNtdU4xcWdxM2djX05LWG5MRUMtbm1ocVE?oc=5"
+    },
+    {
+      "symbol": "ONCO",
+      "date": "2026-09-24",
+      "type": "other",
+      "title": "SRX Global Provides Shareholders with Update on Liquidation of Two Portfolio Investments and Adds an Investment in Onconetix (Nasdaq: ONCO)",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "rss:yahoo",
+      "url": "https://finance.yahoo.com/technology/ai/articles/srx-global-provides-shareholders-liquidation-163000568.html?.tsrc=rss"
+    },
+    {
+      "symbol": "ONCO",
+      "date": "2026-09-24",
+      "type": "contract",
+      "title": "A robot's eyes hold cameras. SRX Global invested in Onconetix, which has an agreement to acquire Realbotix. - StockTitan",
+      "sentiment": "positive",
+      "impact": "medium",
+      "source": "rss:google",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOV1BUOG9YVDdmOVNYd3ZLNVR1MlBNZHhpcE9sdjZUZFJLSld6Y1BfLXYzcTQ4WC0takNHbEVCNURWdGxHMm94LVh6b3hkenBUVF9tQW0yZUhCQTRkX0NSTm9IQmRvbFRDeFJTUGZ1M2xhbHdDc1E0Q2FjYnhTUE9MYlJCTWk3SlR1T21QSEJQTjRqUkttRXZqR0RBYlF4azZIZjZBMGFoRUdEV0daRm1acGJaemg5ZnZ1bkphajV3?oc=5"
+    },
+    {
+      "symbol": "ONCO",
+      "date": "2026-09-17",
+      "type": "other",
+      "title": "إفصاح SEC: PRE 14A — PRELIMINARY PROXY STATEMENT",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "sec-edgar",
+      "url": "https://www.sec.gov/Archives/edgar/data/1782107/000121390026100837/ea0305710-pre14a_onconetix.htm"
+    },
+    {
+      "symbol": "ONCO",
+      "date": "2026-09-14",
+      "type": "other",
+      "title": "Onconetix Provides Strategic Bridge Financing to Realbotix LLC in Support of Pending Acquisition",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "rss:yahoo",
+      "url": "https://finance.yahoo.com/healthcare/articles/onconetix-provides-strategic-bridge-financing-123000985.html?.tsrc=rss"
+    },
+    {
+      "symbol": "ONCO",
+      "date": "2026-09-14",
+      "type": "other",
+      "title": "Realbotix LLC Announces Bridge Loan from Onconetix",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "rss:yahoo",
+      "url": "https://finance.yahoo.com/technology/ai/articles/realbotix-llc-announces-bridge-loan-113000566.html?.tsrc=rss"
+    },
+    {
+      "symbol": "ONCO",
+      "date": "2026-09-14",
+      "type": "other",
+      "title": "CORRECTED: Onconetix Provides Strategic Bridge Financing to Realbotix LLC in Support of Pending Acquisition",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "rss:yahoo",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/corrected-onconetix-provides-strategic-bridge-165000489.html?.tsrc=rss"
+    },
+    {
+      "symbol": "ONCO",
+      "date": "2026-09-08",
+      "type": "offering",
+      "title": "إفصاح SEC: 424B3 — PROSPECTUS",
+      "sentiment": "negative",
+      "impact": "high",
+      "source": "sec-edgar",
+      "url": "https://www.sec.gov/Archives/edgar/data/1782107/000121390026098126/ea0304848-424b3_onconetix.htm"
+    },
+    {
+      "symbol": "ONCO",
+      "date": "2026-09-03",
+      "type": "other",
+      "title": "Onconetix Acquisition Target Realbotix Launches Pilot with Leading European Telecommunications Company to Deploy Humanoid Robots in Live Presentations and Events",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "rss:yahoo",
+      "url": "https://finance.yahoo.com/technology/ai/articles/onconetix-acquisition-target-realbotix-launches-123000737.html?.tsrc=rss"
+    },
+    {
+      "symbol": "ONCO",
+      "date": "2026-09-03",
+      "type": "other",
+      "title": "إفصاح SEC: EFFECT",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "sec-edgar",
+      "url": "https://www.sec.gov/Archives/edgar/data/1782107/999999999526002880/xslEFFECTX01/primary_doc.xml"
+    },
+    {
+      "symbol": "ONCO",
+      "date": "2026-08-31",
+      "type": "other",
+      "title": "إفصاح SEC: S-1/A — AMENDMENT NO. 1 TO FORM S-1",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "sec-edgar",
+      "url": "https://www.sec.gov/Archives/edgar/data/1782107/000121390026095703/ea0303846-s1a1_onconetix.htm"
+    },
+    {
+      "symbol": "ONCO",
+      "date": "2026-08-12",
+      "type": "offering",
+      "title": "إفصاح SEC: S-1 — FILING FEE TABLE",
+      "sentiment": "negative",
+      "impact": "high",
+      "source": "sec-edgar",
+      "url": "https://www.sec.gov/Archives/edgar/data/1782107/000121390026087986/ea030158401ex-fee.htm"
+    },
+    {
+      "symbol": "ONCO",
+      "date": "2026-08-06",
+      "type": "contract",
+      "title": "Onconetix Acquisition Target Realbotix Secures Agreement for Humanoid Robot Appearance on Emmy Award-Winning Streaming Series",
+      "sentiment": "positive",
+      "impact": "medium",
+      "source": "rss:yahoo",
+      "url": "https://finance.yahoo.com/technology/ai/articles/onconetix-acquisition-target-realbotix-secures-123000606.html?.tsrc=rss"
+    },
+    {
+      "symbol": "ONCO",
+      "date": "2026-08-05",
+      "type": "other",
+      "title": "Onconetix Announces Appointment of Ralph Schiess, PhD to Board of Directors of Proteomedix AG",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "rss:yahoo",
+      "url": "https://finance.yahoo.com/healthcare/articles/onconetix-announces-appointment-ralph-schiess-123000659.html?.tsrc=rss"
+    },
+    {
+      "symbol": "ONCO",
+      "date": "2026-07-27",
+      "type": "other",
+      "title": "إفصاح SEC: SCHEDULE 13G",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "sec-edgar",
+      "url": "https://www.sec.gov/Archives/edgar/data/1782107/000121390026081732/xslSCHEDULE_13G_X02/primary_doc.xml"
+    },
+    {
+      "symbol": "ONCO",
+      "date": "2026-07-10",
+      "type": "other",
+      "title": "Onco-Innovations Completes Analytical Reference Standard Preparation Program for ONC010’s API",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "rss:yahoo",
+      "url": "https://finance.yahoo.com/healthcare/articles/onco-innovations-completes-analytical-reference-220000717.html?.tsrc=rss"
+    }
+  ],
+  "dilution": [
+    {
+      "symbol": "ONCO",
+      "kind": "8-K",
+      "date": "2026-12-11",
+      "title": "8-K بند 1.01,8.01,9.01 — اتفاقية/إصدار أسهم",
+      "severity": "medium",
+      "url": "https://www.sec.gov/Archives/edgar/data/1782107/000121390026128612/ea0315206-8k_onconetix.htm",
+      "source": "sec-edgar"
+    },
+    {
+      "symbol": "ONCO",
+      "kind": "8-K",
+      "date": "2026-11-06",
+      "title": "8-K بند 1.01,9.01 — اتفاقية/إصدار أسهم",
+      "severity": "medium",
+      "url": "https://www.sec.gov/Archives/edgar/data/1782107/000121390026116512/ea0311163-8k425_onconetix.htm",
+      "source": "sec-edgar"
+    },
+    {
+      "symbol": "ONCO",
+      "kind": "news-offering",
+      "date": "2026-10-26",
+      "title": "Onconetix Announces Reverse Stock Split",
+      "severity": "high",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/onconetix-announces-reverse-stock-split-210300525.html?.tsrc=rss",
+      "source": "rss:yahoo"
+    },
+    {
+      "symbol": "ONCO",
+      "kind": "news-offering",
+      "date": "2026-10-26",
+      "title": "Onconetix Sets Nov. 6 Effective Date for 1-for-10 Reverse Stock Split - TradingView",
+      "severity": "high",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNRUNKUE15ME5LbVl3bnFjN2FfRnh3dkFndzdSdjR0T2xpM0ZXbHNVWUNnR0RqaERaa2V5WUxPUWRfeFNQUmpobjRxbGVXWlZNeGJBOVpGNXRoTmhJTWh0azJmc3lvRktROUx5LWc2T2NZYVprbkdacjFNdG1zbEZKSjJKd2lZYjJReTJROXJxSGd6eXkyOUlTeE55dUk0OEpDc2ZBdk1TLWp0WlBIb0VDZjVNc2xQaC1oVmRTd2dQYVJYUFhBdkJFQWJR?oc=5",
+      "source": "rss:google"
+    },
+    {
+      "symbol": "ONCO",
+      "kind": "news-offering",
+      "date": "2026-10-26",
+      "title": "Onconetix Announces Reverse Stock Split - Yahoo Finance",
+      "severity": "high",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNY1NDUUduSXVtX2RQRU04Y29hYmxZN0x1UEtJWEpKZFVvNXBFVFJ2d2FtTlU5SmxBUk5pd1Y5UU82SmdvbHZoaXhTT1UtS2dERGthTVFPTEVUbjdfVUdFMmpMcUtiNkpkN1lHenR1bDlBYWtXcUtsTHpOSG1HMElxSGVrMXU5dlpjb2s5NlJWNmdLbnRoaHVqbkp2WjM0Vkc4WkV3ZEg1RQ?oc=5",
+      "source": "rss:google"
+    },
+    {
+      "symbol": "ONCO",
+      "kind": "news-offering",
+      "date": "2026-10-26",
+      "title": "Onconetix announces 1-for-10 reverse stock split - TradingView",
+      "severity": "high",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQQTlNTnVJY3Y0Rmd1Qjd4SmNvUWkxS0ZJa2NGeFVDRmlxaUdaM183YVBtcXJwNzJOdFpMT2VwY3RheVhabElFSmdjQkNqM3BzWlA0X0M2NlhpcmZYaDhVNWdDUTVxQ0ktM2RLdWRsNDZMeV9DWUZzaldKSndmR0UzX3c4M2g1ODJmdTgxd28tSVFKYzBOa081X2JJNHRiUXFEb29Ed3c2b1BVTGhTeFdWTw?oc=5",
+      "source": "rss:google"
+    },
+    {
+      "symbol": "ONCO",
+      "kind": "8-K",
+      "date": "2026-09-14",
+      "title": "8-K بند 1.01,7.01,9.01 — اتفاقية/إصدار أسهم",
+      "severity": "medium",
+      "url": "https://www.sec.gov/Archives/edgar/data/1782107/000121390026099524/ea0305157-8k_onconetix.htm",
+      "source": "sec-edgar"
+    },
+    {
+      "symbol": "ONCO",
+      "kind": "424B3",
+      "date": "2026-09-08",
+      "title": "إفصاح 424B3 — PROSPECTUS",
+      "severity": "medium",
+      "url": "https://www.sec.gov/Archives/edgar/data/1782107/000121390026098126/ea0304848-424b3_onconetix.htm",
+      "source": "sec-edgar"
+    },
+    {
+      "symbol": "ONCO",
+      "kind": "effectiveness",
+      "date": "2026-09-03",
+      "title": "إفصاح EFFECT",
+      "severity": "medium",
+      "url": "https://www.sec.gov/Archives/edgar/data/1782107/999999999526002880/xslEFFECTX01/primary_doc.xml",
+      "source": "sec-edgar"
+    },
+    {
+      "symbol": "ONCO",
+      "kind": "S-1",
+      "date": "2026-08-31",
+      "title": "إفصاح S-1/A — AMENDMENT NO. 1 TO FORM S-1",
+      "severity": "medium",
+      "url": "https://www.sec.gov/Archives/edgar/data/1782107/000121390026095703/ea0303846-s1a1_onconetix.htm",
+      "source": "sec-edgar"
+    },
+    {
+      "symbol": "ONCO",
+      "kind": "S-1",
+      "date": "2026-08-12",
+      "title": "إفصاح S-1 — FILING FEE TABLE",
+      "severity": "medium",
+      "url": "https://www.sec.gov/Archives/edgar/data/1782107/000121390026087986/ea030158401ex-fee.htm",
+      "source": "sec-edgar"
+    },
+    {
+      "symbol": "ONCO",
+      "kind": "8-K",
+      "date": "2026-07-29",
+      "title": "8-K بند 1.01,3.02,9.01 — اتفاقية/إصدار أسهم",
+      "severity": "medium",
+      "url": "https://www.sec.gov/Archives/edgar/data/1782107/000121390026082879/ea0299510-8k_onconetix.htm",
+      "source": "sec-edgar"
+    },
+    {
+      "symbol": "ONCO",
+      "kind": "news-offering",
+      "date": "2026-05-19",
+      "title": "Onconetix, Inc. Announces 1-for-10 Reverse Stock Split",
+      "severity": "high",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/onconetix-inc-announces-1-10-120000464.html?.tsrc=rss",
+      "source": "rss:yahoo"
+    },
+    {
+      "symbol": "ONCO",
+      "kind": "news-offering",
+      "date": "2026-05-19",
+      "title": "Onconetix, Inc. Announces 1-for-10 Reverse Stock Split - Yahoo Finance",
+      "severity": "high",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPU2lVZnhpT29OZTdubW5BM0xrMFRPQmJLcUNzSlhMTXNSc24xNW5KaDBMV3VxUjh4cHZkQ3JuWmt1ekFtbjZFQUxNbGdpQTNaSlBwSmR3N0hnTGRuOFA0azcwb0lwTVV2eXo4amRrWVhMQVRGcS1LMWdlU24xQVJYQ0dsMkRId3habUh5TWFZQXJBODFQZzI5RA?oc=5",
+      "source": "rss:google"
+    },
+    {
+      "symbol": "ONCO",
+      "kind": "S-1",
+      "date": "2026-04-28",
+      "title": "إفصاح S-1 — FILING FEE TABLE.",
+      "severity": "medium",
+      "url": "https://www.sec.gov/Archives/edgar/data/1782107/000121390026048535/ea028790401ex-fee.htm",
+      "source": "sec-edgar"
+    },
+    {
+      "symbol": "ONCO",
+      "kind": "S-1",
+      "date": "2025-12-22",
+      "title": "إفصاح S-1/A — FILING FEE IXBRL",
+      "severity": "medium",
+      "url": "https://www.sec.gov/Archives/edgar/data/1782107/000121390025124018/ea027006601ex-fee_onconetix.htm",
+      "source": "sec-edgar"
+    },
+    {
+      "symbol": "ONCO",
+      "kind": "S-1",
+      "date": "2025-11-04",
+      "title": "إفصاح S-1 — FILING FEE IXBRL",
+      "severity": "medium",
+      "url": "https://www.sec.gov/Archives/edgar/data/1782107/000121390025106177/ea026331401ex-fee_onconetix.htm",
+      "source": "sec-edgar"
+    },
+    {
+      "symbol": "ONCO",
+      "kind": "8-K",
+      "date": "2025-09-26",
+      "title": "8-K بند 1.01,1.02,3.02,7.01,9.01 — اتفاقية/إصدار أسهم",
+      "severity": "medium",
+      "url": "https://www.sec.gov/Archives/edgar/data/1782107/000121390025091966/ea0258830-8k_onconetix.htm",
+      "source": "sec-edgar"
+    },
+    {
+      "symbol": "ONCO",
+      "kind": "8-K",
+      "date": "2025-09-04",
+      "title": "8-K بند 1.01,2.03,9.01 — اتفاقية/إصدار أسهم",
+      "severity": "medium",
+      "url": "https://www.sec.gov/Archives/edgar/data/1782107/000121390025084500/ea0255958-8k_onconetix.htm",
+      "source": "sec-edgar"
+    },
+    {
+      "symbol": "ONCO",
+      "kind": "8-K",
+      "date": "2025-08-12",
+      "title": "8-K بند 1.01,2.03,5.02,9.01 — اتفاقية/إصدار أسهم",
+      "severity": "medium",
+      "url": "https://www.sec.gov/Archives/edgar/data/1782107/000121390025074952/ea0252759-8k_onconetix.htm",
+      "source": "sec-edgar"
+    },
+    {
+      "symbol": "ONCO",
+      "kind": "8-K",
+      "date": "2025-07-16",
+      "title": "8-K بند 1.01,5.02,8.01,9.01 — اتفاقية/إصدار أسهم",
+      "severity": "medium",
+      "url": "https://www.sec.gov/Archives/edgar/data/1782107/000121390025064469/ea0248815-8k_onconetix.htm",
+      "source": "sec-edgar"
+    },
+    {
+      "symbol": "ONCO",
+      "kind": "8-K",
+      "date": "2025-06-11",
+      "title": "8-K بند 1.01,2.03,3.03,5.03,7.01,9.01 — اتفاقية/إصدار أسهم",
+      "severity": "medium",
+      "url": "https://www.sec.gov/Archives/edgar/data/1782107/000121390025053367/ea0245387-8k_onconetix.htm",
+      "source": "sec-edgar"
+    },
+    {
+      "symbol": "ONCO",
+      "kind": "8-K",
+      "date": "2025-05-22",
+      "title": "8-K بند 1.01,2.03,3.01,9.01 — اتفاقية/إصدار أسهم",
+      "severity": "medium",
+      "url": "https://www.sec.gov/Archives/edgar/data/1782107/000121390025046909/ea0243287-8k_onconetix.htm",
+      "source": "sec-edgar"
+    },
+    {
+      "symbol": "ONCO",
+      "kind": "delay",
+      "date": "2025-04-01",
+      "title": "تأخير في تقديم NT 10-K (مخاطر امتثال)",
+      "severity": "high",
+      "url": "https://www.sec.gov/Archives/edgar/data/1782107/000121390025026781/ea0236536-nt10k_onconetix.htm",
+      "source": "sec-edgar"
+    },
+    {
+      "symbol": "ONCO",
+      "kind": "8-K",
+      "date": "2025-02-28",
+      "title": "8-K بند 1.01,5.02,5.08,9.01 — اتفاقية/إصدار أسهم",
+      "severity": "medium",
+      "url": "https://www.sec.gov/Archives/edgar/data/1782107/000121390025018867/ea0232572-8k_onconetix.htm",
+      "source": "sec-edgar"
+    }
+  ],
+  "risk_flags": [
+    "كسر القاع المرجعي — تنبيه فني لا يلغي الأهلية",
+    "⚠ كسر القاع المرجعي — احتمال استمرار الهبوط"
+  ],
+  "positive_news": [
+    {
+      "symbol": "ONCO",
+      "date": "2026-09-24",
+      "type": "contract",
+      "title": "A robot's eyes hold cameras. SRX Global invested in Onconetix, which has an agreement to acquire Realbotix. - StockTitan",
+      "sentiment": "positive",
+      "impact": "medium",
+      "source": "rss:google",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOV1BUOG9YVDdmOVNYd3ZLNVR1MlBNZHhpcE9sdjZUZFJLSld6Y1BfLXYzcTQ4WC0takNHbEVCNURWdGxHMm94LVh6b3hkenBUVF9tQW0yZUhCQTRkX0NSTm9IQmRvbFRDeFJTUGZ1M2xhbHdDc1E0Q2FjYnhTUE9MYlJCTWk3SlR1T21QSEJQTjRqUkttRXZqR0RBYlF4azZIZjZBMGFoRUdEV0daRm1acGJaemg5ZnZ1bkphajV3?oc=5"
+    },
+    {
+      "symbol": "ONCO",
+      "date": "2026-08-06",
+      "type": "contract",
+      "title": "Onconetix Acquisition Target Realbotix Secures Agreement for Humanoid Robot Appearance on Emmy Award-Winning Streaming Series",
+      "sentiment": "positive",
+      "impact": "medium",
+      "source": "rss:yahoo",
+      "url": "https://finance.yahoo.com/technology/ai/articles/onconetix-acquisition-target-realbotix-secures-123000606.html?.tsrc=rss"
+    }
+  ],
+  "negative_news": [
+    {
+      "symbol": "ONCO",
+      "date": "2026-11-23",
+      "type": "earnings",
+      "title": "Weekly Recap: Cash shortfall and Proclarix study begins enrollment - TradingView",
+      "sentiment": "negative",
+      "impact": "medium",
+      "source": "rss:google",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQNGlXLVJCcldVMVN4YXZaZmZpVW9tRFU0RjVOMFMwNHNVMTNEa1Y5dlR2Unc4TFJCVENwUW5SSWJyXzkxLS1nTGpXLU8wdHpLb2pDdWFwakxKd3RVWVVtTXBLdHdXYUlpXzc0OURyVmZ4X2RuRzNnN1pRMU9BVjRiLUtjSHdGRUoyTHJORTYtcHRhMnZPUnBhdmZRaG52X2NTdE5ad2JTUVJIdFdIeDNWa3p4LWtwWW53QThqUFU1YmVNYzltOVE?oc=5"
+    },
+    {
+      "symbol": "ONCO",
+      "date": "2026-10-26",
+      "type": "offering",
+      "title": "Onconetix Announces Reverse Stock Split",
+      "sentiment": "negative",
+      "impact": "high",
+      "source": "rss:yahoo",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/onconetix-announces-reverse-stock-split-210300525.html?.tsrc=rss"
+    },
+    {
+      "symbol": "ONCO",
+      "date": "2026-10-26",
+      "type": "offering",
+      "title": "Onconetix Sets Nov. 6 Effective Date for 1-for-10 Reverse Stock Split - TradingView",
+      "sentiment": "negative",
+      "impact": "high",
+      "source": "rss:google",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNRUNKUE15ME5LbVl3bnFjN2FfRnh3dkFndzdSdjR0T2xpM0ZXbHNVWUNnR0RqaERaa2V5WUxPUWRfeFNQUmpobjRxbGVXWlZNeGJBOVpGNXRoTmhJTWh0azJmc3lvRktROUx5LWc2T2NZYVprbkdacjFNdG1zbEZKSjJKd2lZYjJReTJROXJxSGd6eXkyOUlTeE55dUk0OEpDc2ZBdk1TLWp0WlBIb0VDZjVNc2xQaC1oVmRTd2dQYVJYUFhBdkJFQWJR?oc=5"
+    },
+    {
+      "symbol": "ONCO",
+      "date": "2026-10-26",
+      "type": "offering",
+      "title": "Onconetix Announces Reverse Stock Split - Yahoo Finance",
+      "sentiment": "negative",
+      "impact": "high",
+      "source": "rss:google",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNY1NDUUduSXVtX2RQRU04Y29hYmxZN0x1UEtJWEpKZFVvNXBFVFJ2d2FtTlU5SmxBUk5pd1Y5UU82SmdvbHZoaXhTT1UtS2dERGthTVFPTEVUbjdfVUdFMmpMcUtiNkpkN1lHenR1bDlBYWtXcUtsTHpOSG1HMElxSGVrMXU5dlpjb2s5NlJWNmdLbnRoaHVqbkp2WjM0Vkc4WkV3ZEg1RQ?oc=5"
+    },
+    {
+      "symbol": "ONCO",
+      "date": "2026-10-26",
+      "type": "offering",
+      "title": "Onconetix announces 1-for-10 reverse stock split - TradingView",
+      "sentiment": "negative",
+      "impact": "high",
+      "source": "rss:google",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQQTlNTnVJY3Y0Rmd1Qjd4SmNvUWkxS0ZJa2NGeFVDRmlxaUdaM183YVBtcXJwNzJOdFpMT2VwY3RheVhabElFSmdjQkNqM3BzWlA0X0M2NlhpcmZYaDhVNWdDUTVxQ0ktM2RLdWRsNDZMeV9DWUZzaldKSndmR0UzX3c4M2g1ODJmdTgxd28tSVFKYzBOa081X2JJNHRiUXFEb29Ed3c2b1BVTGhTeFdWTw?oc=5"
+    },
+    {
+      "symbol": "ONCO",
+      "date": "2026-09-08",
+      "type": "offering",
+      "title": "إفصاح SEC: 424B3 — PROSPECTUS",
+      "sentiment": "negative",
+      "impact": "high",
+      "source": "sec-edgar",
+      "url": "https://www.sec.gov/Archives/edgar/data/1782107/000121390026098126/ea0304848-424b3_onconetix.htm"
+    },
+    {
+      "symbol": "ONCO",
+      "date": "2026-08-12",
+      "type": "offering",
+      "title": "إفصاح SEC: S-1 — FILING FEE TABLE",
+      "sentiment": "negative",
+      "impact": "high",
+      "source": "sec-edgar",
+      "url": "https://www.sec.gov/Archives/edgar/data/1782107/000121390026087986/ea030158401ex-fee.htm"
+    }
+  ],
+  "phase": 2,
+  "display_phase": 2,
+  "phase_key": "REJECTED",
+  "phase_ar": "مستبعد",
+  "eligible": false,
+  "watchlist": false,
+  "gam_candidate": false,
+  "gam_reasons": [],
+  "gam_rsi_scope": "current_scan_price_series",
+  "rejection_codes": [
+    "rsi",
+    "short_shares"
+  ],
+  "rejections": [
+    "RSI لم ينزل تحت 30 (أدنى قيمة 30.24) — لا يوجد تشبع بيعي",
+    "الأسهم المكشوفة 146,525 ليست أقل من 20,000"
+  ],
+  "core_filters": [
+    {
+      "key": "price",
+      "label_ar": "السعر ضمن نطاق البيني",
+      "rule_ar": "1$ ≤ آخر إغلاق ≤ 5$ (الحدان مشمولان)",
+      "value": 1.5,
+      "display": "1.5000$",
+      "ok": true,
+      "data_available": true,
+      "reason": ""
+    },
+    {
+      "key": "reverse_split",
+      "label_ar": "تقسيم عكسي منفّذ حديثاً",
+      "rule_ar": "تقسيم عكسي منفّذ خلال ≤ 60 يوماً وبعامل > 1",
+      "value": 36,
+      "display": "1-for-10 · 2026-11-06 · عمر 36 يوم",
+      "ok": true,
+      "data_available": true,
+      "reason": ""
+    },
+    {
+      "key": "decline",
+      "label_ar": "هبوط كافٍ من قمة ما بعد التقسيم",
+      "rule_ar": "هبوط ≥ 30% من أعلى قمة بعد التقسيم",
+      "value": -82.0972,
+      "display": "82.10% من قمة ما بعد التقسيم · القمة 7.8200$",
+      "ok": true,
+      "data_available": true,
+      "reason": ""
+    },
+    {
+      "key": "rsi",
+      "label_ar": "تشبع بيعي أثناء تكوّن القاع",
+      "rule_ar": "RSI(14) < 30 أثناء تكوّن القاع",
+      "value": 30.2362,
+      "display": "أدنى RSI 30.24 (2026-12-07)",
+      "ok": false,
+      "data_available": true,
+      "reason": "RSI لم ينزل تحت 30 (أدنى قيمة 30.24) — لا يوجد تشبع بيعي"
+    },
+    {
+      "key": "short_shares",
+      "label_ar": "انخفاض الأسهم المكشوفة",
+      "rule_ar": "عدد الأسهم المكشوفة < 20,000 سهم (حصرياً)",
+      "value": 146525.0,
+      "display": "146,525 سهم",
+      "ok": false,
+      "data_available": true,
+      "reason": "الأسهم المكشوفة 146,525 ليست أقل من 20,000"
+    }
+  ],
+  "notes": [
+    "حدث تاريخي متجاهَل: تقسيم عكسي عمره 205 يوماً (1-for-10) — خارج نافذة 60 يوماً المطلوبة",
+    "حدث تاريخي متجاهَل: تقسيم عكسي عمره 262 يوماً (1-for-5) — خارج نافذة 60 يوماً المطلوبة",
+    "حدث تاريخي متجاهَل: تقسيم عكسي عمره 547 يوماً (1-for-85) — خارج نافذة 60 يوماً المطلوبة",
+    "حدث تاريخي متجاهَل: تقسيم عكسي عمره 809 يوماً (1-for-40) — خارج نافذة 60 يوماً المطلوبة",
+    "تسلسل «جاهز فنياً» قيد التكوّن — المقاومة المختبرة بعيدة عن الدعم (أكثر من 28%)",
+    "الثبات على القاع 0 جلسة — لم يكتمل شرط 3 جلسات بعد (مرحلة تكوّن القاعدة)",
+    "مستبعد من قائمة الفرص — راجع أسباب الاستبعاد"
+  ],
+  "score": 31.5,
+  "grade": "D",
+  "breakdown": [
+    {
+      "key": "volume",
+      "ar": "جفاف الحجم",
+      "score": 29.9,
+      "weight": 25,
+      "detail": "أدنى جفاف مستخدم (3 جلسات / 20 سابقة): 0.77 · قاعدة القاع: 7.78 · آخر 3 جلسات: 3.08",
+      "points": 7.47
+    },
+    {
+      "key": "patterns",
+      "ar": "النماذج الفنية البديلة",
+      "score": 68.7,
+      "weight": 35,
+      "detail": "وتد هابط · قاع مزدوج W",
+      "points": 24.03
+    },
+    {
+      "key": "support",
+      "ar": "اختبار الدعم وسحب السيولة",
+      "score": 0,
+      "weight": 25,
+      "detail": "اختبار دعم: لا · سحب واستعادة: لا",
+      "points": 0.0
+    },
+    {
+      "key": "ema",
+      "ar": "تفاعل EMA 20 / 30 / 50",
+      "score": 0.0,
+      "weight": 15,
+      "detail": "EMA20: تحته / غير صاعد · EMA30: تحته / غير صاعد · EMA50: تحته / غير صاعد",
+      "points": 0.0
+    }
+  ],
+  "confirmations": [
+    "MACD يتجه للتحسّن",
+    "حجم نسبي 5.6x يدعم الحركة",
+    "انطلاقة +49% بعد الثبات (التسلسل قيد التكوين)"
+  ],
+  "levels": {
+    "trigger": 1.875,
+    "entry_zone": [
+      1.5376,
+      1.875
+    ],
+    "stop": 1.5,
+    "stop_pct": -20.0,
+    "stop_structural": 1.4382,
+    "stop_structural_pct": -23.3,
+    "targets": {
+      "t1_382": 3.9328,
+      "t2_618": 5.4172,
+      "t3_full": 7.82
+    },
+    "rr_t1": 5.49,
+    "rr_t2": 9.45,
+    "risk_per_share": 0.375,
+    "reward_t2_per_share": 3.5422,
+    "atr_pct": 36.33,
+    "bottom": 1.53,
+    "peak": 7.82,
+    "last": 1.5,
+    "base_high": 2.38,
+    "ema9": 1.9784,
+    "ema20": 2.6141,
+    "support": 1.53,
+    "impulse_high": 2.38,
+    "resistance": 2.38,
+    "sweep_low": null,
+    "reclaim_level": 1.5376,
+    "position_note_ar": "مخاطرة السهم عالية (ATR 36.3%) — استخدم حجم مركز صغير؛ مثال: مخاطرة 0.5-1% من رأس المال لكل صفقة، والوقف عند 1.5$ (-20.0% من نقطة الدخول)."
+  },
+  "patterns_daily": [
+    {
+      "name": "volume_dryup",
+      "name_ar": "جفاف حجم ثم انفجار",
+      "tf": "1D",
+      "confidence": 0.75,
+      "bias": "bullish",
+      "description_ar": "جفاف الحجم: أدنى حجم في النصف الأخير من النافذة = 73% من متوسط ما قبله ، ثم انفجار حجمي الآن بحجم نسبي 5.6x → دخول مؤسسي محتمل.",
+      "levels": null,
+      "status": "confirmed"
+    },
+    {
+      "name": "falling_wedge",
+      "name_ar": "وتد هابط",
+      "tf": "1D",
+      "confidence": 0.686660816207249,
+      "bias": "bullish",
+      "description_ar": "وتد هابط يتشكل من 2 قمة و3 قاع؛ السقف ينحدر 5.71% للشمعة والقاع 3.98%، والسعر ما زال داخل الوتد وسقفه عند 1.811 — الاختراق فوقه هو الإشارة.",
+      "levels": {
+        "resistance": 1.8107,
+        "support": 1.4398
+      },
+      "status": "forming"
+    },
+    {
+      "name": "descending_channel",
+      "name_ar": "قناة هابطة",
+      "tf": "1D",
+      "confidence": 0.65,
+      "bias": "bearish",
+      "description_ar": "قناة هابطة بانحدار -3.40% للشمعة (30 شمعة). سقف القناة عند 3.383 والسعر أسفله بفارق 55.7% — ننتظر اختراقاً بإغلاق.",
+      "levels": {
+        "channel_upper": 3.3831,
+        "channel_mid": 2.7139,
+        "channel_lower": 2.177
+      },
+      "status": "forming"
+    },
+    {
+      "name": "double_bottom",
+      "name_ar": "قاع مزدوج (W)",
+      "tf": "1D",
+      "confidence": 0.6,
+      "bias": "bullish",
+      "description_ar": "قاع مزدوج: قاع 2.760 بتاريخ 2026-11-16 وقاع 2.850 بتاريخ 2026-11-20 بفارق 3.3%، وخط العنق عند 3.370 (22.1% فوق القاع). ننتظر إغلاقاً فوق 3.370 لتأكيد الاختراق.",
+      "levels": {
+        "bottom1": 2.76,
+        "bottom2": 2.85,
+        "neckline": 3.37
+      },
+      "status": "forming"
+    }
+  ],
+  "patterns_4h": [
+    {
+      "name": "higher_lows",
+      "name_ar": "بنية قيعان صاعدة",
+      "tf": "4H",
+      "confidence": 0.7,
+      "bias": "bullish",
+      "description_ar": "بنية قيعان صاعدة: 2 قاع صاعد منذ بداية القاعدة (1.960 → 1.530) وهو أول دليل على انتقال العرض إلى الطلب.",
+      "levels": {
+        "first_low": 1.96,
+        "last_low": 1.53
+      },
+      "status": "confirmed"
+    },
+    {
+      "name": "descending_channel",
+      "name_ar": "قناة هابطة",
+      "tf": "4H",
+      "confidence": 0.65,
+      "bias": "bearish",
+      "description_ar": "قناة هابطة بانحدار -1.96% للشمعة (30 شمعة). سقف القناة عند 2.779 والسعر أسفله بفارق 46.7% — ننتظر اختراقاً بإغلاق.",
+      "levels": {
+        "channel_upper": 2.7791,
+        "channel_mid": 2.3298,
+        "channel_lower": 1.9532
+      },
+      "status": "forming"
+    },
+    {
+      "name": "volume_dryup",
+      "name_ar": "جفاف حجم ثم انفجار",
+      "tf": "4H",
+      "confidence": 0.65,
+      "bias": "neutral",
+      "description_ar": "جفاف الحجم: أدنى حجم في النصف الأخير من النافذة = 10% من متوسط ما قبله ، ولم يحدث بعد انفجار حجمي (ننتظر تأكيد السيولة).",
+      "levels": null,
+      "status": "forming"
+    }
+  ],
+  "h4": {
+    "available": true,
+    "last": 1.4801,
+    "rsi": 37.56,
+    "trend": "down",
+    "ema20": 1.9125,
+    "ema50": 2.4849,
+    "rvol": 0.28,
+    "macd_hist": 0.01521,
+    "channel_broken": false,
+    "higher_lows": 3,
+    "bullish_divergence": false,
+    "aligned": false
+  },
+  "why_ar": [
+    "تقسيم عكسي 1-for-10 منفّذ في 2026-11-06 (عمر 36 يوماً) — داخل نافذة الشهرين المطلوبة بالاستراتيجية.",
+    "افتتح يوم التقسيم على 5.68$ وصعد إلى 7.82$ (+37.7%) ثم فشل في الثبات فوق الصعود.",
+    "موجة هبوط 82.1% من القمة 7.82$ إلى القاع المرجعي 1.53$ بتاريخ 2026-12-10 — هبوط يتجاوز شرط 50% (سيناريو مثالي).",
+    "RSI وصل إلى 30.24 (تشبع بيعي و 0 جلسة تحت 30) والحالي 30.21 ولم يتأكد التحسّن بعد.",
+    "ثبات 0 جلسة على القاع 1.53$ داخل نطاق 55.6% مع جفاف حجم (778% من المتوسط)، والقاع مكسور ⚠",
+    "الانطلاقة بعد الثبات: +48.8% من إغلاق القاعدة (1.6$) إلى 2.38$ (2026-12-11) — أعلى من المستهدف قليلاً.",
+    "أقرب مقاومة عند 2.38$ (تشكّلت 2026-12-11) — على 55.6% من الدعم الرئيسي، واختُبرها السعر في 2026-12-11 عند 2.38$ وتوقف عندها بفارق 0.0% ثم تراجع.",
+    "حالة التسلسل: المقاومة المختبرة بعيدة عن الدعم (أكثر من 28%).",
+    "تأكيدات فنية: MACD يتجه للتحسّن، حجم نسبي 5.6x يدعم الحركة، انطلاقة +49% بعد الثبات (التسلسل قيد التكوين).",
+    "فريم 4 ساعات: الاتجاه هابط، RSI 37.56",
+    "عدد الأسهم 820.6K — الفلوت 820.6K سهم.",
+    "البيع المكشوف 17.9% من الفلوت (أيام التغطية 0.66).",
+    "أبرز نموذج فني: جفاف حجم ثم انفجار — جفاف الحجم: أدنى حجم في النصف الأخير من النافذة = 73% من متوسط ما قبله ، ثم انفجار حجمي الآن بحجم نسبي 5.6x → دخول مؤسسي محتمل.",
+    "أخبار سلبية: Weekly Recap: Cash shortfall and Proclarix study begins enrollment - TradingView | Onconetix Announces Reverse Stock Split",
+    "محفزات إيجابية: A robot's eyes hold cameras. SRX Global invested in Onconetix, which has an agre | Onconetix Acquisition Target Realbotix Secures Agreement for Humanoid Robot Appe"
+  ],
+  "action_ar": "غير مؤهل حالياً — يبقى في الجدول العام كمستبعد، ولا توجد إشارة دخول أو توصية.",
+  "note_ar": "",
+  "phase_info": {
+    "key": "REJECTED",
+    "ar": "مستبعد",
+    "color": "#5b6472",
+    "desc": "لم يستوفِ شروط الاستراتيجية (راجع أسباب الاستبعاد)."
+  },
+  "phase_color": "#5b6472"
+}

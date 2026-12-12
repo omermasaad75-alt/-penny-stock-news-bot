@@ -1,0 +1,26 @@
+[
+ {
+  "stamp": "2026-12-12_1411",
+  "generated_at_riyadh": "2026-12-12 14:11",
+  "mode": "live",
+  "summary": {
+   "scanned": 25,
+   "with_reverse_split": 25,
+   "eligible": 2,
+   "watchlist": 0,
+   "gam_candidates": 1,
+   "ready": 0,
+   "failed": 3,
+   "avg_score_watchlist": 0,
+   "top_symbol": "PASW",
+   "eligible_symbols": [
+    "PASW",
+    "YAAS"
+   ],
+   "gam_symbols": [
+    "JDZG"
+   ],
+   "ready_symbols": []
+  }
+ }
+]
