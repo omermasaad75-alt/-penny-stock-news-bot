@@ -1,5 +1,5 @@
 {
- "generated_at_riyadh": "2026-12-15 13:58",
+ "generated_at_riyadh": "2026-12-15 16:17",
  "mode": "live",
  "sources": {
   "mode_setting": "live",
@@ -10,14 +10,14 @@
     "name": "yahoo-finance",
     "ok": true,
     "detail": "",
-    "latency_ms": 93,
+    "latency_ms": 70,
     "source_kind": "live"
    },
    {
     "name": "sec-edgar",
     "ok": true,
     "detail": "",
-    "latency_ms": 108,
+    "latency_ms": 259,
     "source_kind": "live"
    },
    {
@@ -30,7 +30,7 @@
    {
     "name": "news-rss",
     "ok": true,
-    "detail": "22 عنوان",
+    "detail": "24 عنوان",
     "latency_ms": 0,
     "source_kind": "live"
    },
@@ -1019,7 +1019,7 @@
   "candidate_discovery": {
    "scope": "أسهم أمريكية (region=us) بسعر intraday > 0 وحتى 5$ عبر Yahoo Equity Screener، مرتبة بالنشاط — نطاق مقصود لأسهم البيني، وليس جرداً شاملاً لكل تقسيمات السوق",
    "price_ceiling": 5.0,
-   "total_matching_screener": 10604,
+   "total_matching_screener": 10607,
    "candidate_cap": 1000,
    "pages_fetched": 10,
    "truncated": true,
@@ -2035,7 +2035,7 @@
    "rows_after_split_filter": 29,
    "partial": true,
    "stop_reason": "all_candidates_checked",
-   "total_matching_screener": 10604,
+   "total_matching_screener": 10607,
    "price_ceiling": 5.0,
    "pages_fetched": 10,
    "discovery_truncated": true,
@@ -3507,7 +3507,7 @@
    "price_source": "yahoo-finance",
    "split_source": "yahoo-finance",
    "fundamentals_source": "yahoo-finance",
-   "news_source": "rss:google",
+   "news_source": "",
    "synthetic": false,
    "phase_ar": "مستبعد",
    "rejections": [
@@ -3940,7 +3940,7 @@
    "price_source": "yahoo-finance",
    "split_source": "yahoo-finance",
    "fundamentals_source": "yahoo-finance",
-   "news_source": "rss:google+rss:yahoo+sec-edgar+yahoo-finance",
+   "news_source": "rss:yahoo+sec-edgar+yahoo-finance",
    "synthetic": false,
    "phase_ar": "مستبعد",
    "rejections": [
@@ -4196,7 +4196,7 @@
    "name": "news-rss",
    "ok": true,
    "source_kind": "live",
-   "detail": "22 عنوان"
+   "detail": "24 عنوان"
   },
   {
    "name": "demo-generator",
@@ -4205,5 +4205,5 @@
    "detail": "معطّل — الوضع الحي لا يستخدم بيانات تجريبية"
   }
  ],
- "run_url": "https://github.com/omermasaad75-alt/-penny-stock-news-bot/actions/runs/49524131260"
+ "run_url": "https://github.com/omermasaad75-alt/-penny-stock-news-bot/actions/runs/49548875789"
 }
