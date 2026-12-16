@@ -1,5 +1,5 @@
 {
- "generated_at_riyadh": "2026-12-16 10:59",
+ "generated_at_riyadh": "2026-12-16 12:31",
  "mode": "live",
  "sources": {
   "mode_setting": "live",
@@ -10,14 +10,14 @@
     "name": "yahoo-finance",
     "ok": true,
     "detail": "",
-    "latency_ms": 114,
+    "latency_ms": 64,
     "source_kind": "live"
    },
    {
     "name": "sec-edgar",
     "ok": true,
     "detail": "",
-    "latency_ms": 74,
+    "latency_ms": 144,
     "source_kind": "live"
    },
    {
@@ -153,7 +153,7 @@
    "UAA": "لا تقسيم عكسي منفّذ مؤكّد خلال آخر 60 يوماً",
    "LBRG": "لا تقسيم عكسي منفّذ مؤكّد خلال آخر 60 يوماً",
    "OLOX": "لا تقسيم عكسي منفّذ مؤكّد خلال آخر 60 يوماً",
-   "DRMA": "لا توجد بيانات حقيقية لهذا الرمز",
+   "DRMA": "لا تقسيم عكسي منفّذ مؤكّد خلال آخر 60 يوماً",
    "CGTL": "لا تقسيم عكسي منفّذ مؤكّد خلال آخر 60 يوماً",
    "HTZ": "لا تقسيم عكسي منفّذ مؤكّد خلال آخر 60 يوماً",
    "EVSV": "لا تقسيم عكسي منفّذ مؤكّد خلال آخر 60 يوماً",
@@ -902,7 +902,7 @@
    "VTEX": "لا تقسيم عكسي منفّذ مؤكّد خلال آخر 60 يوماً",
    "RSSS": "لا تقسيم عكسي منفّذ مؤكّد خلال آخر 60 يوماً",
    "PACK": "لا تقسيم عكسي منفّذ مؤكّد خلال آخر 60 يوماً",
-   "MEGL": "لا تقسيم عكسي منفّذ مؤكّد خلال آخر 60 يوماً",
+   "MEGL": "لا توجد بيانات حقيقية لهذا الرمز",
    "BAK": "لا تقسيم عكسي منفّذ مؤكّد خلال آخر 60 يوماً",
    "IKT": "لا تقسيم عكسي منفّذ مؤكّد خلال آخر 60 يوماً",
    "TVGN": "لا تقسيم عكسي منفّذ مؤكّد خلال آخر 60 يوماً",
@@ -1154,6 +1154,7 @@
    "UAA",
    "LBRG",
    "OLOX",
+   "DRMA",
    "CGTL",
    "HTZ",
    "EVSV",
@@ -1910,7 +1911,6 @@
    "VTEX",
    "RSSS",
    "PACK",
-   "MEGL",
    "BAK",
    "IKT",
    "TVGN",
@@ -2044,7 +2044,6 @@
     "no_data": {
      "count": 10,
      "symbols": [
-      "DRMA",
       "NMHI",
       "IPSI",
       "IACQW",
@@ -2053,6 +2052,7 @@
       "SKYD-WT",
       "CORZW",
       "DSX-WT",
+      "MEGL",
       "FLDDW"
      ]
     },
@@ -2233,7 +2233,7 @@
   "UAA": "لا تقسيم عكسي منفّذ مؤكّد خلال آخر 60 يوماً",
   "LBRG": "لا تقسيم عكسي منفّذ مؤكّد خلال آخر 60 يوماً",
   "OLOX": "لا تقسيم عكسي منفّذ مؤكّد خلال آخر 60 يوماً",
-  "DRMA": "لا توجد بيانات حقيقية لهذا الرمز",
+  "DRMA": "لا تقسيم عكسي منفّذ مؤكّد خلال آخر 60 يوماً",
   "CGTL": "لا تقسيم عكسي منفّذ مؤكّد خلال آخر 60 يوماً",
   "HTZ": "لا تقسيم عكسي منفّذ مؤكّد خلال آخر 60 يوماً",
   "EVSV": "لا تقسيم عكسي منفّذ مؤكّد خلال آخر 60 يوماً",
@@ -2982,7 +2982,7 @@
   "VTEX": "لا تقسيم عكسي منفّذ مؤكّد خلال آخر 60 يوماً",
   "RSSS": "لا تقسيم عكسي منفّذ مؤكّد خلال آخر 60 يوماً",
   "PACK": "لا تقسيم عكسي منفّذ مؤكّد خلال آخر 60 يوماً",
-  "MEGL": "لا تقسيم عكسي منفّذ مؤكّد خلال آخر 60 يوماً",
+  "MEGL": "لا توجد بيانات حقيقية لهذا الرمز",
   "BAK": "لا تقسيم عكسي منفّذ مؤكّد خلال آخر 60 يوماً",
   "IKT": "لا تقسيم عكسي منفّذ مؤكّد خلال آخر 60 يوماً",
   "TVGN": "لا تقسيم عكسي منفّذ مؤكّد خلال آخر 60 يوماً",
@@ -3359,7 +3359,7 @@
    "price_source": "yahoo-finance",
    "split_source": "yahoo-finance",
    "fundamentals_source": "yahoo-finance",
-   "news_source": "rss:google+rss:yahoo+sec-edgar+yahoo-finance",
+   "news_source": "rss:yahoo+sec-edgar+yahoo-finance",
    "synthetic": false,
    "phase_ar": "مستبعد",
    "rejections": [
@@ -3417,7 +3417,7 @@
   {
    "symbol": "GSPI",
    "phase": 7,
-   "score": 29.5,
+   "score": 28.0,
    "grade": "D",
    "last_close": 0.6,
    "eligible": false,
@@ -3431,7 +3431,7 @@
    "price_source": "yahoo-finance",
    "split_source": "yahoo-finance",
    "fundamentals_source": "yahoo-finance",
-   "news_source": "rss:google",
+   "news_source": "",
    "synthetic": false,
    "phase_ar": "مستبعد",
    "rejections": [
@@ -3632,7 +3632,7 @@
    "phase": 7,
    "score": 25.0,
    "grade": "D",
-   "last_close": 0.25,
+   "last_close": 0.2499,
    "eligible": false,
    "watchlist": false,
    "gam_candidate": false,
@@ -3648,7 +3648,7 @@
    "synthetic": false,
    "phase_ar": "مستبعد",
    "rejections": [
-    "سعر الإقفال 0.25$ خارج نطاق الاستراتيجية (1.0$ - 5.0$)",
+    "سعر الإقفال 0.2499$ خارج نطاق الاستراتيجية (1.0$ - 5.0$)",
     "بيانات RSI غير كافية للتحقق من التشبع البيعي"
    ],
    "missing_step": null,
@@ -3680,7 +3680,7 @@
    "price_source": "yahoo-finance",
    "split_source": "yahoo-finance",
    "fundamentals_source": "yahoo-finance",
-   "news_source": "rss:google+rss:yahoo+sec-edgar+yahoo-finance",
+   "news_source": "rss:yahoo+sec-edgar+yahoo-finance",
    "synthetic": false,
    "phase_ar": "مستبعد",
    "rejections": [
@@ -4110,7 +4110,7 @@
    "price_source": "yahoo-finance",
    "split_source": "yahoo-finance",
    "fundamentals_source": "yahoo-finance",
-   "news_source": "rss:google+rss:yahoo+sec-edgar+yahoo-finance",
+   "news_source": "rss:yahoo+sec-edgar+yahoo-finance",
    "synthetic": false,
    "phase_ar": "مستبعد",
    "rejections": [
@@ -4270,5 +4270,5 @@
    "detail": "معطّل — الوضع الحي لا يستخدم بيانات تجريبية"
   }
  ],
- "run_url": "https://github.com/omermasaad75-alt/-penny-stock-news-bot/actions/runs/49748740004"
+ "run_url": "https://github.com/omermasaad75-alt/-penny-stock-news-bot/actions/runs/49764588226"
 }
