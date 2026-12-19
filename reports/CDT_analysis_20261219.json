@@ -1,0 +1,1129 @@
+{
+  "symbol": "CDT",
+  "name": "CDT Equity Inc.",
+  "sector": "Healthcare",
+  "industry": "Biotechnology",
+  "exchange": "NCM",
+  "data_source": "live",
+  "price_source": "yahoo-finance",
+  "split_source": "yahoo-finance",
+  "fundamentals_source": "yahoo-finance",
+  "news_source": "rss:google+rss:yahoo+sec-edgar+yahoo-finance",
+  "synthetic": false,
+  "as_of": "2026-12-18",
+  "last_close": 0.0186,
+  "change_pct": -11.43,
+  "dollar_volume": 1445100.0,
+  "rs_found": true,
+  "rs_date": "2026-11-06",
+  "rs_age_days": 43,
+  "rs_ratio_str": "1-for-20",
+  "rs_ratio": 20.0,
+  "rs_source": "yahoo-finance",
+  "rs_url": "",
+  "rs_open": 1.38,
+  "spike_high": 1.61,
+  "spike_pct": 16.6667,
+  "spike_date": "2026-11-06",
+  "decline_pct": -99.05590061358723,
+  "peak_date": "2026-11-06",
+  "bottom_price": 0.175,
+  "bottom_date": "2026-11-25",
+  "base_sessions": 1,
+  "base_high": 0.211,
+  "base_low": 0.175,
+  "base_range_pct": 20.5714,
+  "base_broken": false,
+  "volume_dryup": 0.274,
+  "atr_pct": 7013.07,
+  "rsi_now": 15.06,
+  "rsi_trough": 15.168400579199286,
+  "rsi_trough_date": "2026-11-20",
+  "rsi_sessions_below_30": 14,
+  "rsi_recovered": false,
+  "above_ema9_sessions": 0,
+  "macd_turning": false,
+  "macd_hist": 2.53547,
+  "channel_slope_pct": -10.44,
+  "channel_upper": 0.3552,
+  "channel_broken": false,
+  "rvol": 5.6,
+  "higher_lows": 0,
+  "squeeze": true,
+  "lifecycle_stage": "انطلاقة ضعيفة (+-4% — المستهدف ≈20%)",
+  "lifecycle_ready": false,
+  "lifecycle_failed": false,
+  "lifecycle_checks": [
+    {
+      "key": "support_hold",
+      "ar": "ثبات على الدعم (أقلها 3 جلسات تداول)",
+      "std": "≥ 3 جلسات داخل ±9% حول الدعم دون كسره",
+      "ok": false,
+      "detail": "جلسة واحدة ثبات على الدعم 0.175",
+      "state": "active"
+    },
+    {
+      "key": "impulse",
+      "ar": "الانطلاقة بعد الثبات (≈20%)",
+      "std": "≥ 15% (المثالي 20%)",
+      "ok": false,
+      "detail": "+-3.7% من 0.219 إلى 0.211",
+      "state": "pending"
+    },
+    {
+      "key": "resistance",
+      "ar": "اختبار مقاومة قريبة",
+      "std": "مقاومة ≤ 28% فوق الدعم",
+      "ok": true,
+      "detail": "أقرب مقاومة 0.211 (على 20.6% من الدعم 0.175) — توقف السعر عندها بفارق 0.0%",
+      "state": "ok"
+    },
+    {
+      "key": "pullback",
+      "ar": "العودة لاختبار الدعم الرئيسي",
+      "std": "ملامسة الدعم (تسامح 2%)",
+      "ok": true,
+      "detail": "أدنى نقطة بعد القمة 0.015 مقابل الدعم 0.175",
+      "state": "ok"
+    },
+    {
+      "key": "sweep",
+      "ar": "سحب سيولة تحت الدعم ثم العودة فوقه (أو إعادة اختبار الدعم)",
+      "std": "كسر الدعم ≥ 1% ثم إغلاق فوقه",
+      "ok": false,
+      "detail": "لم يتحقق بعد",
+      "state": "pending"
+    },
+    {
+      "key": "reclaim",
+      "ar": "الاستقرار فوق الدعم بعد السحب",
+      "std": "≥ 1 إغلاق فوق الدعم +0.5%",
+      "ok": false,
+      "detail": "لا يوجد إغلاق استعادة بعد",
+      "state": "pending"
+    }
+  ],
+  "impulse_pct": -3.65,
+  "impulse_high": 0.211,
+  "impulse_date": "2026-11-27",
+  "resistance_level": 0.211,
+  "resistance_distance_pct": 20.57,
+  "resistance_date": "2026-11-25",
+  "pullback_type": "breakdown",
+  "pullback_low": 0.0152,
+  "pullback_date": "2026-12-18",
+  "sweep_low": 0.0152,
+  "sweep_depth_pct": 91.31,
+  "sweep_date": "2026-12-18",
+  "reclaim_level": 0.1759,
+  "reclaim_sessions": 0,
+  "reclaim_date": null,
+  "support_level": 0.175,
+  "support_hold_ok": false,
+  "base_close": 0.219,
+  "lifecycle_sequence_ok": false,
+  "resistance_kind": "base",
+  "spark": [
+    2.6,
+    1.88,
+    1.6,
+    1.66,
+    1.54,
+    1.36,
+    1.4,
+    1.34,
+    1.02,
+    0.84,
+    1.31,
+    0.84,
+    0.561,
+    0.51,
+    0.443,
+    0.4,
+    0.377,
+    0.36,
+    0.343,
+    0.267,
+    0.23,
+    0.25,
+    0.243,
+    0.219,
+    0.199,
+    0.187,
+    0.199,
+    0.188,
+    0.176,
+    0.175,
+    0.148,
+    0.128,
+    0.094,
+    0.081,
+    0.077,
+    0.062,
+    0.04,
+    0.035,
+    0.021,
+    0.019
+  ],
+  "resistance_tested": true,
+  "resistance_stall_pct": 0.0,
+  "shares_out": 41007344.0,
+  "float_shares": 1799987.0,
+  "market_cap": 762736.0,
+  "avg_volume": 8266672.0,
+  "insider_pct": 9.38,
+  "institutional_pct": 0.03,
+  "short_pct_float": 12.89,
+  "short_as_of": "1795996800",
+  "short_shares": 231695.0,
+  "days_to_cover": 0.07,
+  "short_change_pct": 3866.7,
+  "short_volume_ratio": 0.413,
+  "short_source": "yahoo-finance+finra-regsho",
+  "catalysts": [
+    {
+      "symbol": "CDT",
+      "date": "2026-12-18",
+      "type": "other",
+      "title": "BC-Most Active Stocks",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "yahoo-finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/bc-most-active-stocks-153018815.html"
+    },
+    {
+      "symbol": "CDT",
+      "date": "2026-12-18",
+      "type": "other",
+      "title": "Most Active Stocks in Today's US Session: NIVF, NVDA and CDT Lead Volume - ChartMill",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "rss:google",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNNEh6Y2FJbEtyY0tFemtIbENHMk5meXRYYjhqa3hRQjRNVVF1NFljNWMzNzBzS1p3el9iVHRzYktvT0xzRUtwMFRMX3o4OVBUZ0IxMGltY1JEcW1UUEdNQm42YWlGNFZFVDRlRm45elBZaUdYS3ZSOWRyY0VhallrZXI1OXl6dGZZZWZHcG8wcHhHYVNaTmRwSGR4SzVTd0dOWUJ3WDMxYU5YT1pmZmZNRE9iQVdOTDg2TGRtZEJB?oc=5"
+    },
+    {
+      "symbol": "CDT",
+      "date": "2026-12-17",
+      "type": "offering",
+      "title": "CDT Equity announces 1-for-80 reverse stock split effective December 18 - Investing.com Nigeria",
+      "sentiment": "negative",
+      "impact": "high",
+      "source": "rss:google",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQeGJ6MHhSNDVIa3lTQW1sQjZVaXJfQkxGVDJydEJneldvOHpETEhwRFF0TGVVMXhCU0dFdmsyeVZLdDJKREFUOUxfdzI5Mm5QUUYwUnpCc1FxQVhDcWlWWEl2d2J1U3BhdE0yNS03b3V4VHB1eW1uSklsaE53bDgwd2NFWTllZXBxZlBucExXWmdUUFBSeWZzeGtfbjA1X0VQQ3F2Y2l2Xy00YVgyY2lXdzY2WnZxUkdKTWdWdHdoQlFXUXFfcGExV1BB?oc=5"
+    },
+    {
+      "symbol": "CDT",
+      "date": "2026-12-17",
+      "type": "other",
+      "title": "CDT: CDT Equity resale prospectus adds 33,649 shares for holders - Quantisnow",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "rss:google",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOZ19BbEc4NXZFZWR3dzZvTUtkY0V1WmxqMHAwWmdCWGZGblNRdVoxS3pOMHpNSVItdzMweG85dHRrbks3Y0lvV2pPTEprMk93NnVtVUxFdE1Lb0l6UlEyRkNIQ2xIdjFyV3ZqcjNXSlJQd3dCYWVrOVVSZjFxbkVaTlhaRjJjOWM4?oc=5"
+    },
+    {
+      "symbol": "CDT",
+      "date": "2026-12-17",
+      "type": "offering",
+      "title": "CDT Equity Sets 1-for-80 Reverse Stock Split for Dec. 18 - StockTitan",
+      "sentiment": "negative",
+      "impact": "high",
+      "source": "rss:google",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOVlFBenBmejFtVUpRUG1sOXVnZGhtNWFpaHdzMFQtT1ZUMGxITnZqZURpeE9kbElWSEZtYmJySmk2akU4Z2JHbHVxNVBFV0ZpTU5Bb0hHc21sTE5ublhZNmNzLVNETy1Tb0xNbFQzSGV0MEJ0V3JJYW5XT0ZXcE5ITTFCZVZQcU5hazVzbU52SkZhdDF1TldjWkpRV3hHNUVtV3o4Sg?oc=5"
+    },
+    {
+      "symbol": "CDT",
+      "date": "2026-12-17",
+      "type": "earnings",
+      "title": "Nasdaq Surges 2%; US Initial Jobless Claims Decline - Benzinga",
+      "sentiment": "negative",
+      "impact": "medium",
+      "source": "rss:google",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOUzBibEZSeGo2MWRrdFd3VHZaWUpON2F0bHdsYXMxbHROcGVaZmtkVml3ZWNxM2FjekxXVlAzZEVZbnVtaWE4dHl2ZzBsQnRWUlVJdUtXT3cwb2ZOZ181eTRwOFFGZF80XzFFR20wZTJLd3dWRVd3UHpBRlpIV0pCSUZLdG5lZDQ0YzBLVjFCMkFIMmYxVWFNSERpcm42TTlVVDcwbFJRNXRMaG1ETkNFUXFB?oc=5"
+    },
+    {
+      "symbol": "CDT",
+      "date": "2026-12-17",
+      "type": "earnings",
+      "title": "Today's Gap Movers: Stocks Gapping Higher and Lower - ChartMill",
+      "sentiment": "negative",
+      "impact": "medium",
+      "source": "rss:google",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOcXBLc1p5cDl0UEF5YV93cFdaVVhfdG5fa2twWXg0emdiYWVPWnQ0WHVwdm1vSWtxejlwQVBveWNYek03MWtTeDhOWVJoQ2RDbDN5NllMTDZDX29ycmdMb1BqR0ptLWt6RkxFcV9ISlp2RkFtX0pNZXl5ZktCU0NndU1haHBrM3pGSmVud2tSNFdPa3ZpSjBNejBWT2xJVE5jdHVZ?oc=5"
+    },
+    {
+      "symbol": "CDT",
+      "date": "2026-12-17",
+      "type": "offering",
+      "title": "إفصاح SEC: 424B3 — 424B3",
+      "sentiment": "negative",
+      "impact": "high",
+      "source": "sec-edgar",
+      "url": "https://www.sec.gov/Archives/edgar/data/1896212/000149315226057133/form424b3.htm"
+    },
+    {
+      "symbol": "CDT",
+      "date": "2026-12-17",
+      "type": "other",
+      "title": "إفصاح SEC: 8-K — 8-K",
+      "sentiment": "neutral",
+      "impact": "medium",
+      "source": "sec-edgar",
+      "url": "https://www.sec.gov/Archives/edgar/data/1896212/000149315226057129/form8-k.htm"
+    },
+    {
+      "symbol": "CDT",
+      "date": "2026-12-15",
+      "type": "other",
+      "title": "Most-Active US Stocks for Dec. 15, 2026: Wide Price Moves Across Small Caps, NVIDIA and Oracle - ChartMill",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "rss:google",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOM0s3ZTV1Qkl6ZkVWMjBQcXNrSi1UQVNiMnlnRDYzZFNsMEJDMUxLU09TZDVvbkY5VXhSNXVZMW9ORUpqM0xsemhPMzI4SGJCTUl6VnI5NHg2amY5V0pqTWkzY3QtUXBDTEk1NWtZNzAyU2I5S3N3cElSdVctWHFreldJZmFGandialc2amtqMExuQnY1dGpLYnRvMHVYWlJIVWE5ZXFEa0pPdUpWZzVPcFk5VTZQcl9JR3QxeUlmU09LRjlvU3NiM3Nobl9HTUs5Xy1oZWtQS3psQQ?oc=5"
+    },
+    {
+      "symbol": "CDT",
+      "date": "2026-12-15",
+      "type": "other",
+      "title": "Why Dave & Buster's Shares Are Trading Higher By Around 15%; Here Are 20 Stocks Moving Premarket - Benzinga",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "rss:google",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPbVZxc3UyR1p3bnJKcWQyRThPeGtWbXBKZG9vMlZMWW9QMGg1aVZ4ZlF4V0hHTUFkT1AwUXlvVHA0Vl9zeXNWcjQ1aGx4ekNlVGE0b1p6b3FWWFBBUC1abDUtZzRrM0NNQzhVdEstSWdNTUswbGtUdjNhTEIwT0dsWTRYeHU3UXpXaV9Ma0pCamI0MDJsY1d5dF85NzJEdzFlOFFqMVdyMjg3WHc?oc=5"
+    },
+    {
+      "symbol": "CDT",
+      "date": "2026-12-07",
+      "type": "other",
+      "title": "CDT Equity Amends $6.75 Million Secured Convertible Note, Adds $1.2 Million Tranche - TradingView",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "rss:google",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNc01jaVpLdE0wSDUyUXJMN3JpeGF2dDllR1dlYnNSY0FkTlFwTm1pdzM0NUxVSUtUaHpjY1d1cDJ2b2Z1NzJlVlRHVU9HV1hHU05XOUNyMUd1aWw2elpCa3NhRlRmd3R1dTlBMDFScXNwaG5YS2xWVGRvUU9GdzNKdHZYMS1kR1UxX3RqZmJkWldyeFVmemg3NGtlaHNCeGpZa193aFZ4VDZsWEp0WWZDbmFIX0JqYUs1MFRtQzRQNl9xTEY3ZG4waXN5aGs1M2hueHdTUThINlpYUQ?oc=5"
+    },
+    {
+      "symbol": "CDT",
+      "date": "2026-12-02",
+      "type": "other",
+      "title": "CDT Equity Highlights Sarborg’s D-Wave Quantum Computing Program and Potential Portfolio Applications",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "rss:yahoo",
+      "url": "https://finance.yahoo.com/technology/ai/articles/cdt-equity-highlights-sarborg-d-120000780.html?.tsrc=rss"
+    },
+    {
+      "symbol": "CDT",
+      "date": "2026-12-02",
+      "type": "other",
+      "title": "CDT Insider Sentiment November 2026 - Market Concentrations And A Spy Drama - Seeking Alpha",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "rss:google",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQek1WSDdCSHhmdG9LTmUtNXhYa3UzbjZ4cjBENDZtUHNNbnA3aGVrQ0x5cy0wZjluNlJua25RZldVMTZUWkRaZFhsZVVTOGFpZmM5cU02OFg4Z3A5VWo2TjRKU05QNlF2MngzemY0RGJTX05tNUh3OTZNQmpHT0ZFT0htMG56bkFYa3JESGJrcVVYYTduUlZ1bTlBaFJVbUpCWDRHanJBSzFsS0Zj?oc=5"
+    },
+    {
+      "symbol": "CDT",
+      "date": "2026-12-01",
+      "type": "offering",
+      "title": "CDT Equity Issues Warrant for 400,000 Shares - Briefs Finance",
+      "sentiment": "negative",
+      "impact": "high",
+      "source": "rss:google",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOdWw3ZERqR3lEX1dmdGc3dGFYMk5VRnVfdVZMSlBlalFYLXBXUjZrOU83bTYwUThHTXE5dVgtbnRicVR5bTJzWUJVRDVCODNsNHFiZXBNSVg0TnFuOHItZVVHNWpMR3BUYmY0VHRFNFVDaXl4UV9TMTlLXzUtSEU4UUhvOU5TYmI3RzgzdUpwM3lnQQ?oc=5"
+    },
+    {
+      "symbol": "CDT",
+      "date": "2026-11-16",
+      "type": "other",
+      "title": "CDT Equity shareholders approve stock issuance and reverse split proposals - Investing.com",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "rss:google",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOZVJnTkpEUWg4bGc5ZUhvc0JEZkU2TmNuc0gyU2tWYUpxeE9ISUk1OFphWDFCRzNRNjJCSEdrUGlvQjBDTnZIT2JTU1Bja3pROWRRLUFmWWpOa1pidFY0MmU5eUxDM0xVRXFSYXdwMUI1RkNNc19aa0dUSFd6VkJBRWdhNzJGSzhyWm8zTkx6R0ZaRHJORXNOQzVyUkJPamp3NzlrdjBGektvUUtsS0otNndHTWhMZUUwVmNvcTZYbHhWWGhlbnVmTnJn?oc=5"
+    },
+    {
+      "symbol": "CDT",
+      "date": "2026-11-16",
+      "type": "earnings",
+      "title": "إفصاح SEC: 10-Q — 10-Q",
+      "sentiment": "neutral",
+      "impact": "medium",
+      "source": "sec-edgar",
+      "url": "https://www.sec.gov/Archives/edgar/data/1896212/000149315226052618/form10-q.htm"
+    },
+    {
+      "symbol": "CDT",
+      "date": "2026-11-11",
+      "type": "other",
+      "title": "CDT Commences Human Skin Studies with QIMA Life Sciences on Novel Tapinarof Combinations in Vitiligo",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "rss:yahoo",
+      "url": "https://finance.yahoo.com/healthcare/articles/cdt-commences-human-skin-studies-120000241.html?.tsrc=rss"
+    },
+    {
+      "symbol": "CDT",
+      "date": "2026-11-09",
+      "type": "other",
+      "title": "CDT Equity: Former CEO Signals $2-Per-Share Acquisition Proposal - TradingView",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "rss:google",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOR2JpQ0dzZDR6R0tuTTd6SWNYUHJ4VUNxTlBMM2hiZkt3WjAzdFNaRm5hRHIyTms5S2E0Mjh6cU94cmNFZ05lc3lZOWE5U2tXMmROWHFBT29mck95MVZRV2w3YUhKd2dwNUs0RkdWWGVWOU5jRTJnb2puYVdQRUlTQlEyZGVXdEtmRFFULTZOME1QSG41UnZRRG9NQVJtbUlrZHNxVmF2N0YwbHBQTEdqS25PVFBObWxFM0lVdzZ4TDJ4dw?oc=5"
+    },
+    {
+      "symbol": "CDT",
+      "date": "2026-11-06",
+      "type": "other",
+      "title": "إفصاح SEC: SCHEDULE 13D/A",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "sec-edgar",
+      "url": "https://www.sec.gov/Archives/edgar/data/1896212/000175392626002067/xslSCHEDULE_13D_X02/primary_doc.xml"
+    },
+    {
+      "symbol": "CDT",
+      "date": "2026-11-05",
+      "type": "offering",
+      "title": "CDT Equity Announces 1-for-20 Reverse Stock Split - The Globe and Mail",
+      "sentiment": "negative",
+      "impact": "high",
+      "source": "rss:google",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNT3ZUWFk5Q0pMbkxHRTZZbzh1c2FkZ1NMU0wwVi1yaUJuN0pyWmQ4YUlNdDNiT2M3OGdsa1VXdjd2emtrNU1JTjB4S2pPXzVTekFWYVlNT0dRZVJiUFhxdDRMaVBpcElWbFNNbmtYZnh5S2x5XzdmQi1KNnM5ZVFFdXRmU2hoTm5tYUNNREpjMlotUTQ3VG9VeUNmSVhWdTBjYnpJQ3JQWlh5VUZ2dXpPR3F4c3QycHJMYy13ZE9nUlk0THFxbzd4MmFReDhxZw?oc=5"
+    },
+    {
+      "symbol": "CDT",
+      "date": "2026-11-04",
+      "type": "other",
+      "title": "Top U.S. Stock Movers: Nov. 4, 2026 Gainers and Losers - ChartMill",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "rss:google",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPUEdwUU9GaXY2SHBzNDFabGNpWEw3NEp2ZS1NY0JOQndyQTBkZENkeFhoMk5MRzhQVWpYV0lwUWxjbW9rWnNYUkFRZlNUeXlQYWltMVpsa3B0WG5Lb2ZNX3RnTktfWHNWWG5WSEVaZU5JVWVnNlZHeF9QbkI4WmliOTJCeTJ6dnRyZ190dnF1eUNHeVoza00zUzFfbmNtU2k3NUk4?oc=5"
+    },
+    {
+      "symbol": "CDT",
+      "date": "2026-10-30",
+      "type": "other",
+      "title": "CDT Equity Welcomes U.S. Regulatory Development Supporting Expanded Access to Compounded Peptides",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "rss:yahoo",
+      "url": "https://finance.yahoo.com/healthcare/articles/cdt-equity-welcomes-u-regulatory-123200989.html?.tsrc=rss"
+    },
+    {
+      "symbol": "CDT",
+      "date": "2026-10-27",
+      "type": "other",
+      "title": "CDT Partners with Manoira to Explore Enhancing Animal Health Products Ahead of Launch",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "rss:yahoo",
+      "url": "https://finance.yahoo.com/healthcare/articles/cdt-partners-manoira-explore-enhancing-120000843.html?.tsrc=rss"
+    },
+    {
+      "symbol": "CDT",
+      "date": "2026-10-27",
+      "type": "other",
+      "title": "إفصاح SEC: SCHEDULE 13G/A",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "sec-edgar",
+      "url": "https://www.sec.gov/Archives/edgar/data/1896212/000175392626002012/xslSCHEDULE_13G_X02/primary_doc.xml"
+    },
+    {
+      "symbol": "CDT",
+      "date": "2026-10-27",
+      "type": "other",
+      "title": "إفصاح SEC: DEF 14A — DEF 14A",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "sec-edgar",
+      "url": "https://www.sec.gov/Archives/edgar/data/1896212/000149315226048693/formdef14a.htm"
+    },
+    {
+      "symbol": "CDT",
+      "date": "2026-10-27",
+      "type": "other",
+      "title": "إفصاح SEC: 3",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "sec-edgar",
+      "url": "https://www.sec.gov/Archives/edgar/data/1896212/000175392626002005/xslF345X06/ownership.xml"
+    },
+    {
+      "symbol": "CDT",
+      "date": "2026-10-16",
+      "type": "other",
+      "title": "إفصاح SEC: PRE 14A — PRE 14A",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "sec-edgar",
+      "url": "https://www.sec.gov/Archives/edgar/data/1896212/000149315226047422/formpre14a.htm"
+    },
+    {
+      "symbol": "CDT",
+      "date": "2026-10-14",
+      "type": "other",
+      "title": "CDT Highlights Sarborg's Solid-Form Patent Filing on a First-in-Class Respiratory Asset",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "rss:yahoo",
+      "url": "https://finance.yahoo.com/healthcare/articles/cdt-highlights-sarborgs-solid-form-121000551.html?.tsrc=rss"
+    },
+    {
+      "symbol": "CDT",
+      "date": "2026-10-07",
+      "type": "other",
+      "title": "إفصاح SEC: SCHEDULE 13G",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "sec-edgar",
+      "url": "https://www.sec.gov/Archives/edgar/data/1896212/000175392626001911/xslSCHEDULE_13G_X02/primary_doc.xml"
+    },
+    {
+      "symbol": "CDT",
+      "date": "2026-09-29",
+      "type": "other",
+      "title": "CDT Highlights Sarborg’s Expanding Quantum Computing IP Portfolio and Application to Drug Discovery",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "rss:yahoo",
+      "url": "https://finance.yahoo.com/healthcare/articles/cdt-highlights-sarborg-expanding-quantum-110000257.html?.tsrc=rss"
+    },
+    {
+      "symbol": "CDT",
+      "date": "2026-09-26",
+      "type": "offering",
+      "title": "CDT Equity Announces Reverse Stock Split to Maintain Listing - The Globe and Mail",
+      "sentiment": "negative",
+      "impact": "high",
+      "source": "rss:google",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPejJWQ1Y3V3AxNTdBUW9tX2hiM2NrblZUTjdaaF9QTmFsUmsyTmZGSVdua3l2aWVZa0RyUDkyODlKcEJ1VmtXOHFyYUxJaWNfelNLSEh3eU1WNW0xQXJDdlJNdkRDeXdhQ0pDR2wxd2RSSEUzVmV3SF9YSnRZSUFtWkRBd3VPdW1jeXJzczhBcGRYdE5QcmVyT254c19CdWxSMEs4R19CUHpqa3BKOTRLUC1zWU1YZFlnWVBBSzBidm1ZNmNYQzBOUnppR0xtak1jMkdrNHBGamw?oc=5"
+    },
+    {
+      "symbol": "CDT",
+      "date": "2026-09-25",
+      "type": "offering",
+      "title": "CDT Equity Inc. Announces Reverse Stock Split",
+      "sentiment": "negative",
+      "impact": "high",
+      "source": "rss:yahoo",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/cdt-equity-inc-announces-reverse-121000623.html?.tsrc=rss"
+    },
+    {
+      "symbol": "CDT",
+      "date": "2026-09-18",
+      "type": "other",
+      "title": "CDT Partners with QIMA Life Sciences to Evaluate Novel Tapinarof Combinations in Psoriasis and Vitiligo",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "rss:yahoo",
+      "url": "https://finance.yahoo.com/healthcare/articles/cdt-partners-qima-life-sciences-103000022.html?.tsrc=rss"
+    },
+    {
+      "symbol": "CDT",
+      "date": "2026-09-17",
+      "type": "other",
+      "title": "إفصاح SEC: EFFECT",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "sec-edgar",
+      "url": "https://www.sec.gov/Archives/edgar/data/1896212/999999999526003001/xslEFFECTX01/primary_doc.xml"
+    },
+    {
+      "symbol": "CDT",
+      "date": "2026-09-10",
+      "type": "other",
+      "title": "CDT Highlights Sarborg’s Application of Signature Intelligence and Quantum Computing Models to Mental Health",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "rss:yahoo",
+      "url": "https://finance.yahoo.com/healthcare/articles/cdt-highlights-sarborg-application-signature-110000080.html?.tsrc=rss"
+    },
+    {
+      "symbol": "CDT",
+      "date": "2026-09-10",
+      "type": "other",
+      "title": "These stocks that are showing activity before the opening bell on Thursday. - ChartMill",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "rss:google",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPRlRuZktqTUVIV3o5MVU2c1VlWWt2X0NzYzRQVk9zTndIanZZcDhQVmlzWUxBaHRpT1FKZXdUMXctMHo1T2hTMWNUYS0yMkdDLVAyWUlQa1lQVkVWc2xyRlZfdXV3c2JlRENubmZ1aDFYMDdGdUFtMUtwNnMxbWJGM2R5bHpVc3IzbHVKUUNkQS1SWjNsUnpubFAwdndVMlFBSnZZVHJWMXJiNEREb3FSLVhqbXNxVmxNMk80RXhaZTRZZzNC?oc=5"
+    },
+    {
+      "symbol": "CDT",
+      "date": "2026-09-08",
+      "type": "offering",
+      "title": "إفصاح SEC: S-1 — S-1",
+      "sentiment": "negative",
+      "impact": "high",
+      "source": "sec-edgar",
+      "url": "https://www.sec.gov/Archives/edgar/data/1896212/000149315226041808/forms-1.htm"
+    },
+    {
+      "symbol": "CDT",
+      "date": "2026-09-02",
+      "type": "other",
+      "title": "CDT Provides Capital Update and Confirms No Nasdaq Deficiencies",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "rss:yahoo",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/cdt-provides-capital-confirms-no-090000106.html?.tsrc=rss"
+    },
+    {
+      "symbol": "CDT",
+      "date": "2026-09-02",
+      "type": "other",
+      "title": "$CDT stock is down 37% today. Here's what we see in our data. | CDT Stock News - Quiver Quantitative",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "rss:google",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOU0hTV25ZVTQ2bEdZOXczb0VuUThFQkpDZEhrckZ2clhuYjk0cy1zNnF0d1dBZlI5MUlvWmNURm9mS0R0SnBzYmJBdFRrWDZBMTJ2NXpIRFQwX09RTTBMRUJFY0tDd1VzOW1TVHlJMWMxNFNhREVmLUZrNklJaGdDLTcxcm9ORGVDMWxMeXM0QjNiZERiakc1Wmd3emlwNGhucXc?oc=5"
+    }
+  ],
+  "dilution": [
+    {
+      "symbol": "CDT",
+      "kind": "424B3",
+      "date": "2026-12-17",
+      "title": "إفصاح 424B3 — 424B3",
+      "severity": "medium",
+      "url": "https://www.sec.gov/Archives/edgar/data/1896212/000149315226057133/form424b3.htm",
+      "source": "sec-edgar"
+    },
+    {
+      "symbol": "CDT",
+      "kind": "news-offering",
+      "date": "2026-12-17",
+      "title": "CDT Equity announces 1-for-80 reverse stock split effective December 18 - Investing.com Nigeria",
+      "severity": "high",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQeGJ6MHhSNDVIa3lTQW1sQjZVaXJfQkxGVDJydEJneldvOHpETEhwRFF0TGVVMXhCU0dFdmsyeVZLdDJKREFUOUxfdzI5Mm5QUUYwUnpCc1FxQVhDcWlWWEl2d2J1U3BhdE0yNS03b3V4VHB1eW1uSklsaE53bDgwd2NFWTllZXBxZlBucExXWmdUUFBSeWZzeGtfbjA1X0VQQ3F2Y2l2Xy00YVgyY2lXdzY2WnZxUkdKTWdWdHdoQlFXUXFfcGExV1BB?oc=5",
+      "source": "rss:google"
+    },
+    {
+      "symbol": "CDT",
+      "kind": "news-offering",
+      "date": "2026-12-17",
+      "title": "CDT Equity Sets 1-for-80 Reverse Stock Split for Dec. 18 - StockTitan",
+      "severity": "high",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOVlFBenBmejFtVUpRUG1sOXVnZGhtNWFpaHdzMFQtT1ZUMGxITnZqZURpeE9kbElWSEZtYmJySmk2akU4Z2JHbHVxNVBFV0ZpTU5Bb0hHc21sTE5ublhZNmNzLVNETy1Tb0xNbFQzSGV0MEJ0V3JJYW5XT0ZXcE5ITTFCZVZQcU5hazVzbU52SkZhdDF1TldjWkpRV3hHNUVtV3o4Sg?oc=5",
+      "source": "rss:google"
+    },
+    {
+      "symbol": "CDT",
+      "kind": "8-K",
+      "date": "2026-12-07",
+      "title": "8-K بند 1.01,2.03,3.02,9.01 — اتفاقية/إصدار أسهم",
+      "severity": "medium",
+      "url": "https://www.sec.gov/Archives/edgar/data/1896212/000149315226055646/form8-k.htm",
+      "source": "sec-edgar"
+    },
+    {
+      "symbol": "CDT",
+      "kind": "news-offering",
+      "date": "2026-12-01",
+      "title": "CDT Equity Issues Warrant for 400,000 Shares - Briefs Finance",
+      "severity": "high",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOdWw3ZERqR3lEX1dmdGc3dGFYMk5VRnVfdVZMSlBlalFYLXBXUjZrOU83bTYwUThHTXE5dVgtbnRicVR5bTJzWUJVRDVCODNsNHFiZXBNSVg0TnFuOHItZVVHNWpMR3BUYmY0VHRFNFVDaXl4UV9TMTlLXzUtSEU4UUhvOU5TYmI3RzgzdUpwM3lnQQ?oc=5",
+      "source": "rss:google"
+    },
+    {
+      "symbol": "CDT",
+      "kind": "news-offering",
+      "date": "2026-11-05",
+      "title": "CDT Equity Announces 1-for-20 Reverse Stock Split - The Globe and Mail",
+      "severity": "high",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNT3ZUWFk5Q0pMbkxHRTZZbzh1c2FkZ1NMU0wwVi1yaUJuN0pyWmQ4YUlNdDNiT2M3OGdsa1VXdjd2emtrNU1JTjB4S2pPXzVTekFWYVlNT0dRZVJiUFhxdDRMaVBpcElWbFNNbmtYZnh5S2x5XzdmQi1KNnM5ZVFFdXRmU2hoTm5tYUNNREpjMlotUTQ3VG9VeUNmSVhWdTBjYnpJQ3JQWlh5VUZ2dXpPR3F4c3QycHJMYy13ZE9nUlk0THFxbzd4MmFReDhxZw?oc=5",
+      "source": "rss:google"
+    },
+    {
+      "symbol": "CDT",
+      "kind": "8-K",
+      "date": "2026-10-27",
+      "title": "8-K بند 1.01,3.02,7.01,9.01 — اتفاقية/إصدار أسهم",
+      "severity": "medium",
+      "url": "https://www.sec.gov/Archives/edgar/data/1896212/000149315226048638/form8-k.htm",
+      "source": "sec-edgar"
+    },
+    {
+      "symbol": "CDT",
+      "kind": "news-offering",
+      "date": "2026-09-26",
+      "title": "CDT Equity Announces Reverse Stock Split to Maintain Listing - The Globe and Mail",
+      "severity": "high",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPejJWQ1Y3V3AxNTdBUW9tX2hiM2NrblZUTjdaaF9QTmFsUmsyTmZGSVdua3l2aWVZa0RyUDkyODlKcEJ1VmtXOHFyYUxJaWNfelNLSEh3eU1WNW0xQXJDdlJNdkRDeXdhQ0pDR2wxd2RSSEUzVmV3SF9YSnRZSUFtWkRBd3VPdW1jeXJzczhBcGRYdE5QcmVyT254c19CdWxSMEs4R19CUHpqa3BKOTRLUC1zWU1YZFlnWVBBSzBidm1ZNmNYQzBOUnppR0xtak1jMkdrNHBGamw?oc=5",
+      "source": "rss:google"
+    },
+    {
+      "symbol": "CDT",
+      "kind": "news-offering",
+      "date": "2026-09-25",
+      "title": "CDT Equity Inc. Announces Reverse Stock Split",
+      "severity": "high",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/cdt-equity-inc-announces-reverse-121000623.html?.tsrc=rss",
+      "source": "rss:yahoo"
+    },
+    {
+      "symbol": "CDT",
+      "kind": "effectiveness",
+      "date": "2026-09-17",
+      "title": "إفصاح EFFECT",
+      "severity": "medium",
+      "url": "https://www.sec.gov/Archives/edgar/data/1896212/999999999526003001/xslEFFECTX01/primary_doc.xml",
+      "source": "sec-edgar"
+    },
+    {
+      "symbol": "CDT",
+      "kind": "S-1",
+      "date": "2026-09-08",
+      "title": "إفصاح S-1 — S-1",
+      "severity": "medium",
+      "url": "https://www.sec.gov/Archives/edgar/data/1896212/000149315226041808/forms-1.htm",
+      "source": "sec-edgar"
+    },
+    {
+      "symbol": "CDT",
+      "kind": "8-K",
+      "date": "2026-07-31",
+      "title": "8-K بند 1.01,3.02,9.01 — اتفاقية/إصدار أسهم",
+      "severity": "medium",
+      "url": "https://www.sec.gov/Archives/edgar/data/1896212/000149315226035682/form8-k.htm",
+      "source": "sec-edgar"
+    },
+    {
+      "symbol": "CDT",
+      "kind": "8-K",
+      "date": "2026-07-29",
+      "title": "8-K بند 3.02 — اتفاقية/إصدار أسهم",
+      "severity": "medium",
+      "url": "https://www.sec.gov/Archives/edgar/data/1896212/000149315226035202/form8-k.htm",
+      "source": "sec-edgar"
+    },
+    {
+      "symbol": "CDT",
+      "kind": "8-K",
+      "date": "2026-07-07",
+      "title": "8-K بند 1.01,2.03,9.01 — اتفاقية/إصدار أسهم",
+      "severity": "medium",
+      "url": "https://www.sec.gov/Archives/edgar/data/1896212/000149315226032375/form8-k.htm",
+      "source": "sec-edgar"
+    },
+    {
+      "symbol": "CDT",
+      "kind": "8-K",
+      "date": "2026-06-16",
+      "title": "8-K بند 1.01,2.03,3.02,8.01,9.01 — اتفاقية/إصدار أسهم",
+      "severity": "medium",
+      "url": "https://www.sec.gov/Archives/edgar/data/1896212/000149315226028909/form8-k.htm",
+      "source": "sec-edgar"
+    },
+    {
+      "symbol": "CDT",
+      "kind": "delay",
+      "date": "2026-05-15",
+      "title": "تأخير في تقديم NT 10-Q (مخاطر امتثال)",
+      "severity": "high",
+      "url": "https://www.sec.gov/Archives/edgar/data/1896212/000149315226023832/formnt10-q.htm",
+      "source": "sec-edgar"
+    },
+    {
+      "symbol": "CDT",
+      "kind": "8-K",
+      "date": "2026-05-15",
+      "title": "8-K بند 1.01,9.01 — اتفاقية/إصدار أسهم",
+      "severity": "medium",
+      "url": "https://www.sec.gov/Archives/edgar/data/1896212/000149315226023707/form8-k.htm",
+      "source": "sec-edgar"
+    },
+    {
+      "symbol": "CDT",
+      "kind": "S-3",
+      "date": "2026-04-22",
+      "title": "إفصاح S-3 — S-3",
+      "severity": "medium",
+      "url": "https://www.sec.gov/Archives/edgar/data/1896212/000149315226018405/forms-3.htm",
+      "source": "sec-edgar"
+    },
+    {
+      "symbol": "CDT",
+      "kind": "424B5",
+      "date": "2026-04-02",
+      "title": "إفصاح 424B5 — 424B5",
+      "severity": "high",
+      "url": "https://www.sec.gov/Archives/edgar/data/1896212/000149315226014923/form424b5.htm",
+      "source": "sec-edgar"
+    },
+    {
+      "symbol": "CDT",
+      "kind": "delay",
+      "date": "2026-04-01",
+      "title": "تأخير في تقديم NT 10-K (مخاطر امتثال)",
+      "severity": "high",
+      "url": "https://www.sec.gov/Archives/edgar/data/1896212/000149315226014626/formnt10-k.htm",
+      "source": "sec-edgar"
+    }
+  ],
+  "risk_flags": [
+    "⚠ طرح أسهم/تخفيف عالي الخطورة خلال 10 أيام: CDT Equity announces 1-for-80 reverse stock split effective December 1 | CDT Equity Sets 1-for-80 Reverse Stock Split for Dec. 18 - StockTitan"
+  ],
+  "positive_news": [],
+  "negative_news": [
+    {
+      "symbol": "CDT",
+      "date": "2026-12-17",
+      "type": "offering",
+      "title": "CDT Equity announces 1-for-80 reverse stock split effective December 18 - Investing.com Nigeria",
+      "sentiment": "negative",
+      "impact": "high",
+      "source": "rss:google",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQeGJ6MHhSNDVIa3lTQW1sQjZVaXJfQkxGVDJydEJneldvOHpETEhwRFF0TGVVMXhCU0dFdmsyeVZLdDJKREFUOUxfdzI5Mm5QUUYwUnpCc1FxQVhDcWlWWEl2d2J1U3BhdE0yNS03b3V4VHB1eW1uSklsaE53bDgwd2NFWTllZXBxZlBucExXWmdUUFBSeWZzeGtfbjA1X0VQQ3F2Y2l2Xy00YVgyY2lXdzY2WnZxUkdKTWdWdHdoQlFXUXFfcGExV1BB?oc=5"
+    },
+    {
+      "symbol": "CDT",
+      "date": "2026-12-17",
+      "type": "offering",
+      "title": "CDT Equity Sets 1-for-80 Reverse Stock Split for Dec. 18 - StockTitan",
+      "sentiment": "negative",
+      "impact": "high",
+      "source": "rss:google",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOVlFBenBmejFtVUpRUG1sOXVnZGhtNWFpaHdzMFQtT1ZUMGxITnZqZURpeE9kbElWSEZtYmJySmk2akU4Z2JHbHVxNVBFV0ZpTU5Bb0hHc21sTE5ublhZNmNzLVNETy1Tb0xNbFQzSGV0MEJ0V3JJYW5XT0ZXcE5ITTFCZVZQcU5hazVzbU52SkZhdDF1TldjWkpRV3hHNUVtV3o4Sg?oc=5"
+    },
+    {
+      "symbol": "CDT",
+      "date": "2026-12-17",
+      "type": "earnings",
+      "title": "Nasdaq Surges 2%; US Initial Jobless Claims Decline - Benzinga",
+      "sentiment": "negative",
+      "impact": "medium",
+      "source": "rss:google",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOUzBibEZSeGo2MWRrdFd3VHZaWUpON2F0bHdsYXMxbHROcGVaZmtkVml3ZWNxM2FjekxXVlAzZEVZbnVtaWE4dHl2ZzBsQnRWUlVJdUtXT3cwb2ZOZ181eTRwOFFGZF80XzFFR20wZTJLd3dWRVd3UHpBRlpIV0pCSUZLdG5lZDQ0YzBLVjFCMkFIMmYxVWFNSERpcm42TTlVVDcwbFJRNXRMaG1ETkNFUXFB?oc=5"
+    },
+    {
+      "symbol": "CDT",
+      "date": "2026-12-17",
+      "type": "earnings",
+      "title": "Today's Gap Movers: Stocks Gapping Higher and Lower - ChartMill",
+      "sentiment": "negative",
+      "impact": "medium",
+      "source": "rss:google",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOcXBLc1p5cDl0UEF5YV93cFdaVVhfdG5fa2twWXg0emdiYWVPWnQ0WHVwdm1vSWtxejlwQVBveWNYek03MWtTeDhOWVJoQ2RDbDN5NllMTDZDX29ycmdMb1BqR0ptLWt6RkxFcV9ISlp2RkFtX0pNZXl5ZktCU0NndU1haHBrM3pGSmVud2tSNFdPa3ZpSjBNejBWT2xJVE5jdHVZ?oc=5"
+    },
+    {
+      "symbol": "CDT",
+      "date": "2026-12-17",
+      "type": "offering",
+      "title": "إفصاح SEC: 424B3 — 424B3",
+      "sentiment": "negative",
+      "impact": "high",
+      "source": "sec-edgar",
+      "url": "https://www.sec.gov/Archives/edgar/data/1896212/000149315226057133/form424b3.htm"
+    },
+    {
+      "symbol": "CDT",
+      "date": "2026-12-01",
+      "type": "offering",
+      "title": "CDT Equity Issues Warrant for 400,000 Shares - Briefs Finance",
+      "sentiment": "negative",
+      "impact": "high",
+      "source": "rss:google",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOdWw3ZERqR3lEX1dmdGc3dGFYMk5VRnVfdVZMSlBlalFYLXBXUjZrOU83bTYwUThHTXE5dVgtbnRicVR5bTJzWUJVRDVCODNsNHFiZXBNSVg0TnFuOHItZVVHNWpMR3BUYmY0VHRFNFVDaXl4UV9TMTlLXzUtSEU4UUhvOU5TYmI3RzgzdUpwM3lnQQ?oc=5"
+    },
+    {
+      "symbol": "CDT",
+      "date": "2026-11-05",
+      "type": "offering",
+      "title": "CDT Equity Announces 1-for-20 Reverse Stock Split - The Globe and Mail",
+      "sentiment": "negative",
+      "impact": "high",
+      "source": "rss:google",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNT3ZUWFk5Q0pMbkxHRTZZbzh1c2FkZ1NMU0wwVi1yaUJuN0pyWmQ4YUlNdDNiT2M3OGdsa1VXdjd2emtrNU1JTjB4S2pPXzVTekFWYVlNT0dRZVJiUFhxdDRMaVBpcElWbFNNbmtYZnh5S2x5XzdmQi1KNnM5ZVFFdXRmU2hoTm5tYUNNREpjMlotUTQ3VG9VeUNmSVhWdTBjYnpJQ3JQWlh5VUZ2dXpPR3F4c3QycHJMYy13ZE9nUlk0THFxbzd4MmFReDhxZw?oc=5"
+    },
+    {
+      "symbol": "CDT",
+      "date": "2026-09-26",
+      "type": "offering",
+      "title": "CDT Equity Announces Reverse Stock Split to Maintain Listing - The Globe and Mail",
+      "sentiment": "negative",
+      "impact": "high",
+      "source": "rss:google",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPejJWQ1Y3V3AxNTdBUW9tX2hiM2NrblZUTjdaaF9QTmFsUmsyTmZGSVdua3l2aWVZa0RyUDkyODlKcEJ1VmtXOHFyYUxJaWNfelNLSEh3eU1WNW0xQXJDdlJNdkRDeXdhQ0pDR2wxd2RSSEUzVmV3SF9YSnRZSUFtWkRBd3VPdW1jeXJzczhBcGRYdE5QcmVyT254c19CdWxSMEs4R19CUHpqa3BKOTRLUC1zWU1YZFlnWVBBSzBidm1ZNmNYQzBOUnppR0xtak1jMkdrNHBGamw?oc=5"
+    },
+    {
+      "symbol": "CDT",
+      "date": "2026-09-25",
+      "type": "offering",
+      "title": "CDT Equity Inc. Announces Reverse Stock Split",
+      "sentiment": "negative",
+      "impact": "high",
+      "source": "rss:yahoo",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/cdt-equity-inc-announces-reverse-121000623.html?.tsrc=rss"
+    },
+    {
+      "symbol": "CDT",
+      "date": "2026-09-08",
+      "type": "offering",
+      "title": "إفصاح SEC: S-1 — S-1",
+      "sentiment": "negative",
+      "impact": "high",
+      "source": "sec-edgar",
+      "url": "https://www.sec.gov/Archives/edgar/data/1896212/000149315226041808/forms-1.htm"
+    }
+  ],
+  "phase": 3,
+  "display_phase": 3,
+  "phase_key": "REJECTED",
+  "phase_ar": "مستبعد",
+  "eligible": false,
+  "watchlist": false,
+  "gam_candidate": false,
+  "gam_reasons": [],
+  "gam_rsi_scope": "current_scan_price_series",
+  "rejection_codes": [
+    "price",
+    "short_shares"
+  ],
+  "rejections": [
+    "سعر الإقفال 0.0186$ خارج نطاق الاستراتيجية (1.0$ - 5.0$)",
+    "الأسهم المكشوفة 231,695 ليست أقل من 20,000"
+  ],
+  "core_filters": [
+    {
+      "key": "price",
+      "label_ar": "السعر ضمن نطاق البيني",
+      "rule_ar": "1$ ≤ آخر إغلاق ≤ 5$ (الحدان مشمولان)",
+      "value": 0.0186,
+      "display": "0.0186$",
+      "ok": false,
+      "data_available": true,
+      "reason": "سعر الإقفال 0.0186$ خارج نطاق الاستراتيجية (1.0$ - 5.0$)"
+    },
+    {
+      "key": "reverse_split",
+      "label_ar": "تقسيم عكسي منفّذ حديثاً",
+      "rule_ar": "تقسيم عكسي منفّذ خلال ≤ 60 يوماً وبعامل > 1",
+      "value": 43,
+      "display": "1-for-20 · 2026-11-06 · عمر 43 يوم",
+      "ok": true,
+      "data_available": true,
+      "reason": ""
+    },
+    {
+      "key": "decline",
+      "label_ar": "هبوط كافٍ من قمة ما بعد التقسيم",
+      "rule_ar": "هبوط ≥ 30% من أعلى قمة بعد التقسيم",
+      "value": -99.0559,
+      "display": "99.06% من قمة ما بعد التقسيم · القمة 1.6100$",
+      "ok": true,
+      "data_available": true,
+      "reason": ""
+    },
+    {
+      "key": "rsi",
+      "label_ar": "تشبع بيعي أثناء تكوّن القاع",
+      "rule_ar": "RSI(14) < 30 أثناء تكوّن القاع",
+      "value": 15.1684,
+      "display": "أدنى RSI 15.17 (2026-11-20)",
+      "ok": true,
+      "data_available": true,
+      "reason": ""
+    },
+    {
+      "key": "short_shares",
+      "label_ar": "انخفاض الأسهم المكشوفة",
+      "rule_ar": "عدد الأسهم المكشوفة < 20,000 سهم (حصرياً)",
+      "value": 231695.0,
+      "display": "231,695 سهم",
+      "ok": false,
+      "data_available": true,
+      "reason": "الأسهم المكشوفة 231,695 ليست أقل من 20,000"
+    }
+  ],
+  "notes": [
+    "حدث تاريخي متجاهَل: تقسيم عكسي عمره 81 يوماً (1-for-25) — خارج نافذة 60 يوماً المطلوبة",
+    "حدث تاريخي متجاهَل: تقسيم عكسي عمره 152 يوماً (1-for-10) — خارج نافذة 60 يوماً المطلوبة",
+    "حدث تاريخي متجاهَل: تقسيم عكسي عمره 267 يوماً (1-for-25) — خارج نافذة 60 يوماً المطلوبة",
+    "حدث تاريخي متجاهَل: تقسيم عكسي عمره 432 يوماً (1-for-8) — خارج نافذة 60 يوماً المطلوبة",
+    "حدث تاريخي متجاهَل: تقسيم عكسي عمره 578 يوماً (1-for-15) — خارج نافذة 60 يوماً المطلوبة",
+    "حدث تاريخي متجاهَل: تقسيم عكسي عمره 691 يوماً (1-for-100) — خارج نافذة 60 يوماً المطلوبة",
+    "الثبات على القاع جلسة واحدة — لم يكتمل شرط 3 جلسات بعد (مرحلة تكوّن القاعدة)",
+    "مستبعد من قائمة الفرص — راجع أسباب الاستبعاد"
+  ],
+  "score": 25.0,
+  "grade": "D",
+  "breakdown": [
+    {
+      "key": "volume",
+      "ar": "جفاف الحجم",
+      "score": 100.0,
+      "weight": 25,
+      "detail": "أدنى جفاف مستخدم (3 جلسات / 20 سابقة): 0.27 · قاعدة القاع: 0.27 · أفضل مرحلة بعد التقسيم: 1.56 · آخر 3 جلسات: 7.61",
+      "points": 25.0
+    },
+    {
+      "key": "patterns",
+      "ar": "النماذج الفنية البديلة",
+      "score": 0.0,
+      "weight": 35,
+      "detail": "لا نموذج مؤكد/متكوّن — صفر نقاط؛ لا استبعاد",
+      "points": 0.0
+    },
+    {
+      "key": "support",
+      "ar": "اختبار الدعم وسحب السيولة",
+      "score": 0,
+      "weight": 25,
+      "detail": "اختبار دعم: لا · سحب واستعادة: لا",
+      "points": 0.0
+    },
+    {
+      "key": "ema",
+      "ar": "تفاعل EMA 20 / 30 / 50",
+      "score": 0.0,
+      "weight": 15,
+      "detail": "EMA20: تحته / غير صاعد · EMA30: تحته / غير صاعد · EMA50: تحته / غير صاعد",
+      "points": 0.0
+    }
+  ],
+  "confirmations": [
+    "حجم نسبي 5.6x يدعم الحركة"
+  ],
+  "levels": {
+    "trigger": 0.0232,
+    "entry_zone": [
+      0.1759,
+      0.0232
+    ],
+    "stop": 0.0214,
+    "stop_pct": -8.0,
+    "stop_structural": 0.1645,
+    "stop_structural_pct": 607.53,
+    "targets": {
+      "t1_382": 0.7232,
+      "t2_618": 1.0618,
+      "t3_full": 1.61
+    },
+    "rr_t1": 376.3,
+    "rr_t2": 558.38,
+    "risk_per_share": 0.0019,
+    "reward_t2_per_share": 1.0386,
+    "atr_pct": 7013.07,
+    "bottom": 0.175,
+    "peak": 1.61,
+    "last": 0.0186,
+    "base_high": 0.211,
+    "ema9": 0.0674,
+    "ema20": 1.2069,
+    "support": 0.175,
+    "impulse_high": 0.211,
+    "resistance": 0.211,
+    "sweep_low": 0.0152,
+    "reclaim_level": 0.1759,
+    "position_note_ar": "مخاطرة السهم عالية (ATR 7013.1%) — استخدم حجم مركز صغير؛ مثال: مخاطرة 0.5-1% من رأس المال لكل صفقة، والوقف عند 0.0214$ (-8.0% من نقطة الدخول)."
+  },
+  "patterns_daily": [
+    {
+      "name": "volume_dryup",
+      "name_ar": "جفاف حجم ثم انفجار",
+      "tf": "1D",
+      "confidence": 0.9,
+      "bias": "bullish",
+      "description_ar": "جفاف الحجم: أدنى حجم في النصف الأخير من النافذة = 44% من متوسط ما قبله ، ثم انفجار حجمي الآن بحجم نسبي 5.6x → دخول مؤسسي محتمل.",
+      "levels": null,
+      "status": "confirmed"
+    },
+    {
+      "name": "descending_channel",
+      "name_ar": "قناة هابطة",
+      "tf": "1D",
+      "confidence": 0.65,
+      "bias": "bearish",
+      "description_ar": "قناة هابطة بانحدار -10.18% للشمعة (30 شمعة). سقف القناة عند 0.327 والسعر أسفله بفارق 94.3% — ننتظر اختراقاً بإغلاق.",
+      "levels": {
+        "channel_upper": 0.3268,
+        "channel_mid": 0.1853,
+        "channel_lower": 0.1051
+      },
+      "status": "forming"
+    },
+    {
+      "name": "base",
+      "name_ar": "قاعدة تجميع / ثبات على القاع",
+      "tf": "1D",
+      "confidence": 0.55,
+      "bias": "neutral",
+      "description_ar": "قاعدة تجميع على مدى 3 جلسات داخل نطاق -56.6% (القاع 0.175 / القمة 0.076). حجم آخر 3 جلسات يساوي 227% من متوسط ما قبله (جفاف بيعي) والتقلب ATR تغيّر بنسبة +202%.",
+      "levels": {
+        "base_low": 0.175,
+        "base_high": 0.076
+      },
+      "status": "forming"
+    }
+  ],
+  "patterns_4h": [
+    {
+      "name": "descending_channel",
+      "name_ar": "قناة هابطة",
+      "tf": "4H",
+      "confidence": 0.65,
+      "bias": "bearish",
+      "description_ar": "قناة هابطة بانحدار -6.29% للشمعة (30 شمعة). سقف القناة عند 0.117 والسعر أسفله بفارق 84.1% — ننتظر اختراقاً بإغلاق.",
+      "levels": {
+        "channel_upper": 0.1168,
+        "channel_mid": 0.0812,
+        "channel_lower": 0.0564
+      },
+      "status": "forming"
+    },
+    {
+      "name": "volume_dryup",
+      "name_ar": "جفاف حجم ثم انفجار",
+      "tf": "4H",
+      "confidence": 0.65,
+      "bias": "neutral",
+      "description_ar": "جفاف الحجم: أدنى حجم في النصف الأخير من النافذة = 4% من متوسط ما قبله ، ولم يحدث بعد انفجار حجمي (ننتظر تأكيد السيولة).",
+      "levels": null,
+      "status": "forming"
+    }
+  ],
+  "h4": {
+    "available": true,
+    "last": 0.0186,
+    "rsi": 14.13,
+    "trend": "down",
+    "ema20": 0.0494,
+    "ema50": 0.3196,
+    "rvol": 0.14,
+    "macd_hist": 0.00378,
+    "channel_broken": false,
+    "higher_lows": 1,
+    "bullish_divergence": false,
+    "aligned": false
+  },
+  "why_ar": [
+    "تقسيم عكسي 1-for-20 منفّذ في 2026-11-06 (عمر 43 يوماً) — داخل نافذة الشهرين المطلوبة بالاستراتيجية.",
+    "افتتح يوم التقسيم على 1.38$ وصعد إلى 1.61$ (+16.7%) ثم فشل في الثبات فوق الصعود.",
+    "موجة هبوط 99.1% من القمة 1.61$ إلى القاع المرجعي 0.175$ بتاريخ 2026-11-25 — هبوط يتجاوز شرط 50% (سيناريو مثالي).",
+    "RSI وصل إلى 15.17 (تشبع بيعي متطرف و 14 جلسة تحت 30) والحالي 15.06 ولم يتأكد التحسّن بعد.",
+    "ثبات جلسة واحدة على القاع 0.175$ داخل نطاق 20.6% مع جفاف حجم (27% من المتوسط)، والقاع صامد.",
+    "الانطلاقة بعد الثبات: +-3.6% من إغلاق القاعدة (0.219$) إلى 0.211$ (2026-11-27) — أقل من المستهدف (20%) قليلاً.",
+    "أقرب مقاومة عند 0.211$ (تشكّلت 2026-11-25) — على 20.6% من الدعم الرئيسي، واختُبرها السعر في 2026-11-27 عند 0.211$ وتوقف عندها بفارق 0.0% ثم تراجع.",
+    "⚠ كسر الدعم الرئيسي إلى 0.0152$ دون استعادة — فشل التسلسل وإلغاء السيناريو.",
+    "حالة التسلسل: انطلاقة ضعيفة (+-4% — المستهدف ≈20%).",
+    "تأكيدات فنية: حجم نسبي 5.6x يدعم الحركة.",
+    "فريم 4 ساعات: الاتجاه هابط، RSI 14.13",
+    "عدد الأسهم 41.01M — الفلوت 1.80M سهم.",
+    "البيع المكشوف 12.9% من الفلوت (أيام التغطية 0.07).",
+    "أبرز نموذج فني: جفاف حجم ثم انفجار — جفاف الحجم: أدنى حجم في النصف الأخير من النافذة = 44% من متوسط ما قبله ، ثم انفجار حجمي الآن بحجم نسبي 5.6x → دخول مؤسسي محتمل.",
+    "أخبار سلبية: CDT Equity announces 1-for-80 reverse stock split effective December 18 - Invest | CDT Equity Sets 1-for-80 Reverse Stock Split for Dec. 18 - StockTitan"
+  ],
+  "action_ar": "غير مؤهل حالياً — يبقى في الجدول العام كمستبعد، ولا توجد إشارة دخول أو توصية.",
+  "note_ar": "",
+  "phase_info": {
+    "key": "REJECTED",
+    "ar": "مستبعد",
+    "color": "#5b6472",
+    "desc": "لم يستوفِ شروط الاستراتيجية (راجع أسباب الاستبعاد)."
+  },
+  "phase_color": "#5b6472"
+}

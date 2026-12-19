@@ -1,0 +1,1134 @@
+{
+  "symbol": "PARA",
+  "name": "Parabolic Technologies, Inc.",
+  "sector": "Technology",
+  "industry": "Software - Application",
+  "exchange": "NCM",
+  "data_source": "live",
+  "price_source": "yahoo-finance",
+  "split_source": "yahoo-finance",
+  "fundamentals_source": "yahoo-finance",
+  "news_source": "rss:google+rss:yahoo+sec-edgar+yahoo-finance",
+  "synthetic": false,
+  "as_of": "2026-12-18",
+  "last_close": 2.26,
+  "change_pct": 35.33,
+  "dollar_volume": 4132291.0,
+  "rs_found": true,
+  "rs_date": "2026-11-23",
+  "rs_age_days": 26,
+  "rs_ratio_str": "1-for-100",
+  "rs_ratio": 100.0,
+  "rs_source": "yahoo-finance",
+  "rs_url": "",
+  "rs_open": 3.14,
+  "spike_high": 3.4,
+  "spike_pct": 8.2803,
+  "spike_date": "2026-11-23",
+  "decline_pct": -58.82353126796467,
+  "peak_date": "2026-11-23",
+  "bottom_price": 1.4,
+  "bottom_date": "2026-12-15",
+  "base_sessions": 1,
+  "base_high": 1.79,
+  "base_low": 1.4,
+  "base_range_pct": 27.8571,
+  "base_broken": false,
+  "volume_dryup": 0.098,
+  "atr_pct": 773.71,
+  "rsi_now": 25.27,
+  "rsi_trough": 24.835912266399703,
+  "rsi_trough_date": "2026-11-23",
+  "rsi_sessions_below_30": 16,
+  "rsi_recovered": false,
+  "above_ema9_sessions": 0,
+  "macd_turning": false,
+  "macd_hist": 16.83201,
+  "channel_slope_pct": -6.144,
+  "channel_upper": 6.5222,
+  "channel_broken": false,
+  "rvol": 0.95,
+  "higher_lows": 1,
+  "squeeze": true,
+  "lifecycle_stage": "تجاوز المقاومة بقوة (34.1% فوقها) دون التوقف عندها — بانتظار مقاومة جديدة",
+  "lifecycle_ready": false,
+  "lifecycle_failed": false,
+  "lifecycle_checks": [
+    {
+      "key": "support_hold",
+      "ar": "ثبات على الدعم (أقلها 3 جلسات تداول)",
+      "std": "≥ 3 جلسات داخل ±9% حول الدعم دون كسره",
+      "ok": false,
+      "detail": "جلسة واحدة ثبات على الدعم 1.400",
+      "state": "active"
+    },
+    {
+      "key": "impulse",
+      "ar": "الانطلاقة بعد الثبات (≈20%)",
+      "std": "≥ 15% (المثالي 20%)",
+      "ok": true,
+      "detail": "+41.6% من 1.695 إلى 2.400",
+      "state": "ok"
+    },
+    {
+      "key": "resistance",
+      "ar": "اختبار مقاومة قريبة",
+      "std": "مقاومة ≤ 28% فوق الدعم",
+      "ok": false,
+      "detail": "أقرب مقاومة 1.790 (على 27.9% من الدعم 1.400) — توقف السعر عندها بفارق 34.1%",
+      "state": "pending"
+    },
+    {
+      "key": "pullback",
+      "ar": "العودة لاختبار الدعم الرئيسي",
+      "std": "ملامسة الدعم (تسامح 2%)",
+      "ok": false,
+      "detail": "لم تحدث موجة عائدة بعد",
+      "state": "pending"
+    },
+    {
+      "key": "sweep",
+      "ar": "سحب سيولة تحت الدعم ثم العودة فوقه (أو إعادة اختبار الدعم)",
+      "std": "كسر الدعم ≥ 1% ثم إغلاق فوقه",
+      "ok": false,
+      "detail": "لم يتحقق بعد",
+      "state": "pending"
+    },
+    {
+      "key": "reclaim",
+      "ar": "الاستقرار فوق الدعم بعد السحب",
+      "std": "≥ 1 إغلاق فوق الدعم +0.5%",
+      "ok": false,
+      "detail": "لا يوجد إغلاق استعادة بعد",
+      "state": "pending"
+    }
+  ],
+  "impulse_pct": 41.59,
+  "impulse_high": 2.4,
+  "impulse_date": "2026-12-18",
+  "resistance_level": 1.79,
+  "resistance_distance_pct": 27.86,
+  "resistance_date": "2026-12-16",
+  "pullback_type": null,
+  "pullback_low": null,
+  "pullback_date": null,
+  "sweep_low": null,
+  "sweep_depth_pct": null,
+  "sweep_date": null,
+  "reclaim_level": 1.407,
+  "reclaim_sessions": 0,
+  "reclaim_date": null,
+  "support_level": 1.4,
+  "support_hold_ok": false,
+  "base_close": 1.695,
+  "lifecycle_sequence_ok": false,
+  "resistance_kind": "pivot",
+  "spark": [
+    425.0,
+    410.0,
+    438.0,
+    336.0,
+    428.0,
+    317.0,
+    169.0,
+    272.0,
+    31.9,
+    16.4,
+    11.5,
+    8.8,
+    7.8,
+    7.2,
+    10.1,
+    10.4,
+    9.9,
+    7.3,
+    6.3,
+    3.7,
+    2.8,
+    2.72,
+    3.04,
+    2.73,
+    2.72,
+    2.45,
+    3.13,
+    2.88,
+    2.9,
+    2.96,
+    2.8,
+    2.61,
+    2.48,
+    2.19,
+    2.09,
+    1.98,
+    1.695,
+    1.6,
+    1.67,
+    2.26
+  ],
+  "resistance_tested": false,
+  "resistance_stall_pct": 34.08,
+  "shares_out": 878395.0,
+  "float_shares": 679970.0,
+  "market_cap": 1985511.0,
+  "avg_volume": 694113.0,
+  "insider_pct": 0.01,
+  "institutional_pct": 0.02,
+  "short_pct_float": 17.98,
+  "short_as_of": "1795996800",
+  "short_shares": 122261.0,
+  "days_to_cover": 0.13,
+  "short_change_pct": 23366.6,
+  "short_volume_ratio": 0.509,
+  "short_source": "yahoo-finance+finra-regsho",
+  "catalysts": [
+    {
+      "symbol": "PARA",
+      "date": "2026-12-19",
+      "type": "other",
+      "title": "Stocks close higher for third day but Micron weighs on chip rally - Reuters",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "rss:google",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOZk4tZkxOY3IxdlFSRjk5M2w2ZnlYRzY1ZGlhUkZmajFLcTV5bjFwcnZCYmlLUmduWjZoUUY2Rm9teVBMZXFBdi1FdnNvNkdCZkc1bUt3R2w1NXBPRVVhaUh0T1AyVW9SV2N5MjRlV2pGODlTNjB1eGtEbEVGalpLOUduLXBBTGZoTlpTajhESlNsTVYzYXRSWnZZR3JWYWFpM21naS1UakZOdGc1eUtMeGFpQURyUQ?oc=5"
+    },
+    {
+      "symbol": "PARA",
+      "date": "2026-12-18",
+      "type": "other",
+      "title": "AT&T vs. Verizon Communications: Which Stock Is a Better Buy for 2027? - Nasdaq",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "rss:google",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQSmVOZVBhSnlGWkdGQXFtTTlmVjNidUVSdWdlREsteExxSWh3QzA0QVlUSlBvTWFQR3M1M3pSN0xMTEZ5MU96eTZzamw2QWlkMlNCNkg2a3lWb3JYc2dhTTRmZ3pBdDRlSW5ac2RvY2RCOTFUUV9nbmppREZydFgxcVFVSmMxTlpKUXVKNGx1UTFSRms?oc=5"
+    },
+    {
+      "symbol": "PARA",
+      "date": "2026-12-18",
+      "type": "other",
+      "title": "Why Micron Stock’s Post-Earnings Tumble Is a Good Sign for AI - Barron's",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "rss:google",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPMlRTbTBPaUZramZKZjRJS2ZBVlFWS3A4QVU0OWdkWEZndU5vT0o4N25RcWdDblR4bk1KTTZUWDNWOFNlUFVpNm5CbnhaZEtPZWFCS2kxalpwWFdmSTVLWHJUX2d2bGVUT1ctRUZWdW8tSnR0MHE2MUNPWGZXWFJ5S21xQUxjU28?oc=5"
+    },
+    {
+      "symbol": "PARA",
+      "date": "2026-12-18",
+      "type": "other",
+      "title": "Anthropic soars 12% to close above $2 trillion market cap for the first time - CNBC",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "rss:google",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE4tWG9oVzVLcnBtT1oyU21QODhCcUZJMHJuek9jQ251ZlBDTDlsbkRRQmVtUGJhV1JRM2dpdW5wRHM2YWlkaU9yb0FzLWNNX3pXeUd2OUwtVmE2d3hXNmk2SmtyY1lTc2hHcXlkaTdqNTAzb2xXVGfSAXtBVV95cUxPbUVteGM0ZWswcXYyWkNmaEVnZENyc2FhT1FaWk85SUZ0QzB6QjhGbjU2SUtFekdGcURVOFoxcWNka0toX2tnZHJaQ2xkRjhCdjhkOWlESWVpUlRWN3ZfOUxlajhXLUJncVdadkFSMlZ2aGVycy1YWms1a1k?oc=5"
+    },
+    {
+      "symbol": "PARA",
+      "date": "2026-12-18",
+      "type": "other",
+      "title": "Microsoft Stock Named Top Large-Cap Pick For 2027 - Investor's Business Daily",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "rss:google",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOUzJUaXhsTXZpOFZISk50T2tELWRlZmp0UmhiRklzNUY3SzMzb3BjOW1iSnRvOWtkMUVwbndvNlpsbHlQYzRZY3JMdEw1aTVzQzVGYXdoUElyTlJ6M3lhS3hsUHlkZ01rTDZvQzJ2N2dTVXl6dnJhNjNVblJCV0FPSXAzTXdFajBMajJVd0NMQ21UbTVzOXJB?oc=5"
+    },
+    {
+      "symbol": "PARA",
+      "date": "2026-12-18",
+      "type": "other",
+      "title": "The Dates That Matter Most For GE Aerospace Stock - Trefis",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "rss:google",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQajdTekx0M3B1UHNBdTVQeExnNGQxV2JXYW5aM2NkYng5U2tGMG94QU1ySDZrT1lkVVE1T1JfY2FpTFdIaTVWX0JWMFUwQ0VFX19fUW9BUFFxcVZJNUZEMkwtVzRwYXliTjF6ZmVTRXdwakkyckVKYTVvaFRfZjNFR1BBYkNfdWpwUTRObHJsMUZHNzRGeW02SDFnTVBmOERRQ2txRmR5ZEZSTV9S?oc=5"
+    },
+    {
+      "symbol": "PARA",
+      "date": "2026-12-18",
+      "type": "other",
+      "title": "Stock Market News for Dec 18, 2026 - Yahoo Finance",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "rss:google",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPbE5Qc2h4ajREZVQzOVdrRkJ6cGpXOFRJaDdJUG5TX0gwR0VPVVdNc3NuNnZFSDJHVUtTeE51aWY5MElNTmduQjFMbWt0OEhEN1lWZDU5dkVKYWtuQlhFY3NpbzFLUVVWQ3lOb2xxVEhXRjdGOTdsNFltdWxHaEFOOGtiTzY0YzhzcTN6LW10N3VxVE0?oc=5"
+    },
+    {
+      "symbol": "PARA",
+      "date": "2026-12-18",
+      "type": "offering",
+      "title": "FTAC Emerald Acquisition Corp. Announces 1-for-25 Reverse Stock Split - Nasdaq",
+      "sentiment": "negative",
+      "impact": "high",
+      "source": "rss:google",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNNFNHcHVIaFI2N0JoTmVlRlRjRnVWNFhLQ0JhLU1nYS1YYWVLaUpuOTdLR28tbTE0QURrT3lZTUFLV3N0QWRDVW9UVTNCQ3dXSzVpRTdiR0xUSHpRdnJWWElTTXJtXzhCR2ZfSGxidXA4Vi1CMWhaSTZiVktzTmxpcjN5dGZHOENIVEFoa2JMTVV3dExVSUVkWXcyNWs?oc=5"
+    },
+    {
+      "symbol": "PARA",
+      "date": "2026-12-18",
+      "type": "other",
+      "title": "This used car stock is heading for even more gains after outperforming in 2026, two analysts say - CNBC",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "rss:google",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNRjJFbUJTdG9pLVp3blgtTFhvUW4yWkkyV2dCbHV3bFhrVlBYazgwdE5BOEwxa3ppX3NxYVR1ZVNMUWNtZklBQW9yOTl2Z1JjcGtmWjV4TXhyVzhNWGszTXdNRE9fc2JSbmltM1ljeXlpbFlmRFVvTWZjbmZobjdqNS1VT1NMV1RpZGN0Q3RBeTZ0SG44MDMtSDJ6XzcyUUVaNHNZ?oc=5"
+    },
+    {
+      "symbol": "PARA",
+      "date": "2026-12-18",
+      "type": "other",
+      "title": "Coinbase Global vs. Morningstar: Which Stock Is a Better Buy for 2027? - The Motley Fool",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "rss:google",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNSVlPQURNQkNlekZ3Z0ZrOGF6azktWVFpN3NFS3BLbmduaWRVQ3JNMXNwZU1za0NzV2lDdE9fNF9LSDIxcVpzWkJMeXlERnN3QXNjenVBV2wtYXZGTTNsU0x6YUdjUFJRdzdoTHNFdzdkdkNmNlNreUt3cEVKZnlwNVRhazc4OUo1RU9MTmhNVEhHVHBXNlhQSVlrSVhEZ2kzSlJEeE1vX0YxQVZWcnVIbUhjc0IzdmZJdmFPMw?oc=5"
+    },
+    {
+      "symbol": "PARA",
+      "date": "2026-12-18",
+      "type": "other",
+      "title": "Carnival Earnings Just Gave the Signal for Cruise Stocks to Rally - Barron's",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "rss:google",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE4xbE1fVmpWakZ4TkczcjkzbFZoalRUazk1SE5reDlPTUk4UE13YkpUZE0yZmFNM2hQVDM4SmNaeEZJcTkwSjN0MVYzaTc2X2ZJUmxDU1pialkxU1hpSnN0Y09sN2hxWGZyelQ0M0g1cGNTSzFZNF9wZ1p2RQ?oc=5"
+    },
+    {
+      "symbol": "PARA",
+      "date": "2026-12-18",
+      "type": "other",
+      "title": "Visa Powers Higher After Earnings Beat; Stock Primed For Agentic Payments - Investor's Business Daily",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "rss:google",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE56V1VRVjlxc2lRREd2V1FkdTg3ZlhucFFfeTh6Y0xtVWRHMEl2Yl9hUU0zUGtTd2JDQks1emcwdTRKbDRER0dhT3RVUXpsZnhlMnBTalpBQWlzQ2dXMGhya3JvaDY1eEhhNkRkcTloMmRzMjdRc1pfMldETk0?oc=5"
+    },
+    {
+      "symbol": "PARA",
+      "date": "2026-12-18",
+      "type": "other",
+      "title": "Micron's monster quarter came with a nasty surprise for AI investors - Yahoo Finance",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "rss:google",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPZXFXS0Y2MENPYkNYUmZta2dHSUZYMTZOYndIX2NjVkQwbWM3dzNMRWU4LWY3U0VrVjdGNlJzZTI0UmFMS3RkM1VkRXlrTDlDdHZNNTMyRnhwZGcxMVRHNHptWHFGUVljVy1wSzlqR3dJbWdDZUpMbGQ0ZHd1bkZkeUcyOTUxTVdfNmF0Y2JyV3FETEN6dFU0TENnYzJkUVVCSWNSNGxmVkIybmV1eXBsODJFVTBPaWJHcWREQkNnZmpTRTU4aDdaWmhiWQ?oc=5"
+    },
+    {
+      "symbol": "PARA",
+      "date": "2026-12-18",
+      "type": "other",
+      "title": "Is the Stock Market Open for Christmas and New Year’s? Here’s the Holiday Trading Schedule - Investopedia",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "rss:google",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPTC1xZFNJSExkRDJzbmJsSGw2ZUFnekUtMzVBRWVCWUY1N0g2US14eEhDblViYU5qZlVmeGNhT2VJeGJQb2dwUm9FZm84aWpVUTdNcVo2T1B0bVZCNEtQT2psSjJSSVppamYtTDVOZ1pBUl9pNzk4ZHpXRXduRTFVeklEUjdia2JWVkNFTGNtbU5uYlBFY1FoeDZlSE0tbndrbk91bFg4anJmeGNPMklTSkV2MEliZzE0aFBKeElzSlFzWlFneGc?oc=5"
+    },
+    {
+      "symbol": "PARA",
+      "date": "2026-12-18",
+      "type": "other",
+      "title": "How to Get Free SpaceX Stock for Christmas - Barron's",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "rss:google",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPUXJHQ2d3R2Y2c3AyX2x4bEg1UU1Kb1JQNl9sdUFEZWYzakEtLUQtODVLOGY3YUtYazVoNGNUaGtPbXZvUzVlZG1xaWMwcjE4aDZoTjY5ZFZOaXNDa2VybUZvZ2VHSWxtRHZKSnhBdmtPNG93Q25PR2xCUWFyV2tkUVlDcFhPQQ?oc=5"
+    },
+    {
+      "symbol": "PARA",
+      "date": "2026-12-18",
+      "type": "other",
+      "title": "The Stock Market in 2027: Every Sub-5% Gain for the S&P 500 Since 1965 Was Followed by a Double-Digit Year - The Motley Fool",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "rss:google",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNTGNqRl9mLXRxZ2NHaGI4UWs5azh6UlJTYXpCZm1kdVZQN2FxWEc2WnNtdVJKbFVBd3VuVEZCY2ZtdUdSOUN3ZE00aVp4cjZRdGl1VUVMQjBweWpyMmhERXg0QmpnMHZ0MWVDYkJjUEtVZUp3Z1dUb182SGpmOGZtUVh4czltS25xMEttRURCYU54OW1kWG5BdlpkeURwSFpwYjBSUkoxai1icm5ZWmN2MndjS0NUb2VfUm1fM1llLUxuLS1xaEVTcDU1NVl1R09RT2dtZUduYVhtd1dWV1pZeUhjajdjUQ?oc=5"
+    },
+    {
+      "symbol": "PARA",
+      "date": "2026-12-18",
+      "type": "other",
+      "title": "Better Entertainment Stock for 2027: Comcast vs. Walt Disney - The Motley Fool",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "rss:google",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQNmtEWDZSOC1uem84QkhPMVlnRF8wSkpQeWtpYWpSY0lmSzlEa0tQdkVjMWlPV3doMWFvTG56YnhjMTM3QXF5bUpDblJIRVR1alZONng2YzFoaENKUVpvNW5iRVNXeWdwa2M1b1FBcnZLdUFXMzQyQ0RrNXdpT1BZZGI2S3Z6LUREUHA2Y0RZeWhaYnE4MnRSX0ZCcll3Z2tudlpIb1VKWHdNaFRqUmRaWA?oc=5"
+    },
+    {
+      "symbol": "PARA",
+      "date": "2026-12-18",
+      "type": "other",
+      "title": "Here’s the setup for tech stocks to rally through the end of the year - MarketWatch",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "rss:google",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNUExib2VMMGwyTm1pZnYyYkVtOVBLZW8yWVc2WnFiRHFFOGlzTHY2ODhGckVJMnl3ZUg4ZGdxTlppRzV3dFVIVFI5YjQtUkx2Uk1DRWVxbDE4bFpHYk9fTzJaZHotejk5SUhGaDlJMTVTcFk0el94QUtaRFF2V2txdzdJRzFGWnczSkQ0MEpQODVzTHk3Tm5ERENNcTdXSDFrc2pGR3BqQk5BLWZjNFJsMQ?oc=5"
+    },
+    {
+      "symbol": "PARA",
+      "date": "2026-12-18",
+      "type": "other",
+      "title": "Prediction: This Is What Has to Happen For Nvidia Stock to Go Parabolic in 2027 - The Motley Fool",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "rss:google",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNdFZFbjRhLVBwaXJON282VXJPeG5vRlY0OWlqQTY1T0k3c0JCVEYyVlh2Q3lYNTZOT0t2OUY4VjYzb3FsbXZPMWQ2RWg5NEVDZGdzYUNta041b2tTaUJjWXhIVm1hajAyQUVXMEI5RXZHRC13ZEtaYndwUTUzbjdseHBIZkwyeXZ5R21ZaGJOcklwZkx1YTg3WUI5TUpQb2dISmx2MTBCUkNxbXVoVFNlZV8yZ2hBb1JJajVaWGNR?oc=5"
+    },
+    {
+      "symbol": "PARA",
+      "date": "2026-12-18",
+      "type": "other",
+      "title": "إفصاح SEC: S-8 — FORM S-8",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "sec-edgar",
+      "url": "https://www.sec.gov/Archives/edgar/data/1826011/000143774926040320/para20261016_s8.htm"
+    },
+    {
+      "symbol": "PARA",
+      "date": "2026-12-15",
+      "type": "offering",
+      "title": "Parabolic Eliminates More Than 50% of its Debt and 99.6% of Outstanding Warrants as Stockholders’ Equity More Than Triples to $27.1 Million",
+      "sentiment": "negative",
+      "impact": "high",
+      "source": "rss:yahoo",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/parabolic-eliminates-more-50-debt-134500760.html?.tsrc=rss"
+    },
+    {
+      "symbol": "PARA",
+      "date": "2026-12-15",
+      "type": "other",
+      "title": "Congressional Stock Trading and the STOCK Act - Campaign Legal Center",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "rss:google",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1EOVdldTNVbGRDeWNkbk5LZjZ1Sl9qYWg0WWtNVHdaX0ljWVhjaTEwVjlfNzkwWnk0MmM5ZHdHNjN0TlE1Tnp3R0VseHFjZVZFaTdmUW52LVNMQWE4VlJlT0ZOMTl0QWJndkJ1MmdYcHRRblZFNkpfYmlqMW14VXM?oc=5"
+    },
+    {
+      "symbol": "PARA",
+      "date": "2026-12-11",
+      "type": "other",
+      "title": "Parabolic Introduces Demio AI Signals to Turn Webinar Engagement into Actionable Buyer Insights",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "rss:yahoo",
+      "url": "https://finance.yahoo.com/technology/ai/articles/parabolic-introduces-demio-ai-signals-133000278.html?.tsrc=rss"
+    },
+    {
+      "symbol": "PARA",
+      "date": "2026-12-11",
+      "type": "other",
+      "title": "إفصاح SEC: 8-K — FORM 8-K",
+      "sentiment": "neutral",
+      "impact": "medium",
+      "source": "sec-edgar",
+      "url": "https://www.sec.gov/Archives/edgar/data/1826011/000143774926039534/para20261209_8k.htm"
+    },
+    {
+      "symbol": "PARA",
+      "date": "2026-12-08",
+      "type": "offering",
+      "title": "إفصاح SEC: 424B5 — FORM 424B5",
+      "sentiment": "negative",
+      "impact": "high",
+      "source": "sec-edgar",
+      "url": "https://www.sec.gov/Archives/edgar/data/1826011/000143774926039157/para20261203_424b5.htm"
+    },
+    {
+      "symbol": "PARA",
+      "date": "2026-12-03",
+      "type": "offering",
+      "title": "Parabolic Discontinues Use of Its Standby Equity Purchase Agreement, Reducing Potential Dilution",
+      "sentiment": "negative",
+      "impact": "high",
+      "source": "rss:yahoo",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/parabolic-discontinues-standby-equity-purchase-133000754.html?.tsrc=rss"
+    },
+    {
+      "symbol": "PARA",
+      "date": "2026-12-01",
+      "type": "other",
+      "title": "ConnectAndSell Launches the CAS AI Dashboard, a Central Command Center that Coaches, Prioritizes, and Guides Sales Teams",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "rss:yahoo",
+      "url": "https://finance.yahoo.com/technology/ai/articles/connectandsell-launches-cas-ai-dashboard-133000898.html?.tsrc=rss"
+    },
+    {
+      "symbol": "PARA",
+      "date": "2026-11-24",
+      "type": "earnings",
+      "title": "Disney Stops Reporting Streaming Profit. Should You Worry?",
+      "sentiment": "positive",
+      "impact": "medium",
+      "source": "yahoo-finance",
+      "url": "https://www.trefis.com/stock/dis/articles/627655/disney-stops-reporting-streaming-profit-should-you-worry/2026-11-23"
+    },
+    {
+      "symbol": "PARA",
+      "date": "2026-11-24",
+      "type": "other",
+      "title": "OpenReel Launches OpenReel AI to Turn Existing Recordings Into Finished, On-Brand Video",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "rss:yahoo",
+      "url": "https://finance.yahoo.com/technology/ai/articles/openreel-launches-openreel-ai-turn-140000249.html?.tsrc=rss"
+    },
+    {
+      "symbol": "PARA",
+      "date": "2026-11-23",
+      "type": "other",
+      "title": "Parabolic Achieves ISO 27001 Certification, Strengthening Its Position in the Enterprise Market",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "rss:yahoo",
+      "url": "https://finance.yahoo.com/technology/ai/articles/parabolic-achieves-iso-27001-certification-140000365.html?.tsrc=rss"
+    },
+    {
+      "symbol": "PARA",
+      "date": "2026-11-20",
+      "type": "other",
+      "title": "What Could Derail Disney Stock?",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "yahoo-finance",
+      "url": "https://www.trefis.com/stock/dis/articles/627233/what-could-derail-disney-stock/2026-11-20"
+    },
+    {
+      "symbol": "PARA",
+      "date": "2026-11-19",
+      "type": "other",
+      "title": "Why Netflix's Fall Could Pay Off At Tax Time",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "yahoo-finance",
+      "url": "https://www.trefis.com/stock/nflx/articles/626648/why-netflix-s-fall-could-pay-off-at-tax-time/2026-11-19"
+    },
+    {
+      "symbol": "PARA",
+      "date": "2026-11-19",
+      "type": "other",
+      "title": "What Are Netflix Stock Bears Missing?",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "yahoo-finance",
+      "url": "https://www.trefis.com/stock/nflx/articles/626821/what-are-netflix-stock-bears-missing/2026-11-19"
+    },
+    {
+      "symbol": "PARA",
+      "date": "2026-11-19",
+      "type": "offering",
+      "title": "Parabolic Technologies, Inc. Announces Reverse Stock Split",
+      "sentiment": "negative",
+      "impact": "high",
+      "source": "rss:yahoo",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/parabolic-technologies-inc-announces-reverse-161000664.html?.tsrc=rss"
+    },
+    {
+      "symbol": "PARA",
+      "date": "2026-11-17",
+      "type": "other",
+      "title": "Netflix Stock Down 47%: Too Early To Buy?",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "yahoo-finance",
+      "url": "https://www.trefis.com/stock/nflx/articles/625752/netflix-stock-down-47-too-early-to-buy/2026-11-17"
+    },
+    {
+      "symbol": "PARA",
+      "date": "2026-11-17",
+      "type": "other",
+      "title": "Why Netflix Stock Is At A One-Year Low",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "yahoo-finance",
+      "url": "https://www.trefis.com/stock/nflx/articles/625595/why-netflix-stock-is-at-a-one-year-low/2026-11-17"
+    },
+    {
+      "symbol": "PARA",
+      "date": "2026-11-16",
+      "type": "other",
+      "title": "Can Netflix Stock Fall 50%?",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "yahoo-finance",
+      "url": "https://www.trefis.com/stock/nflx/articles/625141/can-netflix-stock-fall-50-2/2026-11-16"
+    },
+    {
+      "symbol": "PARA",
+      "date": "2026-11-16",
+      "type": "other",
+      "title": "Parabolic Technologies, Inc. Reports Third Quarter 2026 Financial Results",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "rss:yahoo",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/parabolic-technologies-inc-reports-third-211000484.html?.tsrc=rss"
+    },
+    {
+      "symbol": "PARA",
+      "date": "2026-11-16",
+      "type": "offering",
+      "title": "إفصاح SEC: 424B3 — 424B3",
+      "sentiment": "negative",
+      "impact": "high",
+      "source": "sec-edgar",
+      "url": "https://www.sec.gov/Archives/edgar/data/1826011/000149315226052616/form424b3.htm"
+    },
+    {
+      "symbol": "PARA",
+      "date": "2026-11-16",
+      "type": "earnings",
+      "title": "إفصاح SEC: 10-Q — 10-Q",
+      "sentiment": "neutral",
+      "impact": "medium",
+      "source": "sec-edgar",
+      "url": "https://www.sec.gov/Archives/edgar/data/1826011/000149315226052424/form10-q.htm"
+    }
+  ],
+  "dilution": [
+    {
+      "symbol": "PARA",
+      "kind": "news-offering",
+      "date": "2026-12-18",
+      "title": "FTAC Emerald Acquisition Corp. Announces 1-for-25 Reverse Stock Split - Nasdaq",
+      "severity": "high",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNNFNHcHVIaFI2N0JoTmVlRlRjRnVWNFhLQ0JhLU1nYS1YYWVLaUpuOTdLR28tbTE0QURrT3lZTUFLV3N0QWRDVW9UVTNCQ3dXSzVpRTdiR0xUSHpRdnJWWElTTXJtXzhCR2ZfSGxidXA4Vi1CMWhaSTZiVktzTmxpcjN5dGZHOENIVEFoa2JMTVV3dExVSUVkWXcyNWs?oc=5",
+      "source": "rss:google"
+    },
+    {
+      "symbol": "PARA",
+      "kind": "news-offering",
+      "date": "2026-12-15",
+      "title": "Parabolic Eliminates More Than 50% of its Debt and 99.6% of Outstanding Warrants as Stockholders’ Equity More Than Triples to $27.1 Million",
+      "severity": "high",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/parabolic-eliminates-more-50-debt-134500760.html?.tsrc=rss",
+      "source": "rss:yahoo"
+    },
+    {
+      "symbol": "PARA",
+      "kind": "8-K",
+      "date": "2026-12-11",
+      "title": "8-K بند 1.01,9.01 — اتفاقية/إصدار أسهم",
+      "severity": "medium",
+      "url": "https://www.sec.gov/Archives/edgar/data/1826011/000143774926039534/para20261209_8k.htm",
+      "source": "sec-edgar"
+    },
+    {
+      "symbol": "PARA",
+      "kind": "424B5",
+      "date": "2026-12-08",
+      "title": "إفصاح 424B5 — FORM 424B5",
+      "severity": "high",
+      "url": "https://www.sec.gov/Archives/edgar/data/1826011/000143774926039157/para20261203_424b5.htm",
+      "source": "sec-edgar"
+    },
+    {
+      "symbol": "PARA",
+      "kind": "news-offering",
+      "date": "2026-12-03",
+      "title": "Parabolic Discontinues Use of Its Standby Equity Purchase Agreement, Reducing Potential Dilution",
+      "severity": "high",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/parabolic-discontinues-standby-equity-purchase-133000754.html?.tsrc=rss",
+      "source": "rss:yahoo"
+    },
+    {
+      "symbol": "PARA",
+      "kind": "news-offering",
+      "date": "2026-11-19",
+      "title": "Parabolic Technologies, Inc. Announces Reverse Stock Split",
+      "severity": "high",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/parabolic-technologies-inc-announces-reverse-161000664.html?.tsrc=rss",
+      "source": "rss:yahoo"
+    },
+    {
+      "symbol": "PARA",
+      "kind": "424B3",
+      "date": "2026-11-16",
+      "title": "إفصاح 424B3 — 424B3",
+      "severity": "medium",
+      "url": "https://www.sec.gov/Archives/edgar/data/1826011/000149315226052616/form424b3.htm",
+      "source": "sec-edgar"
+    },
+    {
+      "symbol": "PARA",
+      "kind": "8-K",
+      "date": "2026-11-05",
+      "title": "8-K بند 1.01,7.01,9.01 — اتفاقية/إصدار أسهم",
+      "severity": "medium",
+      "url": "https://www.sec.gov/Archives/edgar/data/1826011/000149315226050285/form8-k.htm",
+      "source": "sec-edgar"
+    },
+    {
+      "symbol": "PARA",
+      "kind": "effectiveness",
+      "date": "2026-11-03",
+      "title": "إفصاح EFFECT",
+      "severity": "medium",
+      "url": "https://www.sec.gov/Archives/edgar/data/1826011/999999999526003427/xslEFFECTX01/primary_doc.xml",
+      "source": "sec-edgar"
+    },
+    {
+      "symbol": "PARA",
+      "kind": "S-1",
+      "date": "2026-10-30",
+      "title": "إفصاح S-1 — S-1",
+      "severity": "medium",
+      "url": "https://www.sec.gov/Archives/edgar/data/1826011/000149315226049469/forms-1.htm",
+      "source": "sec-edgar"
+    },
+    {
+      "symbol": "PARA",
+      "kind": "offering",
+      "date": "2026-10-29",
+      "title": "Why major restaurant chains are filing for bankruptcy: Jon Taffer",
+      "severity": "high",
+      "url": "https://finance.yahoo.com/video/why-major-restaurant-chains-are-filing-for-bankruptcy-jon-taffer-152350966.html",
+      "source": "yahoo-finance"
+    },
+    {
+      "symbol": "PARA",
+      "kind": "8-K",
+      "date": "2026-10-21",
+      "title": "8-K بند 1.01,3.03,9.01 — اتفاقية/إصدار أسهم",
+      "severity": "medium",
+      "url": "https://www.sec.gov/Archives/edgar/data/1826011/000143774926033069/para20261021_8k.htm",
+      "source": "sec-edgar"
+    },
+    {
+      "symbol": "PARA",
+      "kind": "8-K",
+      "date": "2026-10-01",
+      "title": "8-K بند 1.01,3.02,9.01 — اتفاقية/إصدار أسهم",
+      "severity": "medium",
+      "url": "https://www.sec.gov/Archives/edgar/data/1826011/000149315226045262/form8-k.htm",
+      "source": "sec-edgar"
+    },
+    {
+      "symbol": "PARA",
+      "kind": "424B5",
+      "date": "2026-08-11",
+      "title": "إفصاح 424B5 — 424B5",
+      "severity": "high",
+      "url": "https://www.sec.gov/Archives/edgar/data/1826011/000149315226037107/form424b5.htm",
+      "source": "sec-edgar"
+    },
+    {
+      "symbol": "PARA",
+      "kind": "S-1",
+      "date": "2026-07-17",
+      "title": "إفصاح S-1/A — S-1/A",
+      "severity": "medium",
+      "url": "https://www.sec.gov/Archives/edgar/data/1826011/000149315226033806/forms-1a.htm",
+      "source": "sec-edgar"
+    },
+    {
+      "symbol": "PARA",
+      "kind": "8-K",
+      "date": "2026-07-07",
+      "title": "8-K بند 1.01,2.01,2.03,3.02,7.01,9.01 — اتفاقية/إصدار أسهم",
+      "severity": "medium",
+      "url": "https://www.sec.gov/Archives/edgar/data/1826011/000119312526297663/bnzi-20260707.htm",
+      "source": "sec-edgar"
+    },
+    {
+      "symbol": "PARA",
+      "kind": "S-3",
+      "date": "2026-02-03",
+      "title": "إفصاح S-3 — EX-FILING FEES",
+      "severity": "medium",
+      "url": "https://www.sec.gov/Archives/edgar/data/1826011/000149315226004906/ex-107.htm",
+      "source": "sec-edgar"
+    },
+    {
+      "symbol": "PARA",
+      "kind": "8-K",
+      "date": "2025-12-17",
+      "title": "8-K بند 1.01,2.03,3.02,5.03,9.01 — اتفاقية/إصدار أسهم",
+      "severity": "medium",
+      "url": "https://www.sec.gov/Archives/edgar/data/1826011/000149315225028196/form8-k.htm",
+      "source": "sec-edgar"
+    },
+    {
+      "symbol": "PARA",
+      "kind": "8-K",
+      "date": "2025-09-17",
+      "title": "8-K بند 1.01,2.03,3.02,9.01 — اتفاقية/إصدار أسهم",
+      "severity": "medium",
+      "url": "https://www.sec.gov/Archives/edgar/data/1826011/000149315225013900/form8-k.htm",
+      "source": "sec-edgar"
+    },
+    {
+      "symbol": "PARA",
+      "kind": "S-3",
+      "date": "2025-08-06",
+      "title": "إفصاح S-3/A — S-3/A",
+      "severity": "medium",
+      "url": "https://www.sec.gov/Archives/edgar/data/1826011/000149315225011653/forms-3a.htm",
+      "source": "sec-edgar"
+    }
+  ],
+  "risk_flags": [
+    "⚠ طرح أسهم/تخفيف عالي الخطورة خلال 10 أيام: FTAC Emerald Acquisition Corp. Announces 1-for-25 Reverse Stock Split  | Parabolic Eliminates More Than 50% of its Debt and 99.6% of Outstandin",
+    "محفزات قادمة: 2026-12-19 Stocks close higher for third day but Micron "
+  ],
+  "positive_news": [
+    {
+      "symbol": "PARA",
+      "date": "2026-11-24",
+      "type": "earnings",
+      "title": "Disney Stops Reporting Streaming Profit. Should You Worry?",
+      "sentiment": "positive",
+      "impact": "medium",
+      "source": "yahoo-finance",
+      "url": "https://www.trefis.com/stock/dis/articles/627655/disney-stops-reporting-streaming-profit-should-you-worry/2026-11-23"
+    }
+  ],
+  "negative_news": [
+    {
+      "symbol": "PARA",
+      "date": "2026-12-18",
+      "type": "offering",
+      "title": "FTAC Emerald Acquisition Corp. Announces 1-for-25 Reverse Stock Split - Nasdaq",
+      "sentiment": "negative",
+      "impact": "high",
+      "source": "rss:google",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNNFNHcHVIaFI2N0JoTmVlRlRjRnVWNFhLQ0JhLU1nYS1YYWVLaUpuOTdLR28tbTE0QURrT3lZTUFLV3N0QWRDVW9UVTNCQ3dXSzVpRTdiR0xUSHpRdnJWWElTTXJtXzhCR2ZfSGxidXA4Vi1CMWhaSTZiVktzTmxpcjN5dGZHOENIVEFoa2JMTVV3dExVSUVkWXcyNWs?oc=5"
+    },
+    {
+      "symbol": "PARA",
+      "date": "2026-12-15",
+      "type": "offering",
+      "title": "Parabolic Eliminates More Than 50% of its Debt and 99.6% of Outstanding Warrants as Stockholders’ Equity More Than Triples to $27.1 Million",
+      "sentiment": "negative",
+      "impact": "high",
+      "source": "rss:yahoo",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/parabolic-eliminates-more-50-debt-134500760.html?.tsrc=rss"
+    },
+    {
+      "symbol": "PARA",
+      "date": "2026-12-08",
+      "type": "offering",
+      "title": "إفصاح SEC: 424B5 — FORM 424B5",
+      "sentiment": "negative",
+      "impact": "high",
+      "source": "sec-edgar",
+      "url": "https://www.sec.gov/Archives/edgar/data/1826011/000143774926039157/para20261203_424b5.htm"
+    },
+    {
+      "symbol": "PARA",
+      "date": "2026-12-03",
+      "type": "offering",
+      "title": "Parabolic Discontinues Use of Its Standby Equity Purchase Agreement, Reducing Potential Dilution",
+      "sentiment": "negative",
+      "impact": "high",
+      "source": "rss:yahoo",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/parabolic-discontinues-standby-equity-purchase-133000754.html?.tsrc=rss"
+    },
+    {
+      "symbol": "PARA",
+      "date": "2026-11-19",
+      "type": "offering",
+      "title": "Parabolic Technologies, Inc. Announces Reverse Stock Split",
+      "sentiment": "negative",
+      "impact": "high",
+      "source": "rss:yahoo",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/parabolic-technologies-inc-announces-reverse-161000664.html?.tsrc=rss"
+    },
+    {
+      "symbol": "PARA",
+      "date": "2026-11-16",
+      "type": "offering",
+      "title": "إفصاح SEC: 424B3 — 424B3",
+      "sentiment": "negative",
+      "impact": "high",
+      "source": "sec-edgar",
+      "url": "https://www.sec.gov/Archives/edgar/data/1826011/000149315226052616/form424b3.htm"
+    }
+  ],
+  "phase": 7,
+  "display_phase": 7,
+  "phase_key": "REJECTED",
+  "phase_ar": "مستبعد",
+  "eligible": false,
+  "watchlist": false,
+  "gam_candidate": false,
+  "gam_reasons": [],
+  "gam_rsi_scope": "current_scan_price_series",
+  "rejection_codes": [
+    "short_shares"
+  ],
+  "rejections": [
+    "الأسهم المكشوفة 122,261 ليست أقل من 20,000"
+  ],
+  "core_filters": [
+    {
+      "key": "price",
+      "label_ar": "السعر ضمن نطاق البيني",
+      "rule_ar": "1$ ≤ آخر إغلاق ≤ 5$ (الحدان مشمولان)",
+      "value": 2.26,
+      "display": "2.2600$",
+      "ok": true,
+      "data_available": true,
+      "reason": ""
+    },
+    {
+      "key": "reverse_split",
+      "label_ar": "تقسيم عكسي منفّذ حديثاً",
+      "rule_ar": "تقسيم عكسي منفّذ خلال ≤ 60 يوماً وبعامل > 1",
+      "value": 26,
+      "display": "1-for-100 · 2026-11-23 · عمر 26 يوم",
+      "ok": true,
+      "data_available": true,
+      "reason": ""
+    },
+    {
+      "key": "decline",
+      "label_ar": "هبوط كافٍ من قمة ما بعد التقسيم",
+      "rule_ar": "هبوط ≥ 30% من أعلى قمة بعد التقسيم",
+      "value": -58.8235,
+      "display": "58.82% من قمة ما بعد التقسيم · القمة 3.4000$",
+      "ok": true,
+      "data_available": true,
+      "reason": ""
+    },
+    {
+      "key": "rsi",
+      "label_ar": "تشبع بيعي أثناء تكوّن القاع",
+      "rule_ar": "RSI(14) < 30 أثناء تكوّن القاع",
+      "value": 24.8359,
+      "display": "أدنى RSI 24.84 (2026-11-23)",
+      "ok": true,
+      "data_available": true,
+      "reason": ""
+    },
+    {
+      "key": "short_shares",
+      "label_ar": "انخفاض الأسهم المكشوفة",
+      "rule_ar": "عدد الأسهم المكشوفة < 20,000 سهم (حصرياً)",
+      "value": 122261.0,
+      "display": "122,261 سهم",
+      "ok": false,
+      "data_available": true,
+      "reason": "الأسهم المكشوفة 122,261 ليست أقل من 20,000"
+    }
+  ],
+  "notes": [
+    "حدث تاريخي متجاهَل: تقسيم عكسي عمره 225 يوماً (1-for-20) — خارج نافذة 60 يوماً المطلوبة",
+    "حدث تاريخي متجاهَل: تقسيم عكسي عمره 529 يوماً (1-for-10) — خارج نافذة 60 يوماً المطلوبة",
+    "حدث تاريخي متجاهَل: تقسيم عكسي عمره 821 يوماً (1-for-50) — خارج نافذة 60 يوماً المطلوبة",
+    "تسلسل «جاهز فنياً» قيد التكوّن — تجاوز المقاومة بقوة (34.1% فوقها) دون التوقف عندها — بانتظار مقاومة جديدة",
+    "الثبات على القاع جلسة واحدة — لم يكتمل شرط 3 جلسات بعد (مرحلة تكوّن القاعدة)",
+    "مستبعد من قائمة الفرص — راجع أسباب الاستبعاد"
+  ],
+  "score": 25.0,
+  "grade": "D",
+  "breakdown": [
+    {
+      "key": "volume",
+      "ar": "جفاف الحجم",
+      "score": 100.0,
+      "weight": 25,
+      "detail": "أدنى جفاف مستخدم (3 جلسات / 20 سابقة): 0.10 · قاعدة القاع: 0.10",
+      "points": 25.0
+    },
+    {
+      "key": "patterns",
+      "ar": "النماذج الفنية البديلة",
+      "score": 0.0,
+      "weight": 35,
+      "detail": "لا نموذج مؤكد/متكوّن — صفر نقاط؛ لا استبعاد",
+      "points": 0.0
+    },
+    {
+      "key": "support",
+      "ar": "اختبار الدعم وسحب السيولة",
+      "score": 0,
+      "weight": 25,
+      "detail": "اختبار دعم: لا · سحب واستعادة: لا",
+      "points": 0.0
+    },
+    {
+      "key": "ema",
+      "ar": "تفاعل EMA 20 / 30 / 50",
+      "score": 0.0,
+      "weight": 15,
+      "detail": "EMA20: تحته / غير صاعد · EMA30: تحته / غير صاعد · EMA50: تحته / غير صاعد",
+      "points": 0.0
+    }
+  ],
+  "confirmations": [
+    "1 قاع صاعد في البنية",
+    "انطلاقة +42% بعد الثبات (التسلسل قيد التكوين)"
+  ],
+  "levels": {
+    "trigger": 2.4469,
+    "entry_zone": [
+      1.9771,
+      2.4469
+    ],
+    "stop": 1.9575,
+    "stop_pct": -20.0,
+    "stop_structural": 1.316,
+    "stop_structural_pct": -46.22,
+    "targets": {
+      "t1_382": 2.164,
+      "t2_618": 2.636,
+      "t3_full": 3.4
+    },
+    "rr_t1": -0.58,
+    "rr_t2": 0.39,
+    "risk_per_share": 0.4894,
+    "reward_t2_per_share": 0.1891,
+    "atr_pct": 773.71,
+    "bottom": 1.4,
+    "peak": 3.4,
+    "last": 2.26,
+    "base_high": 1.79,
+    "ema9": 2.4179,
+    "ema20": 21.8113,
+    "support": 1.4,
+    "impulse_high": 2.4,
+    "resistance": 1.79,
+    "sweep_low": null,
+    "reclaim_level": 1.407,
+    "position_note_ar": "مخاطرة السهم عالية (ATR 773.7%) — استخدم حجم مركز صغير؛ مثال: مخاطرة 0.5-1% من رأس المال لكل صفقة، والوقف عند 1.9575$ (-20.0% من نقطة الدخول)."
+  },
+  "patterns_daily": [
+    {
+      "name": "descending_channel",
+      "name_ar": "قناة هابطة",
+      "tf": "1D",
+      "confidence": 0.65,
+      "bias": "bearish",
+      "description_ar": "قناة هابطة بانحدار -3.22% للشمعة (30 شمعة). سقف القناة عند 3.173 والسعر أسفله بفارق 28.8% — ننتظر اختراقاً بإغلاق.",
+      "levels": {
+        "channel_upper": 3.1726,
+        "channel_mid": 2.4841,
+        "channel_lower": 1.945
+      },
+      "status": "forming"
+    },
+    {
+      "name": "candlestick_reversal",
+      "name_ar": "شموع انعكاسية (شمعة المطرقة)",
+      "tf": "1D",
+      "confidence": 0.55,
+      "bias": "bullish",
+      "description_ar": "ظهرت شموع انعكاسية إيجابية عند منطقة القاع بتاريخ 2026-12-15 — دليل دخول مشترين.",
+      "levels": null,
+      "status": "confirmed"
+    },
+    {
+      "name": "higher_lows",
+      "name_ar": "بنية قيعان صاعدة",
+      "tf": "1D",
+      "confidence": 0.55,
+      "bias": "bullish",
+      "description_ar": "بنية قيعان صاعدة: 1 قاع صاعد منذ بداية القاعدة (1.400 → 1.550) وهو أول دليل على انتقال العرض إلى الطلب.",
+      "levels": {
+        "first_low": 1.4,
+        "last_low": 1.55
+      },
+      "status": "confirmed"
+    }
+  ],
+  "patterns_4h": [
+    {
+      "name": "falling_wedge",
+      "name_ar": "وتد هابط",
+      "tf": "4H",
+      "confidence": 0.8577700450413084,
+      "bias": "bullish",
+      "description_ar": "وتد هابط يتشكل من 3 قمة و9 قاع؛ السقف ينحدر 1.77% للشمعة والقاع 1.61%، والسعر اخترق سقف الوتد فعلياً → انعكاس مؤكد.",
+      "levels": {
+        "resistance": 1.6434,
+        "support": 1.4437
+      },
+      "status": "confirmed"
+    },
+    {
+      "name": "candlestick_reversal",
+      "name_ar": "شموع انعكاسية (نجمة الصباح، شمعة المطرقة)",
+      "tf": "4H",
+      "confidence": 0.7,
+      "bias": "bullish",
+      "description_ar": "ظهرت شموع انعكاسية إيجابية عند منطقة القاع بتاريخ 2026-12-17، 2026-12-18 — دليل دخول مشترين.",
+      "levels": null,
+      "status": "confirmed"
+    },
+    {
+      "name": "higher_lows",
+      "name_ar": "بنية قيعان صاعدة",
+      "tf": "4H",
+      "confidence": 0.7,
+      "bias": "bullish",
+      "description_ar": "بنية قيعان صاعدة: 2 قاع صاعد منذ بداية القاعدة (2.160 → 1.660) وهو أول دليل على انتقال العرض إلى الطلب.",
+      "levels": {
+        "first_low": 2.16,
+        "last_low": 1.6601
+      },
+      "status": "confirmed"
+    },
+    {
+      "name": "descending_channel",
+      "name_ar": "قناة هابطة",
+      "tf": "4H",
+      "confidence": 0.65,
+      "bias": "bearish",
+      "description_ar": "قناة هابطة بانحدار -1.58% للشمعة (30 شمعة). سقف القناة عند 2.870 والسعر أسفله بفارق 21.2% — ننتظر اختراقاً بإغلاق.",
+      "levels": {
+        "channel_upper": 2.8696,
+        "channel_mid": 2.3219,
+        "channel_lower": 1.8787
+      },
+      "status": "forming"
+    },
+    {
+      "name": "volume_dryup",
+      "name_ar": "جفاف حجم ثم انفجار",
+      "tf": "4H",
+      "confidence": 0.65,
+      "bias": "neutral",
+      "description_ar": "جفاف الحجم: أدنى حجم في النصف الأخير من النافذة = 2% من متوسط ما قبله ، ولم يحدث بعد انفجار حجمي (ننتظر تأكيد السيولة).",
+      "levels": null,
+      "status": "forming"
+    }
+  ],
+  "h4": {
+    "available": true,
+    "last": 2.26,
+    "rsi": 44.59,
+    "trend": "neutral",
+    "ema20": 2.0554,
+    "ema50": 13.0599,
+    "rvol": 0.18,
+    "macd_hist": 0.2319,
+    "channel_broken": false,
+    "higher_lows": 4,
+    "bullish_divergence": false,
+    "aligned": false
+  },
+  "why_ar": [
+    "تقسيم عكسي 1-for-100 منفّذ في 2026-11-23 (عمر 26 يوماً) — داخل نافذة الشهرين المطلوبة بالاستراتيجية.",
+    "افتتح يوم التقسيم على 3.14$ وصعد إلى 3.4$ (+8.3%) ثم فشل في الثبات فوق الصعود.",
+    "موجة هبوط 58.8% من القمة 3.4$ إلى القاع المرجعي 1.4$ بتاريخ 2026-12-15 — هبوط يتجاوز شرط 50% (سيناريو مثالي).",
+    "RSI وصل إلى 24.84 (تشبع بيعي قوي و 16 جلسة تحت 30) والحالي 25.27 ولم يتأكد التحسّن بعد.",
+    "ثبات جلسة واحدة على القاع 1.4$ داخل نطاق 27.9% مع جفاف حجم (10% من المتوسط)، والقاع صامد.",
+    "الانطلاقة بعد الثبات: +41.6% من إغلاق القاعدة (1.695$) إلى 2.4$ (2026-12-18) — أعلى من المستهدف قليلاً.",
+    "أقرب مقاومة عند 1.79$ (تشكّلت 2026-12-16) — على 27.9% من الدعم الرئيسي، واختُبرها السعر في 2026-12-18 عند 2.4$ وتوقف عندها بفارق 34.1% ثم تراجع.",
+    "حالة التسلسل: تجاوز المقاومة بقوة (34.1% فوقها) دون التوقف عندها — بانتظار مقاومة جديدة.",
+    "تأكيدات فنية: 1 قاع صاعد في البنية، انطلاقة +42% بعد الثبات (التسلسل قيد التكوين).",
+    "فريم 4 ساعات: الاتجاه عرضي، RSI 44.59",
+    "عدد الأسهم 878.4K — الفلوت 680.0K سهم.",
+    "البيع المكشوف 18.0% من الفلوت (أيام التغطية 0.13).",
+    "أبرز نموذج فني: قناة هابطة — قناة هابطة بانحدار -3.22% للشمعة (30 شمعة). سقف القناة عند 3.173 والسعر أسفله بفارق 28.8% — ننتظر اختراقاً بإغلاق.",
+    "أخبار سلبية: FTAC Emerald Acquisition Corp. Announces 1-for-25 Reverse Stock Split - Nasdaq | Parabolic Eliminates More Than 50% of its Debt and 99.6% of Outstanding Warrants",
+    "محفزات إيجابية: Disney Stops Reporting Streaming Profit. Should You Worry?"
+  ],
+  "action_ar": "غير مؤهل حالياً — يبقى في الجدول العام كمستبعد، ولا توجد إشارة دخول أو توصية.",
+  "note_ar": "",
+  "phase_info": {
+    "key": "REJECTED",
+    "ar": "مستبعد",
+    "color": "#5b6472",
+    "desc": "لم يستوفِ شروط الاستراتيجية (راجع أسباب الاستبعاد)."
+  },
+  "phase_color": "#5b6472"
+}

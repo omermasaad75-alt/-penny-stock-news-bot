@@ -1,0 +1,24 @@
+[
+ {
+  "stamp": "2026-12-19_0333",
+  "generated_at_riyadh": "2026-12-19 03:33",
+  "mode": "live",
+  "summary": {
+   "scanned": 19,
+   "with_reverse_split": 19,
+   "eligible": 2,
+   "watchlist": 0,
+   "gam_candidates": 0,
+   "ready": 0,
+   "failed": 1,
+   "avg_score_watchlist": 0,
+   "top_symbol": "BDRX",
+   "eligible_symbols": [
+    "BDRX",
+    "AZI"
+   ],
+   "gam_symbols": [],
+   "ready_symbols": []
+  }
+ }
+]

@@ -1,0 +1,1124 @@
+{
+  "symbol": "RIME",
+  "name": "Algorhythm Holdings, Inc.",
+  "sector": "Technology",
+  "industry": "Consumer Electronics",
+  "exchange": "NCM",
+  "data_source": "live",
+  "price_source": "yahoo-finance",
+  "split_source": "yahoo-finance",
+  "fundamentals_source": "yahoo-finance",
+  "news_source": "rss:google+rss:yahoo+sec-edgar+yahoo-finance",
+  "synthetic": false,
+  "as_of": "2026-12-18",
+  "last_close": 0.1165,
+  "change_pct": -27.19,
+  "dollar_volume": 861567.0,
+  "rs_found": true,
+  "rs_date": "2026-11-23",
+  "rs_age_days": 26,
+  "rs_ratio_str": "1-for-10",
+  "rs_ratio": 10.0,
+  "rs_source": "yahoo-finance",
+  "rs_url": "",
+  "rs_open": 0.47,
+  "spike_high": 0.56,
+  "spike_pct": 19.1489,
+  "spike_date": "2026-11-23",
+  "decline_pct": -82.1249995077295,
+  "peak_date": "2026-11-23",
+  "bottom_price": 0.37,
+  "bottom_date": "2026-11-25",
+  "base_sessions": 1,
+  "base_high": 0.49,
+  "base_low": 0.37,
+  "base_range_pct": 32.4324,
+  "base_broken": false,
+  "volume_dryup": 0.259,
+  "atr_pct": 75.19,
+  "rsi_now": 24.76,
+  "rsi_trough": 32.861767576571836,
+  "rsi_trough_date": "2026-11-24",
+  "rsi_sessions_below_30": 0,
+  "rsi_recovered": false,
+  "above_ema9_sessions": 0,
+  "macd_turning": false,
+  "macd_hist": 0.00312,
+  "channel_slope_pct": -6.498,
+  "channel_upper": 0.7119,
+  "channel_broken": false,
+  "rvol": 1.35,
+  "higher_lows": 1,
+  "squeeze": false,
+  "lifecycle_stage": "انطلاقة ضعيفة (+9% — المستهدف ≈20%)",
+  "lifecycle_ready": false,
+  "lifecycle_failed": false,
+  "lifecycle_checks": [
+    {
+      "key": "support_hold",
+      "ar": "ثبات على الدعم (أقلها 3 جلسات تداول)",
+      "std": "≥ 3 جلسات داخل ±9% حول الدعم دون كسره",
+      "ok": false,
+      "detail": "جلسة واحدة ثبات على الدعم 0.370",
+      "state": "active"
+    },
+    {
+      "key": "impulse",
+      "ar": "الانطلاقة بعد الثبات (≈20%)",
+      "std": "≥ 15% (المثالي 20%)",
+      "ok": false,
+      "detail": "+8.7% من 0.460 إلى 0.500",
+      "state": "pending"
+    },
+    {
+      "key": "resistance",
+      "ar": "اختبار مقاومة قريبة",
+      "std": "مقاومة ≤ 28% فوق الدعم",
+      "ok": false,
+      "detail": "أقرب مقاومة 0.490 (على 32.4% من الدعم 0.370) — توقف السعر عندها بفارق 2.0%",
+      "state": "pending"
+    },
+    {
+      "key": "pullback",
+      "ar": "العودة لاختبار الدعم الرئيسي",
+      "std": "ملامسة الدعم (تسامح 2%)",
+      "ok": true,
+      "detail": "أدنى نقطة بعد القمة 0.100 مقابل الدعم 0.370",
+      "state": "ok"
+    },
+    {
+      "key": "sweep",
+      "ar": "سحب سيولة تحت الدعم ثم العودة فوقه (أو إعادة اختبار الدعم)",
+      "std": "كسر الدعم ≥ 1% ثم إغلاق فوقه",
+      "ok": false,
+      "detail": "لم يتحقق بعد",
+      "state": "pending"
+    },
+    {
+      "key": "reclaim",
+      "ar": "الاستقرار فوق الدعم بعد السحب",
+      "std": "≥ 1 إغلاق فوق الدعم +0.5%",
+      "ok": false,
+      "detail": "لا يوجد إغلاق استعادة بعد",
+      "state": "pending"
+    }
+  ],
+  "impulse_pct": 8.7,
+  "impulse_high": 0.5,
+  "impulse_date": "2026-11-30",
+  "resistance_level": 0.49,
+  "resistance_distance_pct": 32.43,
+  "resistance_date": "2026-11-27",
+  "pullback_type": "breakdown",
+  "pullback_low": 0.1001,
+  "pullback_date": "2026-12-18",
+  "sweep_low": 0.1001,
+  "sweep_depth_pct": 72.95,
+  "sweep_date": "2026-12-18",
+  "reclaim_level": 0.3718,
+  "reclaim_sessions": 0,
+  "reclaim_date": null,
+  "support_level": 0.37,
+  "support_hold_ok": false,
+  "base_close": 0.46,
+  "lifecycle_sequence_ok": false,
+  "resistance_kind": "pivot",
+  "spark": [
+    1.1,
+    1.0,
+    1.0,
+    1.0,
+    1.1,
+    1.0,
+    1.0,
+    0.9,
+    0.9,
+    0.8,
+    0.9,
+    0.9,
+    0.8,
+    0.9,
+    1.5,
+    1.1,
+    0.9,
+    0.8,
+    0.6,
+    0.5,
+    0.5,
+    0.53,
+    0.4,
+    0.46,
+    0.46,
+    0.45,
+    0.44,
+    0.44,
+    0.46,
+    0.43,
+    0.41,
+    0.37,
+    0.28,
+    0.25,
+    0.23,
+    0.21,
+    0.17,
+    0.17,
+    0.16,
+    0.116
+  ],
+  "resistance_tested": false,
+  "resistance_stall_pct": 2.04,
+  "shares_out": 4107912.0,
+  "float_shares": 3244312.0,
+  "market_cap": 478571.0,
+  "avg_volume": 1452501.0,
+  "insider_pct": 21.47,
+  "institutional_pct": 3.92,
+  "short_pct_float": 12.58,
+  "short_as_of": "1795996800",
+  "short_shares": 511429.0,
+  "days_to_cover": 0.61,
+  "short_change_pct": 200.3,
+  "short_volume_ratio": 0.502,
+  "short_source": "yahoo-finance+finra-regsho",
+  "catalysts": [
+    {
+      "symbol": "RIME",
+      "date": "2026-12-18",
+      "type": "other",
+      "title": "Algorhythm Holdings, Inc. (RIME) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "rss:google",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1OaGxqYmN6dGZBbVdTWmpHZUVOTG9CQkc5V1FhM2dmVTR6Z3hWNEhuT3Q2bFFINklYRHV3SWFEN1hXTDk4eWt0UTZlN3RRR01Cb2c?oc=5"
+    },
+    {
+      "symbol": "RIME",
+      "date": "2026-12-18",
+      "type": "other",
+      "title": "Premarket Movers Dec. 18: BDRX and CNEY Lead Gainers, ADSEW and RIME Lead Losers - ChartMill",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "rss:google",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQd0l1YU9CZklRSVdkRDRfaUZfWWRsZDZXVHRKaUdWMUFTd3ZjM1BWTlNHb2Y3TjFKLWNlQXdSQWN1cWZFc2lCNEVIR09zSmJTa3VKbEEtbGtHMzRXbGhmTHFuTTJWcjVsb3ZnRnNPM1ZrTXhzTlhBUHVaTW5LTF9KNHRoOVpPbm1aalNJMklYMHlpdWNqUmw4NmFVWFl5c3RPcjJ0R2tGckVSMkh4TkplQzZqZ2JOU1lsVm9JUXduNExSV0ZpUU9vTg?oc=5"
+    },
+    {
+      "symbol": "RIME",
+      "date": "2026-12-18",
+      "type": "other",
+      "title": "Streeterville Reports 9.99% Stake in Algorhythm Holdings | RIME SEC Filing - Form SCHEDULE 13G/A - StockTitan",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "rss:google",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOZXpPUDVKaVhIejBEQVk1eHRwSko1NWJyTGVPeF96d2NWTW9HamRjWTlweHBkbEtkNlVDdzdlQU9BOEUxTFR5V3JaZ1VqQ01YenRFZHJRbWtneXBLal9UZ0Q5R01tLVBnRFQzQjR4VWVvcjNjWmhpeGZUenZOcUVSeTBnbUFlS3d0eVk4SjFfTzhab2MwNnZPbUhkdlVqbFp0RUIzOXJXOHFaS0N4YWhGckt3YXhXZkdpNFhoaUtvRmpkcm5felU4c3pUTQ?oc=5"
+    },
+    {
+      "symbol": "RIME",
+      "date": "2026-12-18",
+      "type": "other",
+      "title": "US Gap Stocks: Notable Gap-Up and Gap-Down Movers in Today's Session - ChartMill",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "rss:google",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOSnlCNlQ2UGNJLXYwTUppZEUxaUdjdUV1Mkd5UkZ3cFhrQ05LMlBNVTExU19LU3RVVDlRV1pIeDIzX3Q0T29jNnE5bktocGF6LU80THh3cGpWVVVXVUczTmtQMGZ2QUNacXZOS29xUGhxU01aN0JRRnJFS0g0bkFmNm43a0pIZ0w0TS1WQVB5ZUY0WXBnalVubVhmU3JfbzV4Wjk5NDNkR3NpcEZzNUY3Um1SYWE0eEpEQXc?oc=5"
+    },
+    {
+      "symbol": "RIME",
+      "date": "2026-12-18",
+      "type": "other",
+      "title": "Algorhythm Holdings, Inc. SEC Filing (Dec 18, 2026) - StockTitan",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "rss:google",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNUmNyRjZKUHVnQmI5aFFXZFRxVkp3TU5sanFFeGI4UzJZTEt5ZlFhT1VlajNHWjZEeGZkT3B5a1pPZFBnbTlRc2lkMk5qWE9WS3pOc1NHVFJiaW1KdDd4aFd6MC02MnN2dEd3OWMyTnp6NlpVbDJQSU85dTNFRnVzbU1OWTdzOEJnalRnVVkxMXNUamlFNEZ0Smdhd2lMZC1JMzVPUlFn?oc=5"
+    },
+    {
+      "symbol": "RIME",
+      "date": "2026-12-18",
+      "type": "other",
+      "title": "إفصاح SEC: SCHEDULE 13G/A",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "sec-edgar",
+      "url": "https://www.sec.gov/Archives/edgar/data/923601/000185141626000040/xslSCHEDULE_13G_X02/primary_doc.xml"
+    },
+    {
+      "symbol": "RIME",
+      "date": "2026-12-17",
+      "type": "other",
+      "title": "Algorhythm Completes $3.5 Million Refinancing of Convertible Debt into Non-Convertible Preferred Equity, Reducing Convertible Debt Balance to $2.1 Million",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "rss:yahoo",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/algorhythm-completes-3-5-million-210000502.html?.tsrc=rss"
+    },
+    {
+      "symbol": "RIME",
+      "date": "2026-12-17",
+      "type": "other",
+      "title": "Algorhythm Holdings (RIME) Exchanges $3.5M of Convertible Debt for Preferred Equity - TradingView",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "rss:google",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPWUlFY1E0UXM3c3d5Mko0eWROampneGVpMFFOdUxRVnlEUGlpTTJ5ZS1JY0laamFVMFVUOE5YM2hYVUhiY0g3UktfemtmOGRLQ2NsckV5TkxzX0QzNktNc2I5ME1kQ3F6TENfV3RVM3VWNk1VOG1MTnpBcnZlYnE5VWFZRTlRdkpVaFhMVVBsTC13Wm5jMmdtRk5VX2tMbmRyaVY5eHdaSE56a2t3djFHRDJJT1JHYXlGV3VKMEF2X3JqM1Rnd1FjT2RJVzV2R1dZdEdScG5venBNdw?oc=5"
+    },
+    {
+      "symbol": "RIME",
+      "date": "2026-12-17",
+      "type": "earnings",
+      "title": "Algorhythm Cuts Convertible Debt to About $2.1 Million - StockTitan",
+      "sentiment": "negative",
+      "impact": "medium",
+      "source": "rss:google",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPdXdyZnNUNUZ1cUI5NU5mSEJ4ODRmWVJreXctdmxzRTJBc0RyY0Z1M0tna1VjUU5wcFZCUGJJRV9XWXAyNUtLTnBHdWswMC1keUNXRzctekNWd1JoV1FYMTdla0F6RDViaWlJUEdFMkV5NE54SUc2N3E1ekIyYnprUi0zZnJydTZSa3dJdHJrOVpkR3VYVmNVTzM4ME1YeDBfUTJROXpyYkF1WXZ0MmNTSDBlYUpVZm1QMjlj?oc=5"
+    },
+    {
+      "symbol": "RIME",
+      "date": "2026-12-17",
+      "type": "other",
+      "title": "إفصاح SEC: EFFECT",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "sec-edgar",
+      "url": "https://www.sec.gov/Archives/edgar/data/923601/999999999526003863/xslEFFECTX01/primary_doc.xml"
+    },
+    {
+      "symbol": "RIME",
+      "date": "2026-12-17",
+      "type": "other",
+      "title": "إفصاح SEC: PRE 14A — PRE 14A",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "sec-edgar",
+      "url": "https://www.sec.gov/Archives/edgar/data/923601/000149315226057223/formpre14a.htm"
+    },
+    {
+      "symbol": "RIME",
+      "date": "2026-12-17",
+      "type": "other",
+      "title": "إفصاح SEC: 8-K — 8-K",
+      "sentiment": "neutral",
+      "impact": "medium",
+      "source": "sec-edgar",
+      "url": "https://www.sec.gov/Archives/edgar/data/923601/000149315226057217/form8-k.htm"
+    },
+    {
+      "symbol": "RIME",
+      "date": "2026-12-16",
+      "type": "other",
+      "title": "Frostallion – Everlasting Rime PR :Serial Numbered :Opened [PR-030](Promotional Card \"Challengers Cup Season 2\") - SNKRDUNK",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "rss:google",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE0wZTMzR1djY2o4UlNfdWJQeGtLM1hyS042eTFCNENFR0RiOXlyV1pLODZDZzJqc2JkdXlZOXgwWk1SQzJPN0tGTzBMLUlRYV9KZnlaS2ctRQ?oc=5"
+    },
+    {
+      "symbol": "RIME",
+      "date": "2026-12-14",
+      "type": "other",
+      "title": "Weekly Recap: RIME files up to $100 million securities offer and names George Barr director - TradingView",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "rss:google",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQVmV0S2pLcVZtQ1JUd3djLUhRc2tLcnU4QVVka3l6X1RueENLSmRPNm9CYldqUFpHcDFLT0pqSGw4QXotd1RpNk9NSTYzNWZzYzBidEhFY1paOEVtZGVMZVdzOWlkc2hrU3VUbWFQc1BQZnhlMElRbHZ4MlBBVk1HUDFlU3ZvbllRWEV6Qk84Q3JsbV93TTNRdzdYWTk0N3hMcjI4THVVVFVleXRqTnFiYmp2a1djMEd1Zk95anBHVzVBLWl5MmxVcDJCbU1NRHBTY0ZRY05hMVpWbG5sY1gzT1V1dUtTQQ?oc=5"
+    },
+    {
+      "symbol": "RIME",
+      "date": "2026-12-10",
+      "type": "other",
+      "title": "Algorhythm Holdings, Inc. Initial Statement of Beneficial Ownership - StockTitan",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "rss:google",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOby00UHBfNTVKN2Vod1Z1MFM3LXp1cS1HMGRrcmUyTHdnWGhPdm5aT0hQRi1od3FUVE5naTE0a3h6dVVfSGtncVdTUFpTQjVuQUpQVk1jWkh2OE53NkNVOUFwT3JoWHN3WE9xTzYtcUx6RTVyWlE3eHRXTG1mbGNlelR6R1FmVFB1Ym5xaWRhN2ZpbEk0bXJBcDVsa08tQW80QjlyTGViaUJlZ0kzXzRBbTd3dE9DN2hGUXltTjZNbGVpeHVsZEpLVHoxUQ?oc=5"
+    },
+    {
+      "symbol": "RIME",
+      "date": "2026-12-10",
+      "type": "other",
+      "title": "إفصاح SEC: 3 — 3",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "sec-edgar",
+      "url": "https://www.sec.gov/Archives/edgar/data/923601/000149315226056220/xslF345X06/ownership.xml"
+    },
+    {
+      "symbol": "RIME",
+      "date": "2026-12-09",
+      "type": "offering",
+      "title": "إفصاح SEC: S-3 — S-3",
+      "sentiment": "negative",
+      "impact": "high",
+      "source": "sec-edgar",
+      "url": "https://www.sec.gov/Archives/edgar/data/923601/000149315226055910/forms-3.htm"
+    },
+    {
+      "symbol": "RIME",
+      "date": "2026-12-07",
+      "type": "other",
+      "title": "The board of Algorhythm Holdings (RIME) grew from six to seven with the addition of an independent director. - StockTitan",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "rss:google",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPVV9JbEk4anUySU9Ocjc1bmc5RFZlWHlOOXkxS0JVb19GZUVHc0hJUmNVSVBCNkduaWRRWDg2WEZnalVHcjJFQUdlY2NmWmY0QXFWTDZadk14Vmx4ZElwQTFIT1h6ZTlKOEF1QW15bVdmMGtLV19makQteDB5Q3RpR3Q4dnhsenF3WFZzc0I2bi1uRXVtS1ZNdXJ3RWk0RXE5ODZaM0J0OWRzQmlVZ2FsVUZR?oc=5"
+    },
+    {
+      "symbol": "RIME",
+      "date": "2026-12-03",
+      "type": "other",
+      "title": "Algorhythm Appoints New Board Member",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "rss:yahoo",
+      "url": "https://finance.yahoo.com/technology/articles/algorhythm-appoints-board-member-130000784.html?.tsrc=rss"
+    },
+    {
+      "symbol": "RIME",
+      "date": "2026-12-03",
+      "type": "other",
+      "title": "12 Consumer Discretionary Stocks Moving In Thursday's Pre-Market Session - Benzinga",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "rss:google",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOTy1NQXBEOUQ0TFVZcEh4eGR6b181S1hQTU5jTFRyZGt4eWs3dmwtSVhhempMb0FGdFBpMkpTODdUU1ptYUFDU29vVVZsNkc3LUhTYzVNMkdyZ0RQaElNV2ZXWFdDN0dOVDdYaWhIcTgwY2psSXBQMXhWRUR3Ni1rS0RSSEtSR0ZvdUoyRW02eE9oSjVzZGJtOV9JbkxscnhsVFRPMi12bnZFTGpHbVItaDZDWUVRS0lFRWluU04zU2JvZzdQeVVQbTF3?oc=5"
+    },
+    {
+      "symbol": "RIME",
+      "date": "2026-11-30",
+      "type": "other",
+      "title": "Algorhythm Completes Key Audit of Azure Energy",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "rss:yahoo",
+      "url": "https://finance.yahoo.com/energy/articles/algorhythm-completes-key-audit-azure-213000248.html?.tsrc=rss"
+    },
+    {
+      "symbol": "RIME",
+      "date": "2026-11-30",
+      "type": "other",
+      "title": "إفصاح SEC: 8-K/A — 8-K/A",
+      "sentiment": "neutral",
+      "impact": "medium",
+      "source": "sec-edgar",
+      "url": "https://www.sec.gov/Archives/edgar/data/923601/000149315226054681/form8-ka.htm"
+    },
+    {
+      "symbol": "RIME",
+      "date": "2026-11-25",
+      "type": "other",
+      "title": "Algorhythm Enters into MOU to Begin Joint Fulfillment of Scalable, Multiyear Biomass and Renewable Power Development Projects",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "rss:yahoo",
+      "url": "https://finance.yahoo.com/energy/articles/algorhythm-enters-mou-begin-joint-141500350.html?.tsrc=rss"
+    },
+    {
+      "symbol": "RIME",
+      "date": "2026-11-23",
+      "type": "other",
+      "title": "Algorhythm Refinances $2 Million of Convertible Debt into Non-Convertible Term Debt",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "rss:yahoo",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/algorhythm-refinances-2-million-convertible-180000301.html?.tsrc=rss"
+    },
+    {
+      "symbol": "RIME",
+      "date": "2026-11-23",
+      "type": "offering",
+      "title": "Weekly Recap: Going-Concern Doubt and 1-for-10 Reverse Stock Split - TradingView",
+      "sentiment": "negative",
+      "impact": "high",
+      "source": "rss:google",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOaWRLbV82ZFFUYUl4aWJoalhNNGpmZGtuZHllUlYxYmxGVHNFV3A2MERsZXlCdnQ2OWdrMEZ2VWN0VFNTVlJtdmVfVlRtNGRsTXJrOWtlZzNWQ1J2M0NyY3N6Rmg2d0pTTjVTZ1NOTXQ5OHExTmVTRFNGRXp2Nzh1eWs1RWgyNjVNZTZKYTBPZ0RHTzlqQ2pQX0VENGVmdldkMUk5LU9kUkRoMFN0cmNqSHpyellDWW1QcHU4MFhiRDBIb0Q3dVE?oc=5"
+    },
+    {
+      "symbol": "RIME",
+      "date": "2026-11-23",
+      "type": "other",
+      "title": "إفصاح SEC: 3 — PRIMARY DOCUMENT",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "sec-edgar",
+      "url": "https://www.sec.gov/Archives/edgar/data/923601/000210782326000003/xslF345X06/primary_doc.xml"
+    },
+    {
+      "symbol": "RIME",
+      "date": "2026-11-18",
+      "type": "offering",
+      "title": "Algorhythm Announces Reverse Stock Split",
+      "sentiment": "negative",
+      "impact": "high",
+      "source": "rss:yahoo",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/algorhythm-announces-reverse-stock-split-143000405.html?.tsrc=rss"
+    },
+    {
+      "symbol": "RIME",
+      "date": "2026-11-18",
+      "type": "offering",
+      "title": "Algorhythm Holdings sets 1-for-10 reverse stock split - Mugglehead Investment Magazine",
+      "sentiment": "negative",
+      "impact": "high",
+      "source": "rss:google",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNckQySm1kU0lCc3o0V1o0RnBjOVRTSXVtUWVfdlluOTA2eWRjX1J3OTJVbl9IY1NDdE9yVDRlTFVsbVpCbXRWb1NxZHVPVWU1c1pyeEtaY0luMlVJVEFQbmNiS2loN3NRSVVPLUVNWkNJdGltM0M4WDg4bjlkQmxLVXdrTQ?oc=5"
+    },
+    {
+      "symbol": "RIME",
+      "date": "2026-11-17",
+      "type": "other",
+      "title": "Algorhythm Holdings Reports Third Quarter 2026 Financial Results",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "rss:yahoo",
+      "url": "https://finance.yahoo.com/energy/articles/algorhythm-holdings-reports-third-quarter-143000920.html?.tsrc=rss"
+    },
+    {
+      "symbol": "RIME",
+      "date": "2026-11-16",
+      "type": "earnings",
+      "title": "إفصاح SEC: 10-Q — 10-Q",
+      "sentiment": "neutral",
+      "impact": "medium",
+      "source": "sec-edgar",
+      "url": "https://www.sec.gov/Archives/edgar/data/923601/000149315226052447/form10-q.htm"
+    },
+    {
+      "symbol": "RIME",
+      "date": "2026-11-14",
+      "type": "other",
+      "title": "Algorhythm Holdings Announces COO Role Transition and Restructuring - The Globe and Mail",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "rss:google",
+      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOOU4waWRyUGgtUl9rLUEwQXQxLVMyS3p6MTRnZFhoZXVOQnprZGVqaW9nUUNYbWdEZ2Q1RlQ0WlNUVVEtNl9fN0ZzZy12OENaMzJqUmxFS1FkMFItVUNPXzl0YkRCR09LZThGZDVKbVpKRmVHWDIwZ3daVXh4LXZIdTdGTWVWNk9uckRFcDVGVmtuMGtBejBSREFsOFgxSWRWazZKYXk0c2Q0Y2tDWGRfaGsxXzRybTNYNEhfTXRfYmZhUHQxVEsyaFBTOUtUUDBfX1BRZURwTjNzQzZzRWtPdm43MHYtd2ZMZFE?oc=5"
+    },
+    {
+      "symbol": "RIME",
+      "date": "2026-11-12",
+      "type": "other",
+      "title": "Algorhythm Retires $2.0 Million in Convertible Debt",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "rss:yahoo",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/algorhythm-retires-2-0-million-200000396.html?.tsrc=rss"
+    },
+    {
+      "symbol": "RIME",
+      "date": "2026-11-06",
+      "type": "other",
+      "title": "Algorhythm Holdings Appoints Gregory Smith CEO and Chairman - The Globe and Mail",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "rss:google",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNckFla251LUZLeFY5OG44ejRYSWw5VTdNc1loR0RyTzFjWlk3alAxTUduU0drbk5jazAybHF2X1E2aGNNNDF1aWV1OFZscnd2QUNBT1JPNmNiWW5EZl9iRVhCdkswQl91YWU5Rmt4TTY1WlpYR1hseHVxTjdLdG84UUgwUjR3X2NTNko2TExVYTZIcnhFc25CejV6U0lqUGZFSzhibGI2dnE4Zjh4cXJfcXg3OEJrdlUtZzlvVXVCVVBOM3pkejY3M1B5TDU1aFJJR2ZNWDBaOVlGbEJHdU5r?oc=5"
+    },
+    {
+      "symbol": "RIME",
+      "date": "2026-11-05",
+      "type": "other",
+      "title": "Algorhythm Appoints New CEO and Engineering Executive to Accelerate Renewable Power Development",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "rss:yahoo",
+      "url": "https://finance.yahoo.com/energy/articles/algorhythm-appoints-ceo-engineering-executive-143000291.html?.tsrc=rss"
+    },
+    {
+      "symbol": "RIME",
+      "date": "2026-10-23",
+      "type": "other",
+      "title": "BC-Most Active Stocks",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "yahoo-finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/bc-most-active-stocks-143022096.html"
+    },
+    {
+      "symbol": "RIME",
+      "date": "2026-10-23",
+      "type": "other",
+      "title": "Azure Energy Prepares 1,500 MW Mississippi Power Project for Market",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "rss:yahoo",
+      "url": "https://finance.yahoo.com/energy/articles/azure-energy-prepares-1-500-120000915.html?.tsrc=rss"
+    },
+    {
+      "symbol": "RIME",
+      "date": "2026-10-19",
+      "type": "other",
+      "title": "إفصاح SEC: SCHEDULE 13G",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "sec-edgar",
+      "url": "https://www.sec.gov/Archives/edgar/data/923601/000215821226000002/xslSCHEDULE_13G_X02/primary_doc.xml"
+    },
+    {
+      "symbol": "RIME",
+      "date": "2026-10-13",
+      "type": "other",
+      "title": "Algorhythm Highlights Potential $70 Million Project Cash Value as Azure Energy Advances Renewable Power Development",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "yahoo-finance",
+      "url": "https://investorshub.advfn.com/market-news/article/38040/algorhythm-highlights-potential-70-million-project-cash-value-as-azure-energy-advances-renewable-power-development"
+    },
+    {
+      "symbol": "RIME",
+      "date": "2026-10-09",
+      "type": "other",
+      "title": "The SEC warns companies about 'AI washing' but rarely punishes them",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "yahoo-finance",
+      "url": "https://qz.com/sec-ai-washing-enforcement-small-companies-investors-100826"
+    },
+    {
+      "symbol": "RIME",
+      "date": "2026-10-07",
+      "type": "other",
+      "title": "Algorhythm Introduces Azure P2P™, a Renewable Power Generation Process Designed to Deliver Around-the-Clock Power",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "rss:yahoo",
+      "url": "https://finance.yahoo.com/energy/articles/algorhythm-introduces-azure-p2p-renewable-130000940.html?.tsrc=rss"
+    }
+  ],
+  "dilution": [
+    {
+      "symbol": "RIME",
+      "kind": "effectiveness",
+      "date": "2026-12-17",
+      "title": "إفصاح EFFECT",
+      "severity": "medium",
+      "url": "https://www.sec.gov/Archives/edgar/data/923601/999999999526003863/xslEFFECTX01/primary_doc.xml",
+      "source": "sec-edgar"
+    },
+    {
+      "symbol": "RIME",
+      "kind": "S-3",
+      "date": "2026-12-09",
+      "title": "إفصاح S-3 — S-3",
+      "severity": "medium",
+      "url": "https://www.sec.gov/Archives/edgar/data/923601/000149315226055910/forms-3.htm",
+      "source": "sec-edgar"
+    },
+    {
+      "symbol": "RIME",
+      "kind": "8-K",
+      "date": "2026-11-25",
+      "title": "8-K بند 1.01,2.03,9.01 — اتفاقية/إصدار أسهم",
+      "severity": "medium",
+      "url": "https://www.sec.gov/Archives/edgar/data/923601/000149315226054218/form8-k.htm",
+      "source": "sec-edgar"
+    },
+    {
+      "symbol": "RIME",
+      "kind": "news-offering",
+      "date": "2026-11-23",
+      "title": "Weekly Recap: Going-Concern Doubt and 1-for-10 Reverse Stock Split - TradingView",
+      "severity": "high",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOaWRLbV82ZFFUYUl4aWJoalhNNGpmZGtuZHllUlYxYmxGVHNFV3A2MERsZXlCdnQ2OWdrMEZ2VWN0VFNTVlJtdmVfVlRtNGRsTXJrOWtlZzNWQ1J2M0NyY3N6Rmg2d0pTTjVTZ1NOTXQ5OHExTmVTRFNGRXp2Nzh1eWs1RWgyNjVNZTZKYTBPZ0RHTzlqQ2pQX0VENGVmdldkMUk5LU9kUkRoMFN0cmNqSHpyellDWW1QcHU4MFhiRDBIb0Q3dVE?oc=5",
+      "source": "rss:google"
+    },
+    {
+      "symbol": "RIME",
+      "kind": "news-offering",
+      "date": "2026-11-18",
+      "title": "Algorhythm Announces Reverse Stock Split",
+      "severity": "high",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/algorhythm-announces-reverse-stock-split-143000405.html?.tsrc=rss",
+      "source": "rss:yahoo"
+    },
+    {
+      "symbol": "RIME",
+      "kind": "news-offering",
+      "date": "2026-11-18",
+      "title": "Algorhythm Holdings sets 1-for-10 reverse stock split - Mugglehead Investment Magazine",
+      "severity": "high",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNckQySm1kU0lCc3o0V1o0RnBjOVRTSXVtUWVfdlluOTA2eWRjX1J3OTJVbl9IY1NDdE9yVDRlTFVsbVpCbXRWb1NxZHVPVWU1c1pyeEtaY0luMlVJVEFQbmNiS2loN3NRSVVPLUVNWkNJdGltM0M4WDg4bjlkQmxLVXdrTQ?oc=5",
+      "source": "rss:google"
+    },
+    {
+      "symbol": "RIME",
+      "kind": "8-K",
+      "date": "2026-09-21",
+      "title": "8-K بند 1.01,2.01,2.03,3.02,3.03,5.02,5.03,7.01,9.01 — اتفاقية/إصدار أسهم",
+      "severity": "medium",
+      "url": "https://www.sec.gov/Archives/edgar/data/923601/000149315226043599/form8-k.htm",
+      "source": "sec-edgar"
+    },
+    {
+      "symbol": "RIME",
+      "kind": "8-K",
+      "date": "2026-07-24",
+      "title": "8-K بند 1.01,3.02,5.02,9.01 — اتفاقية/إصدار أسهم",
+      "severity": "medium",
+      "url": "https://www.sec.gov/Archives/edgar/data/923601/000149315226034615/form8-k.htm",
+      "source": "sec-edgar"
+    },
+    {
+      "symbol": "RIME",
+      "kind": "8-K",
+      "date": "2026-07-02",
+      "title": "8-K بند 1.01,3.02,3.03,5.03,9.01 — اتفاقية/إصدار أسهم",
+      "severity": "medium",
+      "url": "https://www.sec.gov/Archives/edgar/data/923601/000149315226031919/form8-k.htm",
+      "source": "sec-edgar"
+    },
+    {
+      "symbol": "RIME",
+      "kind": "8-K",
+      "date": "2026-06-22",
+      "title": "8-K بند 1.01,9.01 — اتفاقية/إصدار أسهم",
+      "severity": "medium",
+      "url": "https://www.sec.gov/Archives/edgar/data/923601/000149315226029603/form8-k.htm",
+      "source": "sec-edgar"
+    },
+    {
+      "symbol": "RIME",
+      "kind": "S-1",
+      "date": "2026-05-27",
+      "title": "إفصاح S-1/A — S-1/A",
+      "severity": "medium",
+      "url": "https://www.sec.gov/Archives/edgar/data/923601/000149315226025427/forms-1a.htm",
+      "source": "sec-edgar"
+    },
+    {
+      "symbol": "RIME",
+      "kind": "S-1",
+      "date": "2026-04-17",
+      "title": "إفصاح S-1 — S-1",
+      "severity": "medium",
+      "url": "https://www.sec.gov/Archives/edgar/data/923601/000149315226017876/forms-1.htm",
+      "source": "sec-edgar"
+    },
+    {
+      "symbol": "RIME",
+      "kind": "delay",
+      "date": "2026-04-01",
+      "title": "تأخير في تقديم NT 10-K (مخاطر امتثال)",
+      "severity": "high",
+      "url": "https://www.sec.gov/Archives/edgar/data/923601/000149315226014652/formnt10-k.htm",
+      "source": "sec-edgar"
+    },
+    {
+      "symbol": "RIME",
+      "kind": "8-K",
+      "date": "2026-02-27",
+      "title": "8-K بند 3.02,5.02,9.01 — اتفاقية/إصدار أسهم",
+      "severity": "medium",
+      "url": "https://www.sec.gov/Archives/edgar/data/923601/000149315226008357/form8-k.htm",
+      "source": "sec-edgar"
+    },
+    {
+      "symbol": "RIME",
+      "kind": "8-K",
+      "date": "2026-02-23",
+      "title": "8-K بند 1.01,2.03,3.02,9.01 — اتفاقية/إصدار أسهم",
+      "severity": "medium",
+      "url": "https://www.sec.gov/Archives/edgar/data/923601/000149315226007763/form8-k.htm",
+      "source": "sec-edgar"
+    },
+    {
+      "symbol": "RIME",
+      "kind": "delay",
+      "date": "2025-11-14",
+      "title": "تأخير في تقديم NT 10-Q (مخاطر امتثال)",
+      "severity": "high",
+      "url": "https://www.sec.gov/Archives/edgar/data/923601/000149315225023535/formnt10-q.htm",
+      "source": "sec-edgar"
+    },
+    {
+      "symbol": "RIME",
+      "kind": "8-K",
+      "date": "2025-08-27",
+      "title": "8-K بند 1.01,2.03,3.02,5.02,9.01 — اتفاقية/إصدار أسهم",
+      "severity": "medium",
+      "url": "https://www.sec.gov/Archives/edgar/data/923601/000164117225025707/form8-k.htm",
+      "source": "sec-edgar"
+    },
+    {
+      "symbol": "RIME",
+      "kind": "8-K",
+      "date": "2025-08-07",
+      "title": "8-K بند 1.01,2.01,7.01,9.01 — اتفاقية/إصدار أسهم",
+      "severity": "medium",
+      "url": "https://www.sec.gov/Archives/edgar/data/923601/000164117225022621/form8-k.htm",
+      "source": "sec-edgar"
+    },
+    {
+      "symbol": "RIME",
+      "kind": "8-K",
+      "date": "2025-05-08",
+      "title": "8-K بند 1.01,2.01,2.03,3.02,9.01 — اتفاقية/إصدار أسهم",
+      "severity": "medium",
+      "url": "https://www.sec.gov/Archives/edgar/data/923601/000164117225009278/form8-k.htm",
+      "source": "sec-edgar"
+    },
+    {
+      "symbol": "RIME",
+      "kind": "8-K",
+      "date": "2024-12-18",
+      "title": "8-K بند 1.01,8.01,9.01 — اتفاقية/إصدار أسهم",
+      "severity": "medium",
+      "url": "https://www.sec.gov/Archives/edgar/data/923601/000149315224050633/form8-k.htm",
+      "source": "sec-edgar"
+    },
+    {
+      "symbol": "RIME",
+      "kind": "424B5",
+      "date": "2024-12-18",
+      "title": "إفصاح 424B5",
+      "severity": "high",
+      "url": "https://www.sec.gov/Archives/edgar/data/923601/000149315224050540/form424b5.htm",
+      "source": "sec-edgar"
+    },
+    {
+      "symbol": "RIME",
+      "kind": "S-1",
+      "date": "2024-11-26",
+      "title": "إفصاح S-1/A",
+      "severity": "medium",
+      "url": "https://www.sec.gov/Archives/edgar/data/923601/000149315224047703/forms-1a.htm",
+      "source": "sec-edgar"
+    }
+  ],
+  "risk_flags": [],
+  "positive_news": [],
+  "negative_news": [
+    {
+      "symbol": "RIME",
+      "date": "2026-12-17",
+      "type": "earnings",
+      "title": "Algorhythm Cuts Convertible Debt to About $2.1 Million - StockTitan",
+      "sentiment": "negative",
+      "impact": "medium",
+      "source": "rss:google",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPdXdyZnNUNUZ1cUI5NU5mSEJ4ODRmWVJreXctdmxzRTJBc0RyY0Z1M0tna1VjUU5wcFZCUGJJRV9XWXAyNUtLTnBHdWswMC1keUNXRzctekNWd1JoV1FYMTdla0F6RDViaWlJUEdFMkV5NE54SUc2N3E1ekIyYnprUi0zZnJydTZSa3dJdHJrOVpkR3VYVmNVTzM4ME1YeDBfUTJROXpyYkF1WXZ0MmNTSDBlYUpVZm1QMjlj?oc=5"
+    },
+    {
+      "symbol": "RIME",
+      "date": "2026-12-09",
+      "type": "offering",
+      "title": "إفصاح SEC: S-3 — S-3",
+      "sentiment": "negative",
+      "impact": "high",
+      "source": "sec-edgar",
+      "url": "https://www.sec.gov/Archives/edgar/data/923601/000149315226055910/forms-3.htm"
+    },
+    {
+      "symbol": "RIME",
+      "date": "2026-11-23",
+      "type": "offering",
+      "title": "Weekly Recap: Going-Concern Doubt and 1-for-10 Reverse Stock Split - TradingView",
+      "sentiment": "negative",
+      "impact": "high",
+      "source": "rss:google",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOaWRLbV82ZFFUYUl4aWJoalhNNGpmZGtuZHllUlYxYmxGVHNFV3A2MERsZXlCdnQ2OWdrMEZ2VWN0VFNTVlJtdmVfVlRtNGRsTXJrOWtlZzNWQ1J2M0NyY3N6Rmg2d0pTTjVTZ1NOTXQ5OHExTmVTRFNGRXp2Nzh1eWs1RWgyNjVNZTZKYTBPZ0RHTzlqQ2pQX0VENGVmdldkMUk5LU9kUkRoMFN0cmNqSHpyellDWW1QcHU4MFhiRDBIb0Q3dVE?oc=5"
+    },
+    {
+      "symbol": "RIME",
+      "date": "2026-11-18",
+      "type": "offering",
+      "title": "Algorhythm Announces Reverse Stock Split",
+      "sentiment": "negative",
+      "impact": "high",
+      "source": "rss:yahoo",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/algorhythm-announces-reverse-stock-split-143000405.html?.tsrc=rss"
+    },
+    {
+      "symbol": "RIME",
+      "date": "2026-11-18",
+      "type": "offering",
+      "title": "Algorhythm Holdings sets 1-for-10 reverse stock split - Mugglehead Investment Magazine",
+      "sentiment": "negative",
+      "impact": "high",
+      "source": "rss:google",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNckQySm1kU0lCc3o0V1o0RnBjOVRTSXVtUWVfdlluOTA2eWRjX1J3OTJVbl9IY1NDdE9yVDRlTFVsbVpCbXRWb1NxZHVPVWU1c1pyeEtaY0luMlVJVEFQbmNiS2loN3NRSVVPLUVNWkNJdGltM0M4WDg4bjlkQmxLVXdrTQ?oc=5"
+    }
+  ],
+  "phase": 3,
+  "display_phase": 3,
+  "phase_key": "REJECTED",
+  "phase_ar": "مستبعد",
+  "eligible": false,
+  "watchlist": false,
+  "gam_candidate": false,
+  "gam_reasons": [],
+  "gam_rsi_scope": "current_scan_price_series",
+  "rejection_codes": [
+    "price",
+    "rsi",
+    "short_shares"
+  ],
+  "rejections": [
+    "سعر الإقفال 0.1165$ خارج نطاق الاستراتيجية (1.0$ - 5.0$)",
+    "RSI لم ينزل تحت 30 (أدنى قيمة 32.86) — لا يوجد تشبع بيعي",
+    "الأسهم المكشوفة 511,429 ليست أقل من 20,000"
+  ],
+  "core_filters": [
+    {
+      "key": "price",
+      "label_ar": "السعر ضمن نطاق البيني",
+      "rule_ar": "1$ ≤ آخر إغلاق ≤ 5$ (الحدان مشمولان)",
+      "value": 0.1165,
+      "display": "0.1165$",
+      "ok": false,
+      "data_available": true,
+      "reason": "سعر الإقفال 0.1165$ خارج نطاق الاستراتيجية (1.0$ - 5.0$)"
+    },
+    {
+      "key": "reverse_split",
+      "label_ar": "تقسيم عكسي منفّذ حديثاً",
+      "rule_ar": "تقسيم عكسي منفّذ خلال ≤ 60 يوماً وبعامل > 1",
+      "value": 26,
+      "display": "1-for-10 · 2026-11-23 · عمر 26 يوم",
+      "ok": true,
+      "data_available": true,
+      "reason": ""
+    },
+    {
+      "key": "decline",
+      "label_ar": "هبوط كافٍ من قمة ما بعد التقسيم",
+      "rule_ar": "هبوط ≥ 30% من أعلى قمة بعد التقسيم",
+      "value": -82.125,
+      "display": "82.12% من قمة ما بعد التقسيم · القمة 0.5600$",
+      "ok": true,
+      "data_available": true,
+      "reason": ""
+    },
+    {
+      "key": "rsi",
+      "label_ar": "تشبع بيعي أثناء تكوّن القاع",
+      "rule_ar": "RSI(14) < 30 أثناء تكوّن القاع",
+      "value": 32.8618,
+      "display": "أدنى RSI 32.86 (2026-11-24)",
+      "ok": false,
+      "data_available": true,
+      "reason": "RSI لم ينزل تحت 30 (أدنى قيمة 32.86) — لا يوجد تشبع بيعي"
+    },
+    {
+      "key": "short_shares",
+      "label_ar": "انخفاض الأسهم المكشوفة",
+      "rule_ar": "عدد الأسهم المكشوفة < 20,000 سهم (حصرياً)",
+      "value": 511429.0,
+      "display": "511,429 سهم",
+      "ok": false,
+      "data_available": true,
+      "reason": "الأسهم المكشوفة 511,429 ليست أقل من 20,000"
+    }
+  ],
+  "notes": [
+    "حدث تاريخي متجاهَل: تقسيم عكسي عمره 677 يوماً (1-for-200) — خارج نافذة 60 يوماً المطلوبة",
+    "حدث تاريخي متجاهَل: تقسيم عكسي عمره 1670 يوماً (1-for-30) — خارج نافذة 60 يوماً المطلوبة",
+    "حدث تاريخي متجاهَل: تقسيم عكسي عمره 10488 يوماً (1-for-10) — خارج نافذة 60 يوماً المطلوبة",
+    "الثبات على القاع جلسة واحدة — لم يكتمل شرط 3 جلسات بعد (مرحلة تكوّن القاعدة)",
+    "مستبعد من قائمة الفرص — راجع أسباب الاستبعاد"
+  ],
+  "score": 25.0,
+  "grade": "D",
+  "breakdown": [
+    {
+      "key": "volume",
+      "ar": "جفاف الحجم",
+      "score": 100.0,
+      "weight": 25,
+      "detail": "أدنى جفاف مستخدم (3 جلسات / 20 سابقة): 0.26 · قاعدة القاع: 0.26",
+      "points": 25.0
+    },
+    {
+      "key": "patterns",
+      "ar": "النماذج الفنية البديلة",
+      "score": 0.0,
+      "weight": 35,
+      "detail": "لا نموذج مؤكد/متكوّن — صفر نقاط؛ لا استبعاد",
+      "points": 0.0
+    },
+    {
+      "key": "support",
+      "ar": "اختبار الدعم وسحب السيولة",
+      "score": 0,
+      "weight": 25,
+      "detail": "اختبار دعم: لا · سحب واستعادة: لا",
+      "points": 0.0
+    },
+    {
+      "key": "ema",
+      "ar": "تفاعل EMA 20 / 30 / 50",
+      "score": 0.0,
+      "weight": 15,
+      "detail": "EMA20: تحته / غير صاعد · EMA30: تحته / غير صاعد · EMA50: تحته / غير صاعد",
+      "points": 0.0
+    }
+  ],
+  "confirmations": [
+    "1 قاع صاعد في البنية"
+  ],
+  "levels": {
+    "trigger": 0.1456,
+    "entry_zone": [
+      0.3718,
+      0.1456
+    ],
+    "stop": 0.134,
+    "stop_pct": -8.0,
+    "stop_structural": 0.3478,
+    "stop_structural_pct": 138.83,
+    "targets": {
+      "t1_382": 0.4426,
+      "t2_618": 0.4874,
+      "t3_full": 0.56
+    },
+    "rr_t1": 25.49,
+    "rr_t2": 29.34,
+    "risk_per_share": 0.0116,
+    "reward_t2_per_share": 0.3418,
+    "atr_pct": 75.19,
+    "bottom": 0.37,
+    "peak": 0.56,
+    "last": 0.1165,
+    "base_high": 0.49,
+    "ema9": 0.221,
+    "ema20": 0.3693,
+    "support": 0.37,
+    "impulse_high": 0.5,
+    "resistance": 0.49,
+    "sweep_low": 0.1001,
+    "reclaim_level": 0.3718,
+    "position_note_ar": "مخاطرة السهم عالية (ATR 75.2%) — استخدم حجم مركز صغير؛ مثال: مخاطرة 0.5-1% من رأس المال لكل صفقة، والوقف عند 0.134$ (-8.0% من نقطة الدخول)."
+  },
+  "patterns_daily": [
+    {
+      "name": "descending_channel",
+      "name_ar": "قناة هابطة",
+      "tf": "1D",
+      "confidence": 0.65,
+      "bias": "bearish",
+      "description_ar": "قناة هابطة بانحدار -7.55% للشمعة (30 شمعة). سقف القناة عند 0.460 والسعر أسفله بفارق 74.7% — ننتظر اختراقاً بإغلاق.",
+      "levels": {
+        "channel_upper": 0.4602,
+        "channel_mid": 0.3252,
+        "channel_lower": 0.2298
+      },
+      "status": "forming"
+    },
+    {
+      "name": "base",
+      "name_ar": "قاعدة تجميع / ثبات على القاع",
+      "tf": "1D",
+      "confidence": 0.55,
+      "bias": "neutral",
+      "description_ar": "قاعدة تجميع على مدى 3 جلسات داخل نطاق -40.5% (القاع 0.370 / القمة 0.220). حجم آخر 3 جلسات يساوي 809% من متوسط ما قبله (جفاف بيعي) والتقلب ATR تغيّر بنسبة +70%.",
+      "levels": {
+        "base_low": 0.37,
+        "base_high": 0.22
+      },
+      "status": "forming"
+    },
+    {
+      "name": "higher_lows",
+      "name_ar": "بنية قيعان صاعدة",
+      "tf": "1D",
+      "confidence": 0.55,
+      "bias": "bullish",
+      "description_ar": "بنية قيعان صاعدة: 1 قاع صاعد منذ بداية القاعدة (0.370 → 0.150) وهو أول دليل على انتقال العرض إلى الطلب.",
+      "levels": {
+        "first_low": 0.37,
+        "last_low": 0.15
+      },
+      "status": "confirmed"
+    }
+  ],
+  "patterns_4h": [
+    {
+      "name": "descending_channel",
+      "name_ar": "قناة هابطة",
+      "tf": "4H",
+      "confidence": 0.65,
+      "bias": "bearish",
+      "description_ar": "قناة هابطة بانحدار -3.69% للشمعة (30 شمعة). سقف القناة عند 0.342 والسعر أسفله بفارق 65.4% — ننتظر اختراقاً بإغلاق.",
+      "levels": {
+        "channel_upper": 0.3419,
+        "channel_mid": 0.2774,
+        "channel_lower": 0.225
+      },
+      "status": "forming"
+    },
+    {
+      "name": "volume_dryup",
+      "name_ar": "جفاف حجم ثم انفجار",
+      "tf": "4H",
+      "confidence": 0.65,
+      "bias": "neutral",
+      "description_ar": "جفاف الحجم: أدنى حجم في النصف الأخير من النافذة = 9% من متوسط ما قبله ، ولم يحدث بعد انفجار حجمي (ننتظر تأكيد السيولة).",
+      "levels": null,
+      "status": "forming"
+    },
+    {
+      "name": "double_bottom",
+      "name_ar": "قاع مزدوج (W)",
+      "tf": "4H",
+      "confidence": 0.6,
+      "bias": "bullish",
+      "description_ar": "قاع مزدوج: قاع 0.156 بتاريخ 2026-12-15 وقاع 0.148 بتاريخ 2026-12-16 بفارق 5.0%، وخط العنق عند 0.178 (20.0% فوق القاع). ننتظر إغلاقاً فوق 0.178 لتأكيد الاختراق.",
+      "levels": {
+        "bottom1": 0.1557,
+        "bottom2": 0.1483,
+        "neckline": 0.1779
+      },
+      "status": "forming"
+    },
+    {
+      "name": "higher_lows",
+      "name_ar": "بنية قيعان صاعدة",
+      "tf": "4H",
+      "confidence": 0.55,
+      "bias": "bullish",
+      "description_ar": "بنية قيعان صاعدة: 1 قاع صاعد منذ بداية القاعدة (0.211 → 0.100) وهو أول دليل على انتقال العرض إلى الطلب.",
+      "levels": {
+        "first_low": 0.2105,
+        "last_low": 0.1001
+      },
+      "status": "confirmed"
+    }
+  ],
+  "h4": {
+    "available": true,
+    "last": 0.1183,
+    "rsi": 20.06,
+    "trend": "down",
+    "ema20": 0.1938,
+    "ema50": 0.3277,
+    "rvol": 0.31,
+    "macd_hist": 0.003,
+    "channel_broken": false,
+    "higher_lows": 1,
+    "bullish_divergence": false,
+    "aligned": false
+  },
+  "why_ar": [
+    "تقسيم عكسي 1-for-10 منفّذ في 2026-11-23 (عمر 26 يوماً) — داخل نافذة الشهرين المطلوبة بالاستراتيجية.",
+    "افتتح يوم التقسيم على 0.47$ وصعد إلى 0.56$ (+19.1%) ثم فشل في الثبات فوق الصعود.",
+    "موجة هبوط 82.1% من القمة 0.56$ إلى القاع المرجعي 0.37$ بتاريخ 2026-11-25 — هبوط يتجاوز شرط 50% (سيناريو مثالي).",
+    "RSI وصل إلى 32.86 (تشبع بيعي و 0 جلسة تحت 30) والحالي 24.76 ولم يتأكد التحسّن بعد.",
+    "ثبات جلسة واحدة على القاع 0.37$ داخل نطاق 32.4% مع جفاف حجم (26% من المتوسط)، والقاع صامد.",
+    "الانطلاقة بعد الثبات: +8.7% من إغلاق القاعدة (0.46$) إلى 0.5$ (2026-11-30) — أقل من المستهدف (20%) قليلاً.",
+    "أقرب مقاومة عند 0.49$ (تشكّلت 2026-11-27) — على 32.4% من الدعم الرئيسي، واختُبرها السعر في 2026-11-30 عند 0.5$ وتوقف عندها بفارق 2.0% ثم تراجع.",
+    "⚠ كسر الدعم الرئيسي إلى 0.1001$ دون استعادة — فشل التسلسل وإلغاء السيناريو.",
+    "حالة التسلسل: انطلاقة ضعيفة (+9% — المستهدف ≈20%).",
+    "تأكيدات فنية: 1 قاع صاعد في البنية.",
+    "فريم 4 ساعات: الاتجاه هابط، RSI 20.06",
+    "عدد الأسهم 4.11M — الفلوت 3.24M سهم.",
+    "البيع المكشوف 12.6% من الفلوت (أيام التغطية 0.61).",
+    "أبرز نموذج فني: قناة هابطة — قناة هابطة بانحدار -7.55% للشمعة (30 شمعة). سقف القناة عند 0.460 والسعر أسفله بفارق 74.7% — ننتظر اختراقاً بإغلاق.",
+    "أخبار سلبية: Algorhythm Cuts Convertible Debt to About $2.1 Million - StockTitan | إفصاح SEC: S-3 — S-3"
+  ],
+  "action_ar": "غير مؤهل حالياً — يبقى في الجدول العام كمستبعد، ولا توجد إشارة دخول أو توصية.",
+  "note_ar": "",
+  "phase_info": {
+    "key": "REJECTED",
+    "ar": "مستبعد",
+    "color": "#5b6472",
+    "desc": "لم يستوفِ شروط الاستراتيجية (راجع أسباب الاستبعاد)."
+  },
+  "phase_color": "#5b6472"
+}

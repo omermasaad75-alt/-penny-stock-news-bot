@@ -1,0 +1,1208 @@
+{
+  "symbol": "AUUD",
+  "name": "Auddia Inc.",
+  "sector": "Technology",
+  "industry": "Software - Application",
+  "exchange": "NCM",
+  "data_source": "live",
+  "price_source": "yahoo-finance",
+  "split_source": "yahoo-finance",
+  "fundamentals_source": "yahoo-finance",
+  "news_source": "rss:google+rss:yahoo+sec-edgar+yahoo-finance",
+  "synthetic": false,
+  "as_of": "2026-12-18",
+  "last_close": 0.83,
+  "change_pct": -23.15,
+  "dollar_volume": 7074721.0,
+  "rs_found": true,
+  "rs_date": "2026-11-23",
+  "rs_age_days": 26,
+  "rs_ratio_str": "1-for-14.0845",
+  "rs_ratio": 14.084507042253522,
+  "rs_source": "yahoo-finance",
+  "rs_url": "",
+  "rs_open": 2.33,
+  "spike_high": 3.47,
+  "spike_pct": 48.927,
+  "spike_date": "2026-12-15",
+  "decline_pct": -76.59077752970184,
+  "peak_date": "2026-12-15",
+  "bottom_price": 0.95,
+  "bottom_date": "2026-12-16",
+  "base_sessions": 1,
+  "base_high": 1.14,
+  "base_low": 0.95,
+  "base_range_pct": 20.0,
+  "base_broken": false,
+  "volume_dryup": 0.391,
+  "atr_pct": 80.48,
+  "rsi_now": 23.73,
+  "rsi_trough": 25.35297379909578,
+  "rsi_trough_date": "2026-12-16",
+  "rsi_sessions_below_30": 2,
+  "rsi_recovered": false,
+  "above_ema9_sessions": 0,
+  "macd_turning": false,
+  "macd_hist": 0.20373,
+  "channel_slope_pct": -4.812,
+  "channel_upper": 4.0285,
+  "channel_broken": false,
+  "rvol": 0.17,
+  "higher_lows": 0,
+  "squeeze": false,
+  "lifecycle_stage": "انطلاقة ضعيفة (+-3% — المستهدف ≈20%)",
+  "lifecycle_ready": false,
+  "lifecycle_failed": false,
+  "lifecycle_checks": [
+    {
+      "key": "support_hold",
+      "ar": "ثبات على الدعم (أقلها 3 جلسات تداول)",
+      "std": "≥ 3 جلسات داخل ±9% حول الدعم دون كسره",
+      "ok": false,
+      "detail": "جلسة واحدة ثبات على الدعم 0.950",
+      "state": "active"
+    },
+    {
+      "key": "impulse",
+      "ar": "الانطلاقة بعد الثبات (≈20%)",
+      "std": "≥ 15% (المثالي 20%)",
+      "ok": false,
+      "detail": "+-2.6% من 1.170 إلى 1.140",
+      "state": "pending"
+    },
+    {
+      "key": "resistance",
+      "ar": "اختبار مقاومة قريبة",
+      "std": "مقاومة ≤ 28% فوق الدعم",
+      "ok": true,
+      "detail": "أقرب مقاومة 1.140 (على 20.0% من الدعم 0.950) — توقف السعر عندها بفارق 0.0%",
+      "state": "ok"
+    },
+    {
+      "key": "pullback",
+      "ar": "العودة لاختبار الدعم الرئيسي",
+      "std": "ملامسة الدعم (تسامح 2%)",
+      "ok": true,
+      "detail": "أدنى نقطة بعد القمة 0.812 مقابل الدعم 0.950",
+      "state": "ok"
+    },
+    {
+      "key": "sweep",
+      "ar": "سحب سيولة تحت الدعم ثم العودة فوقه (أو إعادة اختبار الدعم)",
+      "std": "كسر الدعم ≥ 1% ثم إغلاق فوقه",
+      "ok": false,
+      "detail": "لم يتحقق بعد",
+      "state": "pending"
+    },
+    {
+      "key": "reclaim",
+      "ar": "الاستقرار فوق الدعم بعد السحب",
+      "std": "≥ 1 إغلاق فوق الدعم +0.5%",
+      "ok": false,
+      "detail": "لا يوجد إغلاق استعادة بعد",
+      "state": "pending"
+    }
+  ],
+  "impulse_pct": -2.56,
+  "impulse_high": 1.14,
+  "impulse_date": "2026-12-17",
+  "resistance_level": 1.14,
+  "resistance_distance_pct": 20.0,
+  "resistance_date": "2026-12-16",
+  "pullback_type": "breakdown",
+  "pullback_low": 0.8123,
+  "pullback_date": "2026-12-18",
+  "sweep_low": 0.8123,
+  "sweep_depth_pct": 14.49,
+  "sweep_date": "2026-12-18",
+  "reclaim_level": 0.9547,
+  "reclaim_sessions": 0,
+  "reclaim_date": null,
+  "support_level": 0.95,
+  "support_hold_ok": false,
+  "base_close": 1.17,
+  "lifecycle_sequence_ok": false,
+  "resistance_kind": "base",
+  "spark": [
+    13.408,
+    13.197,
+    12.465,
+    11.859,
+    11.901,
+    11.268,
+    11.324,
+    11.493,
+    11.113,
+    8.211,
+    6.761,
+    3.873,
+    3.38,
+    4.225,
+    4.38,
+    5.07,
+    4.676,
+    4.479,
+    4.324,
+    2.704,
+    2.437,
+    2.48,
+    2.37,
+    2.36,
+    2.6,
+    2.6,
+    2.855,
+    2.71,
+    2.55,
+    2.32,
+    2.28,
+    2.13,
+    2.02,
+    2.04,
+    1.81,
+    1.27,
+    1.92,
+    1.17,
+    1.08,
+    0.83
+  ],
+  "resistance_tested": true,
+  "resistance_stall_pct": 0.0,
+  "shares_out": 1613951.0,
+  "float_shares": 461416.0,
+  "market_cap": 1339579.0,
+  "avg_volume": 1423748.0,
+  "insider_pct": 2.24,
+  "institutional_pct": 0.74,
+  "short_pct_float": 6.78,
+  "short_as_of": "1795996800",
+  "short_shares": 33952.0,
+  "days_to_cover": 0.06,
+  "short_change_pct": 199.5,
+  "short_volume_ratio": 0.543,
+  "short_source": "yahoo-finance+finra-regsho",
+  "catalysts": [
+    {
+      "symbol": "AUUD",
+      "date": "2026-12-17",
+      "type": "contract",
+      "title": "Auddia Announces LT350’s Strategic Partnership with Black Box to Support U.S. Deployment of Distributed AI Infrastructure",
+      "sentiment": "positive",
+      "impact": "medium",
+      "source": "rss:yahoo",
+      "url": "https://finance.yahoo.com/technology/ai/articles/auddia-announces-lt350-strategic-partnership-120000559.html?.tsrc=rss"
+    },
+    {
+      "symbol": "AUUD",
+      "date": "2026-12-16",
+      "type": "offering",
+      "title": "Auddia Announces Pricing of $1.7 Million Public Offering",
+      "sentiment": "negative",
+      "impact": "high",
+      "source": "rss:yahoo",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/auddia-announces-pricing-1-7-130200994.html?.tsrc=rss"
+    },
+    {
+      "symbol": "AUUD",
+      "date": "2026-12-16",
+      "type": "other",
+      "title": "Auddia Inc. (AUUD) stock price, news, quote and history - Yahoo Finance Singapore",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "rss:google",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1FVjRiaXRaUWJKcmNaQWZhM3pzdmJuN0VMcjMyc3JtS3kwdFFPTUZ2S3NOdEVlOUNmLUJjZDhaWHo5aWZqNVBBdEZGYW51aUxXMXc?oc=5"
+    },
+    {
+      "symbol": "AUUD",
+      "date": "2026-12-16",
+      "type": "earnings",
+      "title": "Top US Stock Gainers and Decliners for Today's Session - ChartMill",
+      "sentiment": "negative",
+      "impact": "medium",
+      "source": "rss:google",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOT1lMY2xQd3NYWjlmRHVFV0hieElZanRrOVhfWmI4QzZJWE9hX1R2OGpJbzNZdmZONTkyWTJDTkJBc0tXTERKY3FKRjV0SDY3YlpRbjBma01OdFlaRHpEelpXWFNEOG90TUxoNU1NVWFQdWFkX25ZemRyZkpqRkNRaVUtbU9iUkZTVi1Ca0xvTGFkTGNhV3l1amtJOXMtc3c0bWZWOHNoTVo?oc=5"
+    },
+    {
+      "symbol": "AUUD",
+      "date": "2026-12-16",
+      "type": "offering",
+      "title": "Auddia Prices Public Offering at $1.00 per Share - StockTitan",
+      "sentiment": "negative",
+      "impact": "high",
+      "source": "rss:google",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOTUxlNi1GbFloNjNkVHVZVTYyT2Rjb0h3T3l3ZGtfNnU4T292TVk4RFVTekJReFJVZnMyR2R6cHhNZFVLMXRmSkpPdjQ5S0VnRkd6WmgwRnAzaG1XandSazFNSkFLWndmNzdiOHAyVE1ycGlIdGlOaEIzcEptUjJNSGVnVFM5TGpkSTNhVEJtdXVRV0czOWVtajBXenF4WnBjVV9N?oc=5"
+    },
+    {
+      "symbol": "AUUD",
+      "date": "2026-12-16",
+      "type": "offering",
+      "title": "Auddia Inc. (AUUD) Prices $1.7M Public Offering - TradingView",
+      "sentiment": "negative",
+      "impact": "high",
+      "source": "rss:google",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPYV8wUzI3R3hMeFZDRXhyT0tiakRTdl9nMlJ1QWFTUlV4V3M5bWJkbHhHMUxhUkFXOUNwOWZaVkZVdVVPNWE2djdjYnBickdSamRRc2NNYlNpZjZQUWFxXzhvbXhzUmlCd0Z2N3Z3MmlvNHY4bFBOTFh6NGVzQXBmaDdEbGJxVWtncHlDT2VkTTg1ZFk0Y2VmMVZzRkMwSEluNDU5SlNuS1E?oc=5"
+    },
+    {
+      "symbol": "AUUD",
+      "date": "2026-12-16",
+      "type": "offering",
+      "title": "Auddia Announces Pricing of $1.7 Million Public Offering - Quantisnow",
+      "sentiment": "negative",
+      "impact": "high",
+      "source": "rss:google",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQVDZteHdBeUlCSlVtcG5kelV4TmV2ekoxcDZxbC1kSldINjAteXI1X0JzSWV6OWUybG5qYlQteDJWM0VNNllPdWRNN2JVdGNSeFl2anptNG56Mmp0Q2F6MDhWcnI3YjFZZXRjZlFpN3NOWktyS2RjRVRuaHJPN0c5RzZZNGVPNGVBb3doQm1sOXZZbWhYc3A2OUNwV05NQQ?oc=5"
+    },
+    {
+      "symbol": "AUUD",
+      "date": "2026-12-16",
+      "type": "other",
+      "title": "US Stock Market Movers: Top Gainers and Biggest Losers for Dec. 16, 2026 - ChartMill",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "rss:google",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQVFpMU25Udk95Q01wNENZbEZqdkVhUzM2ajZoZ2VKS2Y5VFptSTNfdUNCR1hfRGpCWmV3VEloWWFxbDNnWHpFV0x4THpPcjE0eVY0SkJ0U21EaVhCd0M3MXJaM3hYOVJEcHhZMzlOdExjMVhWOXl2MjladmtSRDc3NnRramxlNUhCOVFqS2Z4cEtpTG9hcEFOWkVCRXpfb184M09COHhNM3B6Q1ZoYVRRazQ5RWJwNDBLSXlRZm53?oc=5"
+    },
+    {
+      "symbol": "AUUD",
+      "date": "2026-12-16",
+      "type": "other",
+      "title": "AUUD 8-K & SEC Filings - Yahoo Finance",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "rss:google",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1sUm9SWEdoWWJ2ZjBtcnZkOXpMenhiRXJNZFdHMzBZc25xYi1zZmFCUVktY1BJRkZUZ0VGandFZkROdXRXQUcyb0xKN2p1Q3FZVGk5bmZWSjRzZGZScG1ZTE9scmh2X2R3bncya2l5d1hRZWxlR3d6RGl3?oc=5"
+    },
+    {
+      "symbol": "AUUD",
+      "date": "2026-12-16",
+      "type": "other",
+      "title": "$Auddia (AUUD.US)$ ... - Moomoo",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "rss:google",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1XTXlGcFlsX3Fjb25uOHFMYW1MNGwyYVNqdkhNZV8xazgyRnlyY1AwdmdfWHNxamVYTkRsdGU2N0RhZGVnZVhSZExZTmE2RlJjeDl3RU5oNWlKTGthZnBuYXhjZF9xVzNlVDE1amN3VGlKcjRlVGhr?oc=5"
+    },
+    {
+      "symbol": "AUUD",
+      "date": "2026-12-16",
+      "type": "offering",
+      "title": "Auddia Raises About $1.7 Million in Public Offering of Shares and Pre-Funded Warrants - TradingView",
+      "sentiment": "negative",
+      "impact": "high",
+      "source": "rss:google",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQUHhjNDd5Q0UzX19yaFI4NGtyT29kRTBEUHFIR09FTWlMdUlvTXByQXUxOGsxMHphSUttT3pKQXFOd2N0YXc4aktkTWxGTlQzSXRJdFc3OUhodEYxZGl4bHVFS1FVcjFiZnVFTVJlSFREdGQ5bVN3blhpb08wdDhMc1hLYVR1Y25ZUXZkYU5objZnRmo3WUdhUXhFTExuY2FERS05Q1U0cTZqY29ubU5lbTRQMnc3R0hGeDUtV053Y3FZZ2J2RDBqN2pzaTNqamJyXzNsQXpfUmVlYTZLT3J3?oc=5"
+    },
+    {
+      "symbol": "AUUD",
+      "date": "2026-12-16",
+      "type": "offering",
+      "title": "Auddia Launches Public Offering, Expects About $1.7M Gross - StockTitan",
+      "sentiment": "negative",
+      "impact": "high",
+      "source": "rss:google",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOTi16aC1TWjhWZThLQndGMUJ3UjhyclVUaXhEZ3FydFcwd2NtUlpWa2lPYzdmLWdRaGRHSWI1V1dVVXlWMlJmbnR4YmNETThOR0pWbm85RU1icGFjSXNjNE5xY25vS1U0OE81d2NtUS1Fd3dVSUk2MTZ6ZDdMOThITFpLdFBGbkNwZWFvM1FwQTMwZ2gzX202Y2d5bDJOWjNL?oc=5"
+    },
+    {
+      "symbol": "AUUD",
+      "date": "2026-12-16",
+      "type": "other",
+      "title": "إفصاح SEC: 8-K — CURRENT REPORT",
+      "sentiment": "neutral",
+      "impact": "medium",
+      "source": "sec-edgar",
+      "url": "https://www.sec.gov/Archives/edgar/data/1554818/000168316826009590/auddia_8k.htm"
+    },
+    {
+      "symbol": "AUUD",
+      "date": "2026-12-15",
+      "type": "other",
+      "title": "Top Midday Gainers",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "yahoo-finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/top-midday-gainers-193611401.html"
+    },
+    {
+      "symbol": "AUUD",
+      "date": "2026-12-15",
+      "type": "contract",
+      "title": "Auddia Announces LT350 Agreement to Market AI Computing Capacity Across 400 Acres of Texas Ranchland",
+      "sentiment": "positive",
+      "impact": "medium",
+      "source": "yahoo-finance",
+      "url": "https://investorshub.advfn.com/market-news/article/41926/auddia-announces-lt350-agreement-to-market-ai-computing-capacity-across-400-acres-of-texas-ranchland"
+    },
+    {
+      "symbol": "AUUD",
+      "date": "2026-12-15",
+      "type": "contract",
+      "title": "Auddia Announces LT350 Texas Ranch Agreement Creating New Model for AI Infrastructure That Preserves Agricultural Land",
+      "sentiment": "positive",
+      "impact": "medium",
+      "source": "rss:yahoo",
+      "url": "https://finance.yahoo.com/technology/ai/articles/auddia-announces-lt350-texas-ranch-120000415.html?.tsrc=rss"
+    },
+    {
+      "symbol": "AUUD",
+      "date": "2026-12-15",
+      "type": "other",
+      "title": "Why Auddia (AUUD) Stock Is Up Today - Moomoo",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "rss:google",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPc0s0Y3I0LXZxaThIdTZMTFVWZDA0dnJIdGQzS1B2ZV9uak1OVVZ1SEp1ZXF0dDJ3NWZMNjlnWTQtd00yX2cyWmw3UHduMG1saGJqOGxzTkRjMDJ0dzNTTUY0ME9JaU1FQzBKVnExdnF3SFVaNGVLeTJPZ0RXQUVMcG9mNA?oc=5"
+    },
+    {
+      "symbol": "AUUD",
+      "date": "2026-12-15",
+      "type": "other",
+      "title": "12 Information Technology Stocks Moving In Tuesday's Pre-Market Session - Benzinga",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "rss:google",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQWXRmcnlkOTltZm5tdEJsNnJYMXFURzJ1N0swa3hMa1NVc3BXMTRxdjc0WEJqTWtCTldLRnV3ZGFMbGZVamtueXh3eGRPYlp3dkh5M0FjQlh6VUIwU1BZdnJHdWdNMk9ybmYxMVVDWWlvYmVxcmJZdU9yVDktZXBHSkJRNVR0bXItVlVVRWlMVFhJWWVPWF9iaF9vaDNhQlZEVlhrSGdBNW51b245Mjc5WHpDTXB4T0N6d0UzWGFpNTg3ZXRWQUNfdQ?oc=5"
+    },
+    {
+      "symbol": "AUUD",
+      "date": "2026-12-15",
+      "type": "other",
+      "title": "Why Auddia (AUUD) Stock Is Up Today - Quiver Quantitative",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "rss:google",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE44TlpaU3JSeWd6ZDQ3SUhWaUtfTkpjSGZnQ0RaY29qR3pIbll5VXhMeVpHVW5MSGdseXNkWFlxc245X3c5cWJmZVlOcFJPTXBadW4wNmlBVXJ6SHdySDBMWWVlLU9LczNrS1FCbDd3ZDdpV1Y0eERzWW1IdWw?oc=5"
+    },
+    {
+      "symbol": "AUUD",
+      "date": "2026-12-15",
+      "type": "other",
+      "title": "Why Is Penny Stock Auddia (AUUD) Up 122% Today? - TipRanks",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "rss:google",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9RenFaTnJzYmNTU1dzMFN3TE5pbU8tV0ZTS0hlc2NtcTNhdVlsTkhoSXM4SEJ4MkhhSmJXN1lFOXI0LVZDSG1jc2x4MHk1LXlMRWF2dTB3Z1ZrS25BX19Kc3pLelFiM2lzVEIxRlRodTZYNHJvVy1XaEFaMkdvUQ?oc=5"
+    },
+    {
+      "symbol": "AUUD",
+      "date": "2026-12-15",
+      "type": "other",
+      "title": "Auddia Announces LT350 AI Deal on Texas Ranchland - StockTitan",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "rss:google",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNVWJqRHpBMFY4X3pSajIxMjAzal9FRjhLUURHMG0yTzZnZEJZX3I4a2p1WlNZU2djS0xOM1NFTW5tSFFrd18zVmZGNl9jdnpDWmlwTXloMkR4dURDNjBMX0ljTWN2b0l4dmlIZTViak53aXVZbVJrZThQcW5mWkVDQzFMeUpRRDNWY1ZwVTc3dGM5WmRlYlFuOHFvbElJUkQ4aVUzZjQ4VGVHcjhDVDlCRmNpYXlWdEoxcm1UMXQ4Yw?oc=5"
+    },
+    {
+      "symbol": "AUUD",
+      "date": "2026-12-15",
+      "type": "other",
+      "title": "Top US Stock Gainers and Losers in Today's Session - ChartMill",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "rss:google",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPb0dZQnRtOG9QZ3FyU3pxcmpKLXFCOTUxUFJIakNaQ3JOMk14NWRfV3NCbVdTanhGelQ0SjRLUUJoZXAzZmJ5UXp3ZnF3WFlpTlFjN2V1TGo4aVZuaVl2NmJMZTIwZGdjMVFhdmJNdG1xZkV4UUdOU3RqZVJhcllZeV9samQ4TkFJdk9CaE5GWDZwZWpxM1BHVFNBQ3NkWTNMVHVR?oc=5"
+    },
+    {
+      "symbol": "AUUD",
+      "date": "2026-12-15",
+      "type": "other",
+      "title": "12 Information Technology Stocks Moving In Tuesday's Intraday Session - Benzinga",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "rss:google",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPd3JLbTFhbVlJNk5KcFdBaHkwQXpRWUlkTHY5b1dWODZLcWFpcmZwQ1pwbl9vcUVmVWl1WHFCUkxVOVF0VUdGNzF3bXJKT3UtZ3ZSSHljNGFYcGRwVk40QVN2ZGF4QS02X0NBV3JoNHk2dERvOFFBREw5RnZpbk12emY3eUVFV2c3OGdlVk9QWllqMTVJTUtvb0djd0h6TG9RZHFNV3dPY01EaDgyMkZkQklWcDhlWWg4RDFKQmVua0I3c2xLZVE?oc=5"
+    },
+    {
+      "symbol": "AUUD",
+      "date": "2026-12-15",
+      "type": "other",
+      "title": "Most-Active US Stocks for Dec. 15, 2026: Wide Price Moves Across Small Caps, NVIDIA and Oracle - ChartMill",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "rss:google",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOM0s3ZTV1Qkl6ZkVWMjBQcXNrSi1UQVNiMnlnRDYzZFNsMEJDMUxLU09TZDVvbkY5VXhSNXVZMW9ORUpqM0xsemhPMzI4SGJCTUl6VnI5NHg2amY5V0pqTWkzY3QtUXBDTEk1NWtZNzAyU2I5S3N3cElSdVctWHFreldJZmFGandialc2amtqMExuQnY1dGpLYnRvMHVYWlJIVWE5ZXFEa0pPdUpWZzVPcFk5VTZQcl9JR3QxeUlmU09LRjlvU3NiM3Nobl9HTUs5Xy1oZWtQS3psQQ?oc=5"
+    },
+    {
+      "symbol": "AUUD",
+      "date": "2026-12-15",
+      "type": "other",
+      "title": "US Market Movers: Session Top Gainers and Losers - ChartMill",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "rss:google",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNRXg5X2IxVlAyZE5GcjZDQVpjVHJSbS1yRV9EYnlBcldTS1dwbjlwVTB5c1ZHaXdjTkdEYzYzanc3ZkRoclpmN3M4aW9XLVlKUXR4TFlWNTVaZXJ6N2V1c0Z2NDRDbGJjUzZCRmRxRGF2dnI0cnVXb1R1aFJ2MHpzY3N6QTg3NjZsa3IyREtWcTY4TkJwUXhTSjJiUkhQWWM?oc=5"
+    },
+    {
+      "symbol": "AUUD",
+      "date": "2026-12-15",
+      "type": "other",
+      "title": "إفصاح SEC: EFFECT",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "sec-edgar",
+      "url": "https://www.sec.gov/Archives/edgar/data/1554818/999999999526003834/xslEFFECTX01/primary_doc.xml"
+    },
+    {
+      "symbol": "AUUD",
+      "date": "2026-12-11",
+      "type": "other",
+      "title": "إفصاح SEC: S-1/A",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "sec-edgar",
+      "url": "https://www.sec.gov/Archives/edgar/data/1554818/000168316826009456/auddia_s1a1.htm"
+    },
+    {
+      "symbol": "AUUD",
+      "date": "2026-11-27",
+      "type": "offering",
+      "title": "إفصاح SEC: S-1 — FORM S-1",
+      "sentiment": "negative",
+      "impact": "high",
+      "source": "sec-edgar",
+      "url": "https://www.sec.gov/Archives/edgar/data/1554818/000168316826009163/auddia_s1.htm"
+    },
+    {
+      "symbol": "AUUD",
+      "date": "2026-11-23",
+      "type": "other",
+      "title": "إفصاح SEC: DEF 14A — FORM DEF 14A",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "sec-edgar",
+      "url": "https://www.sec.gov/Archives/edgar/data/1554818/000168316826009070/auddia_def14a.htm"
+    },
+    {
+      "symbol": "AUUD",
+      "date": "2026-11-19",
+      "type": "offering",
+      "title": "Auddia Announces Reverse Stock Split",
+      "sentiment": "negative",
+      "impact": "high",
+      "source": "rss:yahoo",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/auddia-announces-reverse-stock-split-120000831.html?.tsrc=rss"
+    },
+    {
+      "symbol": "AUUD",
+      "date": "2026-11-17",
+      "type": "other",
+      "title": "Auddia Launches New Version of Superapp faidr, Introducing Broader Personalization and Faster Listening Experience",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "rss:yahoo",
+      "url": "https://finance.yahoo.com/technology/articles/auddia-launches-version-superapp-faidr-120000854.html?.tsrc=rss"
+    },
+    {
+      "symbol": "AUUD",
+      "date": "2026-11-16",
+      "type": "other",
+      "title": "إفصاح SEC: SCHEDULE 13G/A",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "sec-edgar",
+      "url": "https://www.sec.gov/Archives/edgar/data/1554818/000093041326003345/xslSCHEDULE_13G_X02/primary_doc.xml"
+    },
+    {
+      "symbol": "AUUD",
+      "date": "2026-11-13",
+      "type": "earnings",
+      "title": "إفصاح SEC: 10-Q — FORM 10-Q FOR SEP 2026",
+      "sentiment": "neutral",
+      "impact": "medium",
+      "source": "sec-edgar",
+      "url": "https://www.sec.gov/Archives/edgar/data/1554818/000168316826008700/auddia_i10q-093026.htm"
+    },
+    {
+      "symbol": "AUUD",
+      "date": "2026-11-12",
+      "type": "other",
+      "title": "إفصاح SEC: PRE 14A — PRELIMINARY NOTICE AND PROXY STATEMENT",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "sec-edgar",
+      "url": "https://www.sec.gov/Archives/edgar/data/1554818/000168316826008531/auddia_pre14a.htm"
+    },
+    {
+      "symbol": "AUUD",
+      "date": "2026-11-11",
+      "type": "contract",
+      "title": "Auddia Signs First Music Distributor Partnership with Symphonic for Discovr Radio Platform",
+      "sentiment": "positive",
+      "impact": "medium",
+      "source": "yahoo-finance",
+      "url": "https://investorshub.advfn.com/market-news/article/39813/auddia-signs-first-music-distributor-partnership-with-symphonic-for-discovr-radio-platform"
+    },
+    {
+      "symbol": "AUUD",
+      "date": "2026-11-11",
+      "type": "other",
+      "title": "BC-Most Active Stocks",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "yahoo-finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/bc-most-active-stocks-153019828.html"
+    },
+    {
+      "symbol": "AUUD",
+      "date": "2026-11-11",
+      "type": "contract",
+      "title": "Auddia’s Discovr Radio Announces Affiliate Partnership with Symphonic, its First with a Music Distributor",
+      "sentiment": "positive",
+      "impact": "medium",
+      "source": "rss:yahoo",
+      "url": "https://finance.yahoo.com/media-advertising/articles/auddia-discovr-radio-announces-affiliate-120000203.html?.tsrc=rss"
+    },
+    {
+      "symbol": "AUUD",
+      "date": "2026-11-09",
+      "type": "other",
+      "title": "Auddia Highlights Accelerating Interest in Patented LT350 Distributed AI Datacenter Technology Following Election as Opposition to Traditional Data Centers Intensifies",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "rss:yahoo",
+      "url": "https://finance.yahoo.com/technology/ai/articles/auddia-highlights-accelerating-interest-patented-120000905.html?.tsrc=rss"
+    },
+    {
+      "symbol": "AUUD",
+      "date": "2026-10-22",
+      "type": "other",
+      "title": "إفصاح SEC: 8-K — FORM 8-K",
+      "sentiment": "neutral",
+      "impact": "medium",
+      "source": "sec-edgar",
+      "url": "https://www.sec.gov/Archives/edgar/data/1554818/000168316826008024/auddia_8k.htm"
+    },
+    {
+      "symbol": "AUUD",
+      "date": "2026-10-21",
+      "type": "clinical",
+      "title": "Auddia Announces Completion of LT350 Phase 1 Feasibility Study and Advancement to Phase 2/3 Engineering with Fresh Consulting",
+      "sentiment": "positive",
+      "impact": "medium",
+      "source": "rss:yahoo",
+      "url": "https://finance.yahoo.com/technology/ai/articles/auddia-announces-completion-lt350-phase-110000202.html?.tsrc=rss"
+    }
+  ],
+  "dilution": [
+    {
+      "symbol": "AUUD",
+      "kind": "8-K",
+      "date": "2026-12-16",
+      "title": "8-K بند 1.01,9.01 — اتفاقية/إصدار أسهم",
+      "severity": "medium",
+      "url": "https://www.sec.gov/Archives/edgar/data/1554818/000168316826009590/auddia_8k.htm",
+      "source": "sec-edgar"
+    },
+    {
+      "symbol": "AUUD",
+      "kind": "news-offering",
+      "date": "2026-12-16",
+      "title": "Auddia Announces Pricing of $1.7 Million Public Offering",
+      "severity": "high",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/auddia-announces-pricing-1-7-130200994.html?.tsrc=rss",
+      "source": "rss:yahoo"
+    },
+    {
+      "symbol": "AUUD",
+      "kind": "news-offering",
+      "date": "2026-12-16",
+      "title": "Auddia Prices Public Offering at $1.00 per Share - StockTitan",
+      "severity": "high",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOTUxlNi1GbFloNjNkVHVZVTYyT2Rjb0h3T3l3ZGtfNnU4T292TVk4RFVTekJReFJVZnMyR2R6cHhNZFVLMXRmSkpPdjQ5S0VnRkd6WmgwRnAzaG1XandSazFNSkFLWndmNzdiOHAyVE1ycGlIdGlOaEIzcEptUjJNSGVnVFM5TGpkSTNhVEJtdXVRV0czOWVtajBXenF4WnBjVV9N?oc=5",
+      "source": "rss:google"
+    },
+    {
+      "symbol": "AUUD",
+      "kind": "news-offering",
+      "date": "2026-12-16",
+      "title": "Auddia Inc. (AUUD) Prices $1.7M Public Offering - TradingView",
+      "severity": "high",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPYV8wUzI3R3hMeFZDRXhyT0tiakRTdl9nMlJ1QWFTUlV4V3M5bWJkbHhHMUxhUkFXOUNwOWZaVkZVdVVPNWE2djdjYnBickdSamRRc2NNYlNpZjZQUWFxXzhvbXhzUmlCd0Z2N3Z3MmlvNHY4bFBOTFh6NGVzQXBmaDdEbGJxVWtncHlDT2VkTTg1ZFk0Y2VmMVZzRkMwSEluNDU5SlNuS1E?oc=5",
+      "source": "rss:google"
+    },
+    {
+      "symbol": "AUUD",
+      "kind": "news-offering",
+      "date": "2026-12-16",
+      "title": "Auddia Announces Pricing of $1.7 Million Public Offering - Quantisnow",
+      "severity": "high",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQVDZteHdBeUlCSlVtcG5kelV4TmV2ekoxcDZxbC1kSldINjAteXI1X0JzSWV6OWUybG5qYlQteDJWM0VNNllPdWRNN2JVdGNSeFl2anptNG56Mmp0Q2F6MDhWcnI3YjFZZXRjZlFpN3NOWktyS2RjRVRuaHJPN0c5RzZZNGVPNGVBb3doQm1sOXZZbWhYc3A2OUNwV05NQQ?oc=5",
+      "source": "rss:google"
+    },
+    {
+      "symbol": "AUUD",
+      "kind": "news-offering",
+      "date": "2026-12-16",
+      "title": "Auddia Raises About $1.7 Million in Public Offering of Shares and Pre-Funded Warrants - TradingView",
+      "severity": "high",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQUHhjNDd5Q0UzX19yaFI4NGtyT29kRTBEUHFIR09FTWlMdUlvTXByQXUxOGsxMHphSUttT3pKQXFOd2N0YXc4aktkTWxGTlQzSXRJdFc3OUhodEYxZGl4bHVFS1FVcjFiZnVFTVJlSFREdGQ5bVN3blhpb08wdDhMc1hLYVR1Y25ZUXZkYU5objZnRmo3WUdhUXhFTExuY2FERS05Q1U0cTZqY29ubU5lbTRQMnc3R0hGeDUtV053Y3FZZ2J2RDBqN2pzaTNqamJyXzNsQXpfUmVlYTZLT3J3?oc=5",
+      "source": "rss:google"
+    },
+    {
+      "symbol": "AUUD",
+      "kind": "news-offering",
+      "date": "2026-12-16",
+      "title": "Auddia Launches Public Offering, Expects About $1.7M Gross - StockTitan",
+      "severity": "high",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOTi16aC1TWjhWZThLQndGMUJ3UjhyclVUaXhEZ3FydFcwd2NtUlpWa2lPYzdmLWdRaGRHSWI1V1dVVXlWMlJmbnR4YmNETThOR0pWbm85RU1icGFjSXNjNE5xY25vS1U0OE81d2NtUS1Fd3dVSUk2MTZ6ZDdMOThITFpLdFBGbkNwZWFvM1FwQTMwZ2gzX202Y2d5bDJOWjNL?oc=5",
+      "source": "rss:google"
+    },
+    {
+      "symbol": "AUUD",
+      "kind": "effectiveness",
+      "date": "2026-12-15",
+      "title": "إفصاح EFFECT",
+      "severity": "medium",
+      "url": "https://www.sec.gov/Archives/edgar/data/1554818/999999999526003834/xslEFFECTX01/primary_doc.xml",
+      "source": "sec-edgar"
+    },
+    {
+      "symbol": "AUUD",
+      "kind": "S-1",
+      "date": "2026-12-11",
+      "title": "إفصاح S-1/A",
+      "severity": "medium",
+      "url": "https://www.sec.gov/Archives/edgar/data/1554818/000168316826009456/auddia_s1a1.htm",
+      "source": "sec-edgar"
+    },
+    {
+      "symbol": "AUUD",
+      "kind": "S-1",
+      "date": "2026-11-27",
+      "title": "إفصاح S-1 — FORM S-1",
+      "severity": "medium",
+      "url": "https://www.sec.gov/Archives/edgar/data/1554818/000168316826009163/auddia_s1.htm",
+      "source": "sec-edgar"
+    },
+    {
+      "symbol": "AUUD",
+      "kind": "news-offering",
+      "date": "2026-11-19",
+      "title": "Auddia Announces Reverse Stock Split",
+      "severity": "high",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/auddia-announces-reverse-stock-split-120000831.html?.tsrc=rss",
+      "source": "rss:yahoo"
+    },
+    {
+      "symbol": "AUUD",
+      "kind": "8-K",
+      "date": "2026-11-06",
+      "title": "8-K بند 1.01,3.02,9.01 — اتفاقية/إصدار أسهم",
+      "severity": "medium",
+      "url": "https://www.sec.gov/Archives/edgar/data/1554818/000168316826008388/auddia_8k.htm",
+      "source": "sec-edgar"
+    },
+    {
+      "symbol": "AUUD",
+      "kind": "S-1",
+      "date": "2026-04-07",
+      "title": "إفصاح S-1/A — AMENDMENT NO 1",
+      "severity": "medium",
+      "url": "https://www.sec.gov/Archives/edgar/data/1554818/000168316826002724/auddia_s1a1.htm",
+      "source": "sec-edgar"
+    },
+    {
+      "symbol": "AUUD",
+      "kind": "S-1",
+      "date": "2026-04-03",
+      "title": "إفصاح S-1 — REGISTRATION STATEMENT",
+      "severity": "medium",
+      "url": "https://www.sec.gov/Archives/edgar/data/1554818/000168316826002663/auddia_s1.htm",
+      "source": "sec-edgar"
+    },
+    {
+      "symbol": "AUUD",
+      "kind": "8-K",
+      "date": "2026-02-17",
+      "title": "8-K بند 1.01,7.01,9.01 — اتفاقية/إصدار أسهم",
+      "severity": "medium",
+      "url": "https://www.sec.gov/Archives/edgar/data/1554818/000168316826001114/auddia_8k.htm",
+      "source": "sec-edgar"
+    },
+    {
+      "symbol": "AUUD",
+      "kind": "8-K",
+      "date": "2025-09-12",
+      "title": "8-K بند 1.01,5.02,5.07,8.01,9.01 — اتفاقية/إصدار أسهم",
+      "severity": "medium",
+      "url": "https://www.sec.gov/Archives/edgar/data/1554818/000168316825006925/auddia_8k.htm",
+      "source": "sec-edgar"
+    },
+    {
+      "symbol": "AUUD",
+      "kind": "S-3",
+      "date": "2025-09-10",
+      "title": "إفصاح S-3/A — FORM S-3 AMENDMENT",
+      "severity": "medium",
+      "url": "https://www.sec.gov/Archives/edgar/data/1554818/000168316825006822/auddia_s3a1.htm",
+      "source": "sec-edgar"
+    },
+    {
+      "symbol": "AUUD",
+      "kind": "8-K",
+      "date": "2025-08-29",
+      "title": "8-K بند 1.01,3.02,5.02,8.01 — اتفاقية/إصدار أسهم",
+      "severity": "medium",
+      "url": "https://www.sec.gov/Archives/edgar/data/1554818/000168316825006581/auddia_8k.htm",
+      "source": "sec-edgar"
+    },
+    {
+      "symbol": "AUUD",
+      "kind": "424B5",
+      "date": "2025-08-22",
+      "title": "إفصاح 424B5 — PROSPECTUS",
+      "severity": "high",
+      "url": "https://www.sec.gov/Archives/edgar/data/1554818/000168316825006406/auddia_424b5.htm",
+      "source": "sec-edgar"
+    },
+    {
+      "symbol": "AUUD",
+      "kind": "S-3",
+      "date": "2025-08-04",
+      "title": "إفصاح S-3 — REGISTRATION STATEMENT",
+      "severity": "medium",
+      "url": "https://www.sec.gov/Archives/edgar/data/1554818/000168316825005627/auddia_s3.htm",
+      "source": "sec-edgar"
+    },
+    {
+      "symbol": "AUUD",
+      "kind": "S-1",
+      "date": "2025-05-16",
+      "title": "إفصاح S-1 — S-1",
+      "severity": "medium",
+      "url": "https://www.sec.gov/Archives/edgar/data/1554818/000168316825003796/auddia_s1.htm",
+      "source": "sec-edgar"
+    }
+  ],
+  "risk_flags": [
+    "⚠ طرح أسهم/تخفيف عالي الخطورة خلال 10 أيام: Auddia Announces Pricing of $1.7 Million Public Offering | Auddia Prices Public Offering at $1.00 per Share - StockTitan"
+  ],
+  "positive_news": [
+    {
+      "symbol": "AUUD",
+      "date": "2026-12-17",
+      "type": "contract",
+      "title": "Auddia Announces LT350’s Strategic Partnership with Black Box to Support U.S. Deployment of Distributed AI Infrastructure",
+      "sentiment": "positive",
+      "impact": "medium",
+      "source": "rss:yahoo",
+      "url": "https://finance.yahoo.com/technology/ai/articles/auddia-announces-lt350-strategic-partnership-120000559.html?.tsrc=rss"
+    },
+    {
+      "symbol": "AUUD",
+      "date": "2026-12-15",
+      "type": "contract",
+      "title": "Auddia Announces LT350 Agreement to Market AI Computing Capacity Across 400 Acres of Texas Ranchland",
+      "sentiment": "positive",
+      "impact": "medium",
+      "source": "yahoo-finance",
+      "url": "https://investorshub.advfn.com/market-news/article/41926/auddia-announces-lt350-agreement-to-market-ai-computing-capacity-across-400-acres-of-texas-ranchland"
+    },
+    {
+      "symbol": "AUUD",
+      "date": "2026-12-15",
+      "type": "contract",
+      "title": "Auddia Announces LT350 Texas Ranch Agreement Creating New Model for AI Infrastructure That Preserves Agricultural Land",
+      "sentiment": "positive",
+      "impact": "medium",
+      "source": "rss:yahoo",
+      "url": "https://finance.yahoo.com/technology/ai/articles/auddia-announces-lt350-texas-ranch-120000415.html?.tsrc=rss"
+    },
+    {
+      "symbol": "AUUD",
+      "date": "2026-11-11",
+      "type": "contract",
+      "title": "Auddia Signs First Music Distributor Partnership with Symphonic for Discovr Radio Platform",
+      "sentiment": "positive",
+      "impact": "medium",
+      "source": "yahoo-finance",
+      "url": "https://investorshub.advfn.com/market-news/article/39813/auddia-signs-first-music-distributor-partnership-with-symphonic-for-discovr-radio-platform"
+    },
+    {
+      "symbol": "AUUD",
+      "date": "2026-11-11",
+      "type": "contract",
+      "title": "Auddia’s Discovr Radio Announces Affiliate Partnership with Symphonic, its First with a Music Distributor",
+      "sentiment": "positive",
+      "impact": "medium",
+      "source": "rss:yahoo",
+      "url": "https://finance.yahoo.com/media-advertising/articles/auddia-discovr-radio-announces-affiliate-120000203.html?.tsrc=rss"
+    },
+    {
+      "symbol": "AUUD",
+      "date": "2026-10-21",
+      "type": "clinical",
+      "title": "Auddia Announces Completion of LT350 Phase 1 Feasibility Study and Advancement to Phase 2/3 Engineering with Fresh Consulting",
+      "sentiment": "positive",
+      "impact": "medium",
+      "source": "rss:yahoo",
+      "url": "https://finance.yahoo.com/technology/ai/articles/auddia-announces-completion-lt350-phase-110000202.html?.tsrc=rss"
+    }
+  ],
+  "negative_news": [
+    {
+      "symbol": "AUUD",
+      "date": "2026-12-16",
+      "type": "offering",
+      "title": "Auddia Announces Pricing of $1.7 Million Public Offering",
+      "sentiment": "negative",
+      "impact": "high",
+      "source": "rss:yahoo",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/auddia-announces-pricing-1-7-130200994.html?.tsrc=rss"
+    },
+    {
+      "symbol": "AUUD",
+      "date": "2026-12-16",
+      "type": "earnings",
+      "title": "Top US Stock Gainers and Decliners for Today's Session - ChartMill",
+      "sentiment": "negative",
+      "impact": "medium",
+      "source": "rss:google",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOT1lMY2xQd3NYWjlmRHVFV0hieElZanRrOVhfWmI4QzZJWE9hX1R2OGpJbzNZdmZONTkyWTJDTkJBc0tXTERKY3FKRjV0SDY3YlpRbjBma01OdFlaRHpEelpXWFNEOG90TUxoNU1NVWFQdWFkX25ZemRyZkpqRkNRaVUtbU9iUkZTVi1Ca0xvTGFkTGNhV3l1amtJOXMtc3c0bWZWOHNoTVo?oc=5"
+    },
+    {
+      "symbol": "AUUD",
+      "date": "2026-12-16",
+      "type": "offering",
+      "title": "Auddia Prices Public Offering at $1.00 per Share - StockTitan",
+      "sentiment": "negative",
+      "impact": "high",
+      "source": "rss:google",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOTUxlNi1GbFloNjNkVHVZVTYyT2Rjb0h3T3l3ZGtfNnU4T292TVk4RFVTekJReFJVZnMyR2R6cHhNZFVLMXRmSkpPdjQ5S0VnRkd6WmgwRnAzaG1XandSazFNSkFLWndmNzdiOHAyVE1ycGlIdGlOaEIzcEptUjJNSGVnVFM5TGpkSTNhVEJtdXVRV0czOWVtajBXenF4WnBjVV9N?oc=5"
+    },
+    {
+      "symbol": "AUUD",
+      "date": "2026-12-16",
+      "type": "offering",
+      "title": "Auddia Inc. (AUUD) Prices $1.7M Public Offering - TradingView",
+      "sentiment": "negative",
+      "impact": "high",
+      "source": "rss:google",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPYV8wUzI3R3hMeFZDRXhyT0tiakRTdl9nMlJ1QWFTUlV4V3M5bWJkbHhHMUxhUkFXOUNwOWZaVkZVdVVPNWE2djdjYnBickdSamRRc2NNYlNpZjZQUWFxXzhvbXhzUmlCd0Z2N3Z3MmlvNHY4bFBOTFh6NGVzQXBmaDdEbGJxVWtncHlDT2VkTTg1ZFk0Y2VmMVZzRkMwSEluNDU5SlNuS1E?oc=5"
+    },
+    {
+      "symbol": "AUUD",
+      "date": "2026-12-16",
+      "type": "offering",
+      "title": "Auddia Announces Pricing of $1.7 Million Public Offering - Quantisnow",
+      "sentiment": "negative",
+      "impact": "high",
+      "source": "rss:google",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQVDZteHdBeUlCSlVtcG5kelV4TmV2ekoxcDZxbC1kSldINjAteXI1X0JzSWV6OWUybG5qYlQteDJWM0VNNllPdWRNN2JVdGNSeFl2anptNG56Mmp0Q2F6MDhWcnI3YjFZZXRjZlFpN3NOWktyS2RjRVRuaHJPN0c5RzZZNGVPNGVBb3doQm1sOXZZbWhYc3A2OUNwV05NQQ?oc=5"
+    },
+    {
+      "symbol": "AUUD",
+      "date": "2026-12-16",
+      "type": "offering",
+      "title": "Auddia Raises About $1.7 Million in Public Offering of Shares and Pre-Funded Warrants - TradingView",
+      "sentiment": "negative",
+      "impact": "high",
+      "source": "rss:google",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQUHhjNDd5Q0UzX19yaFI4NGtyT29kRTBEUHFIR09FTWlMdUlvTXByQXUxOGsxMHphSUttT3pKQXFOd2N0YXc4aktkTWxGTlQzSXRJdFc3OUhodEYxZGl4bHVFS1FVcjFiZnVFTVJlSFREdGQ5bVN3blhpb08wdDhMc1hLYVR1Y25ZUXZkYU5objZnRmo3WUdhUXhFTExuY2FERS05Q1U0cTZqY29ubU5lbTRQMnc3R0hGeDUtV053Y3FZZ2J2RDBqN2pzaTNqamJyXzNsQXpfUmVlYTZLT3J3?oc=5"
+    },
+    {
+      "symbol": "AUUD",
+      "date": "2026-12-16",
+      "type": "offering",
+      "title": "Auddia Launches Public Offering, Expects About $1.7M Gross - StockTitan",
+      "sentiment": "negative",
+      "impact": "high",
+      "source": "rss:google",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOTi16aC1TWjhWZThLQndGMUJ3UjhyclVUaXhEZ3FydFcwd2NtUlpWa2lPYzdmLWdRaGRHSWI1V1dVVXlWMlJmbnR4YmNETThOR0pWbm85RU1icGFjSXNjNE5xY25vS1U0OE81d2NtUS1Fd3dVSUk2MTZ6ZDdMOThITFpLdFBGbkNwZWFvM1FwQTMwZ2gzX202Y2d5bDJOWjNL?oc=5"
+    },
+    {
+      "symbol": "AUUD",
+      "date": "2026-11-27",
+      "type": "offering",
+      "title": "إفصاح SEC: S-1 — FORM S-1",
+      "sentiment": "negative",
+      "impact": "high",
+      "source": "sec-edgar",
+      "url": "https://www.sec.gov/Archives/edgar/data/1554818/000168316826009163/auddia_s1.htm"
+    },
+    {
+      "symbol": "AUUD",
+      "date": "2026-11-19",
+      "type": "offering",
+      "title": "Auddia Announces Reverse Stock Split",
+      "sentiment": "negative",
+      "impact": "high",
+      "source": "rss:yahoo",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/auddia-announces-reverse-stock-split-120000831.html?.tsrc=rss"
+    }
+  ],
+  "phase": 3,
+  "display_phase": 3,
+  "phase_key": "REJECTED",
+  "phase_ar": "مستبعد",
+  "eligible": false,
+  "watchlist": false,
+  "gam_candidate": false,
+  "gam_reasons": [],
+  "gam_rsi_scope": "current_scan_price_series",
+  "rejection_codes": [
+    "price",
+    "short_shares"
+  ],
+  "rejections": [
+    "سعر الإقفال 0.83$ خارج نطاق الاستراتيجية (1.0$ - 5.0$)",
+    "الأسهم المكشوفة 33,952 ليست أقل من 20,000"
+  ],
+  "core_filters": [
+    {
+      "key": "price",
+      "label_ar": "السعر ضمن نطاق البيني",
+      "rule_ar": "1$ ≤ آخر إغلاق ≤ 5$ (الحدان مشمولان)",
+      "value": 0.83,
+      "display": "0.8300$",
+      "ok": false,
+      "data_available": true,
+      "reason": "سعر الإقفال 0.83$ خارج نطاق الاستراتيجية (1.0$ - 5.0$)"
+    },
+    {
+      "key": "reverse_split",
+      "label_ar": "تقسيم عكسي منفّذ حديثاً",
+      "rule_ar": "تقسيم عكسي منفّذ خلال ≤ 60 يوماً وبعامل > 1",
+      "value": 26,
+      "display": "1-for-14.0845 · 2026-11-23 · عمر 26 يوم",
+      "ok": true,
+      "data_available": true,
+      "reason": ""
+    },
+    {
+      "key": "decline",
+      "label_ar": "هبوط كافٍ من قمة ما بعد التقسيم",
+      "rule_ar": "هبوط ≥ 30% من أعلى قمة بعد التقسيم",
+      "value": -76.5908,
+      "display": "76.59% من قمة ما بعد التقسيم · القمة 3.4700$",
+      "ok": true,
+      "data_available": true,
+      "reason": ""
+    },
+    {
+      "key": "rsi",
+      "label_ar": "تشبع بيعي أثناء تكوّن القاع",
+      "rule_ar": "RSI(14) < 30 أثناء تكوّن القاع",
+      "value": 25.353,
+      "display": "أدنى RSI 25.35 (2026-12-16)",
+      "ok": true,
+      "data_available": true,
+      "reason": ""
+    },
+    {
+      "key": "short_shares",
+      "label_ar": "انخفاض الأسهم المكشوفة",
+      "rule_ar": "عدد الأسهم المكشوفة < 20,000 سهم (حصرياً)",
+      "value": 33952.0,
+      "display": "33,952 سهم",
+      "ok": false,
+      "data_available": true,
+      "reason": "الأسهم المكشوفة 33,952 ليست أقل من 20,000"
+    }
+  ],
+  "notes": [
+    "حدث تاريخي متجاهَل: تقسيم عكسي عمره 262 يوماً (1-for-7.75194) — خارج نافذة 60 يوماً المطلوبة",
+    "حدث تاريخي متجاهَل: تقسيم عكسي عمره 628 يوماً (1-for-17) — خارج نافذة 60 يوماً المطلوبة",
+    "حدث تاريخي متجاهَل: تقسيم عكسي عمره 1026 يوماً (1-for-25) — خارج نافذة 60 يوماً المطلوبة",
+    "الثبات على القاع جلسة واحدة — لم يكتمل شرط 3 جلسات بعد (مرحلة تكوّن القاعدة)",
+    "مستبعد من قائمة الفرص — راجع أسباب الاستبعاد"
+  ],
+  "score": 49.5,
+  "grade": "D",
+  "breakdown": [
+    {
+      "key": "volume",
+      "ar": "جفاف الحجم",
+      "score": 100.0,
+      "weight": 25,
+      "detail": "أدنى جفاف مستخدم (3 جلسات / 20 سابقة): 0.39 · قاعدة القاع: 0.39",
+      "points": 25.0
+    },
+    {
+      "key": "patterns",
+      "ar": "النماذج الفنية البديلة",
+      "score": 70.0,
+      "weight": 35,
+      "detail": "تباعد RSI صاعد",
+      "points": 24.5
+    },
+    {
+      "key": "support",
+      "ar": "اختبار الدعم وسحب السيولة",
+      "score": 0,
+      "weight": 25,
+      "detail": "اختبار دعم: لا · سحب واستعادة: لا",
+      "points": 0.0
+    },
+    {
+      "key": "ema",
+      "ar": "تفاعل EMA 20 / 30 / 50",
+      "score": 0.0,
+      "weight": 15,
+      "detail": "EMA20: تحته / غير صاعد · EMA30: تحته / غير صاعد · EMA50: تحته / غير صاعد",
+      "points": 0.0
+    }
+  ],
+  "confirmations": [],
+  "levels": {
+    "trigger": 1.0375,
+    "entry_zone": [
+      0.9547,
+      1.0375
+    ],
+    "stop": 0.893,
+    "stop_pct": -13.93,
+    "stop_structural": 0.893,
+    "stop_structural_pct": -13.93,
+    "targets": {
+      "t1_382": 1.9126,
+      "t2_618": 2.5074,
+      "t3_full": 3.47
+    },
+    "rr_t1": 6.06,
+    "rr_t2": 10.17,
+    "risk_per_share": 0.1445,
+    "reward_t2_per_share": 1.4699,
+    "atr_pct": 80.48,
+    "bottom": 0.95,
+    "peak": 3.47,
+    "last": 0.83,
+    "base_high": 1.14,
+    "ema9": 1.5316,
+    "ema20": 2.5415,
+    "support": 0.95,
+    "impulse_high": 1.14,
+    "resistance": 1.14,
+    "sweep_low": 0.8123,
+    "reclaim_level": 0.9547,
+    "position_note_ar": "مخاطرة السهم عالية (ATR 80.5%) — استخدم حجم مركز صغير؛ مثال: مخاطرة 0.5-1% من رأس المال لكل صفقة، والوقف عند 0.893$ (-13.93% من نقطة الدخول)."
+  },
+  "patterns_daily": [
+    {
+      "name": "rsi_divergence",
+      "name_ar": "ديفرجنس إيجابي RSI",
+      "tf": "1D",
+      "confidence": 0.7,
+      "bias": "bullish",
+      "description_ar": "ديفرجنس إيجابي على RSI: السعر سجّل قاعاً أدنى بينما RSI سجّل قاعاً أعلى → تلاشي ضغط البيع.",
+      "levels": null,
+      "status": "confirmed"
+    },
+    {
+      "name": "descending_channel",
+      "name_ar": "قناة هابطة",
+      "tf": "1D",
+      "confidence": 0.65,
+      "bias": "bearish",
+      "description_ar": "قناة هابطة بانحدار -5.52% للشمعة (30 شمعة). سقف القناة عند 2.968 والسعر أسفله بفارق 72.0% — ننتظر اختراقاً بإغلاق.",
+      "levels": {
+        "channel_upper": 2.9676,
+        "channel_mid": 2.0597,
+        "channel_lower": 1.4296
+      },
+      "status": "forming"
+    }
+  ],
+  "patterns_4h": [
+    {
+      "name": "candlestick_reversal",
+      "name_ar": "شموع انعكاسية (ابتلاع شرائي، شمعة المطرقة)",
+      "tf": "4H",
+      "confidence": 0.7,
+      "bias": "bullish",
+      "description_ar": "ظهرت شموع انعكاسية إيجابية عند منطقة القاع بتاريخ 2026-12-17، 2026-12-18 — دليل دخول مشترين.",
+      "levels": null,
+      "status": "confirmed"
+    },
+    {
+      "name": "higher_lows",
+      "name_ar": "بنية قيعان صاعدة",
+      "tf": "4H",
+      "confidence": 0.7,
+      "bias": "bullish",
+      "description_ar": "بنية قيعان صاعدة: 2 قاع صاعد منذ بداية القاعدة (1.750 → 0.982) وهو أول دليل على انتقال العرض إلى الطلب.",
+      "levels": {
+        "first_low": 1.75,
+        "last_low": 0.9821
+      },
+      "status": "confirmed"
+    },
+    {
+      "name": "descending_channel",
+      "name_ar": "قناة هابطة",
+      "tf": "4H",
+      "confidence": 0.65,
+      "bias": "bearish",
+      "description_ar": "قناة هابطة بانحدار -2.77% للشمعة (30 شمعة). سقف القناة عند 2.492 والسعر أسفله بفارق 66.7% — ننتظر اختراقاً بإغلاق.",
+      "levels": {
+        "channel_upper": 2.4915,
+        "channel_mid": 1.8441,
+        "channel_lower": 1.365
+      },
+      "status": "forming"
+    },
+    {
+      "name": "volume_dryup",
+      "name_ar": "جفاف حجم ثم انفجار",
+      "tf": "4H",
+      "confidence": 0.65,
+      "bias": "neutral",
+      "description_ar": "جفاف الحجم: أدنى حجم في النصف الأخير من النافذة = 1% من متوسط ما قبله ، ولم يحدث بعد انفجار حجمي (ننتظر تأكيد السيولة).",
+      "levels": null,
+      "status": "forming"
+    },
+    {
+      "name": "double_bottom",
+      "name_ar": "قاع مزدوج (W)",
+      "tf": "4H",
+      "confidence": 0.6,
+      "bias": "bullish",
+      "description_ar": "قاع مزدوج: قاع 1.000 بتاريخ 2026-12-14 وقاع 0.950 بتاريخ 2026-12-16 بفارق 5.3%، وخط العنق عند 3.470 (265.2% فوق القاع). ننتظر إغلاقاً فوق 3.470 لتأكيد الاختراق.",
+      "levels": {
+        "bottom1": 1.0001,
+        "bottom2": 0.9501,
+        "neckline": 3.4699
+      },
+      "status": "forming"
+    }
+  ],
+  "h4": {
+    "available": true,
+    "last": 0.83,
+    "rsi": 31.9,
+    "trend": "down",
+    "ema20": 1.3869,
+    "ema50": 2.2429,
+    "rvol": 0.02,
+    "macd_hist": -0.02459,
+    "channel_broken": false,
+    "higher_lows": 3,
+    "bullish_divergence": false,
+    "aligned": false
+  },
+  "why_ar": [
+    "تقسيم عكسي 1-for-14.0845 منفّذ في 2026-11-23 (عمر 26 يوماً) — داخل نافذة الشهرين المطلوبة بالاستراتيجية.",
+    "افتتح يوم التقسيم على 2.33$ وصعد إلى 3.47$ (+48.9%) ثم فشل في الثبات فوق الصعود.",
+    "موجة هبوط 76.6% من القمة 3.47$ إلى القاع المرجعي 0.95$ بتاريخ 2026-12-16 — هبوط يتجاوز شرط 50% (سيناريو مثالي).",
+    "RSI وصل إلى 25.35 (تشبع بيعي و 2 جلسة تحت 30) والحالي 23.73 ولم يتأكد التحسّن بعد.",
+    "ثبات جلسة واحدة على القاع 0.95$ داخل نطاق 20.0% مع جفاف حجم (39% من المتوسط)، والقاع صامد.",
+    "الانطلاقة بعد الثبات: +-2.6% من إغلاق القاعدة (1.17$) إلى 1.14$ (2026-12-17) — أقل من المستهدف (20%) قليلاً.",
+    "أقرب مقاومة عند 1.14$ (تشكّلت 2026-12-16) — على 20.0% من الدعم الرئيسي، واختُبرها السعر في 2026-12-17 عند 1.14$ وتوقف عندها بفارق 0.0% ثم تراجع.",
+    "⚠ كسر الدعم الرئيسي إلى 0.8123$ دون استعادة — فشل التسلسل وإلغاء السيناريو.",
+    "حالة التسلسل: انطلاقة ضعيفة (+-3% — المستهدف ≈20%).",
+    "فريم 4 ساعات: الاتجاه هابط، RSI 31.9",
+    "عدد الأسهم 1.61M — الفلوت 461.4K سهم.",
+    "البيع المكشوف 6.8% من الفلوت (أيام التغطية 0.06).",
+    "أبرز نموذج فني: ديفرجنس إيجابي RSI — ديفرجنس إيجابي على RSI: السعر سجّل قاعاً أدنى بينما RSI سجّل قاعاً أعلى → تلاشي ضغط البيع.",
+    "أخبار سلبية: Auddia Announces Pricing of $1.7 Million Public Offering | Top US Stock Gainers and Decliners for Today's Session - ChartMill",
+    "محفزات إيجابية: Auddia Announces LT350’s Strategic Partnership with Black Box to Support U.S. De | Auddia Announces LT350 Agreement to Market AI Computing Capacity Across 400 Acre"
+  ],
+  "action_ar": "غير مؤهل حالياً — يبقى في الجدول العام كمستبعد، ولا توجد إشارة دخول أو توصية.",
+  "note_ar": "",
+  "phase_info": {
+    "key": "REJECTED",
+    "ar": "مستبعد",
+    "color": "#5b6472",
+    "desc": "لم يستوفِ شروط الاستراتيجية (راجع أسباب الاستبعاد)."
+  },
+  "phase_color": "#5b6472"
+}

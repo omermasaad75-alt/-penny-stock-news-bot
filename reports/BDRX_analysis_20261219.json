@@ -1,0 +1,1142 @@
+{
+  "symbol": "BDRX",
+  "name": "Biodexa Pharmaceuticals Plc",
+  "sector": "Healthcare",
+  "industry": "Biotechnology",
+  "exchange": "NCM",
+  "data_source": "live",
+  "price_source": "yahoo-finance",
+  "split_source": "yahoo-finance",
+  "fundamentals_source": "yahoo-finance",
+  "news_source": "rss:google+rss:yahoo+sec-edgar+yahoo-finance",
+  "synthetic": false,
+  "as_of": "2026-12-18",
+  "last_close": 2.27,
+  "change_pct": 131.16,
+  "dollar_volume": 6240156.0,
+  "rs_found": true,
+  "rs_date": "2026-10-26",
+  "rs_age_days": 54,
+  "rs_ratio_str": "1-for-8",
+  "rs_ratio": 8.0,
+  "rs_source": "yahoo-finance",
+  "rs_url": "",
+  "rs_open": 3.3,
+  "spike_high": 4.23,
+  "spike_pct": 28.1818,
+  "spike_date": "2026-10-28",
+  "decline_pct": -79.66903048635248,
+  "peak_date": "2026-10-28",
+  "bottom_price": 0.86,
+  "bottom_date": "2026-12-17",
+  "base_sessions": 1,
+  "base_high": 3.06,
+  "base_low": 0.86,
+  "base_range_pct": 255.8139,
+  "base_broken": false,
+  "volume_dryup": 165.92,
+  "atr_pct": 25.62,
+  "rsi_now": 48.14,
+  "rsi_trough": 27.19281360536479,
+  "rsi_trough_date": "2026-11-20",
+  "rsi_sessions_below_30": 4,
+  "rsi_recovered": true,
+  "above_ema9_sessions": 1,
+  "macd_turning": true,
+  "macd_hist": -0.04405,
+  "channel_slope_pct": -0.462,
+  "channel_upper": 3.5491,
+  "channel_broken": false,
+  "rvol": 14.77,
+  "higher_lows": 0,
+  "squeeze": false,
+  "lifecycle_stage": "المقاومة المختبرة بعيدة عن الدعم (أكثر من 28%)",
+  "lifecycle_ready": false,
+  "lifecycle_failed": false,
+  "lifecycle_checks": [
+    {
+      "key": "support_hold",
+      "ar": "ثبات على الدعم (أقلها 3 جلسات تداول)",
+      "std": "≥ 3 جلسات داخل ±9% حول الدعم دون كسره",
+      "ok": false,
+      "detail": "جلسة واحدة ثبات على الدعم 0.860",
+      "state": "active"
+    },
+    {
+      "key": "impulse",
+      "ar": "الانطلاقة بعد الثبات (≈20%)",
+      "std": "≥ 15% (المثالي 20%)",
+      "ok": true,
+      "detail": "+211.6% من 0.982 إلى 3.060",
+      "state": "ok"
+    },
+    {
+      "key": "resistance",
+      "ar": "اختبار مقاومة قريبة",
+      "std": "مقاومة ≤ 28% فوق الدعم",
+      "ok": false,
+      "detail": "أقرب مقاومة 3.060 (على 255.8% من الدعم 0.860) — توقف السعر عندها بفارق 0.0%",
+      "state": "pending"
+    },
+    {
+      "key": "pullback",
+      "ar": "العودة لاختبار الدعم الرئيسي",
+      "std": "ملامسة الدعم (تسامح 2%)",
+      "ok": false,
+      "detail": "لم تحدث موجة عائدة بعد",
+      "state": "pending"
+    },
+    {
+      "key": "sweep",
+      "ar": "سحب سيولة تحت الدعم ثم العودة فوقه (أو إعادة اختبار الدعم)",
+      "std": "كسر الدعم ≥ 1% ثم إغلاق فوقه",
+      "ok": false,
+      "detail": "لم يتحقق بعد",
+      "state": "pending"
+    },
+    {
+      "key": "reclaim",
+      "ar": "الاستقرار فوق الدعم بعد السحب",
+      "std": "≥ 1 إغلاق فوق الدعم +0.5%",
+      "ok": false,
+      "detail": "لا يوجد إغلاق استعادة بعد",
+      "state": "pending"
+    }
+  ],
+  "impulse_pct": 211.61,
+  "impulse_high": 3.06,
+  "impulse_date": "2026-12-18",
+  "resistance_level": 3.06,
+  "resistance_distance_pct": 255.81,
+  "resistance_date": "2026-12-18",
+  "pullback_type": null,
+  "pullback_low": null,
+  "pullback_date": null,
+  "sweep_low": null,
+  "sweep_depth_pct": null,
+  "sweep_date": null,
+  "reclaim_level": 0.8643,
+  "reclaim_sessions": 0,
+  "reclaim_date": null,
+  "support_level": 0.86,
+  "support_hold_ok": false,
+  "base_close": 0.982,
+  "lifecycle_sequence_ok": false,
+  "resistance_kind": "pivot",
+  "spark": [
+    3.384,
+    3.69,
+    3.93,
+    4.14,
+    3.9,
+    3.43,
+    2.8,
+    2.82,
+    2.69,
+    2.41,
+    2.48,
+    2.46,
+    2.46,
+    2.4,
+    2.38,
+    2.4,
+    2.24,
+    2.14,
+    2.035,
+    1.995,
+    1.875,
+    1.96,
+    2.6,
+    2.33,
+    2.252,
+    2.19,
+    2.05,
+    2.28,
+    2.25,
+    2.82,
+    2.7,
+    2.45,
+    2.895,
+    2.89,
+    2.96,
+    3.161,
+    1.87,
+    1.305,
+    0.982,
+    2.27
+  ],
+  "resistance_tested": false,
+  "resistance_stall_pct": 0.0,
+  "shares_out": 524240.0,
+  "float_shares": 91259.0,
+  "market_cap": 1190024.0,
+  "avg_volume": 326399.0,
+  "insider_pct": null,
+  "institutional_pct": 2.04,
+  "short_pct_float": 1.51,
+  "short_as_of": "1795996800",
+  "short_shares": 7925.0,
+  "days_to_cover": 0.04,
+  "short_change_pct": 37.8,
+  "short_volume_ratio": 0.53,
+  "short_source": "yahoo-finance+finra-regsho",
+  "catalysts": [
+    {
+      "symbol": "BDRX",
+      "date": "2026-12-18",
+      "type": "other",
+      "title": "European Equities Traded in the US as American Depositary Receipts Rise Friday",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "yahoo-finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/european-equities-traded-us-american-162203991.html"
+    },
+    {
+      "symbol": "BDRX",
+      "date": "2026-12-18",
+      "type": "other",
+      "title": "12 Health Care Stocks Moving In Friday's Pre-Market Session - Benzinga",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "rss:google",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNR2xtc2R2ajBRN1VNTXh5UFVNYTFvTFBsY3NoM1dMZWNqUlZqbkVJYmdRM2VnQkdyS1g0Vy1pSXIyTzJVb2xEdFlBd0xacTdqOHZzbHpvRnhjQjU1TkJOMzFmei1tM0FMQk5aaXNCeXNqY2JWZ0tIcTZhT0ZoelUySVpENnBtbWt2Ry1pTTE2QmhKRUZ1MmJ4WjRNcHA4aTM4amQ2UTBqY2RtSENldHZzMHExLTFUT1Br?oc=5"
+    },
+    {
+      "symbol": "BDRX",
+      "date": "2026-12-18",
+      "type": "offering",
+      "title": "Biodexa Proposes Offering of up to 2,076,124 Units | BDRX SEC Filing - Form F-1/A - StockTitan",
+      "sentiment": "negative",
+      "impact": "high",
+      "source": "rss:google",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOTUxObml5NktHQktsX1h3MVhKMVlKc1ZIanc3Z3RaWVcxcTJRSXBRV1gxN0VmUUJ0d1N0VnFOWDFaSjE1WDgybjQ2NkIwVk1LU3F4ZVMyTXE5a2ZtRVlsQVRyNHc4LVBnaG45dlFyMTRIQTJXN0ljSjBLM1NlUkNRcXBCaVd6M0locHAtV3dqbWV6Z0pucFJ0ZzAwQ1ZreC0xM0lmckZDaXdrTmYtc29BT19YcC1kTE00RnJUNTMxOTRtUXg2UDl6ZmZoaw?oc=5"
+    },
+    {
+      "symbol": "BDRX",
+      "date": "2026-12-18",
+      "type": "other",
+      "title": "12 Health Care Stocks Moving In Friday's Intraday Session - Benzinga",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "rss:google",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOcGRlem0wOEVlQlVSUkxCWG5EM3lNUU5xSmhPTFlfUzZXNXpScGpMMG1HaUcweHBYZ0IwRENDd3FBZldCR1dZeW1pazhPUGF0SFVFQ05lb2RKX1JmQmlCNU81a0tibVZMTkZWdnpxOC1odVF6VTlSWE0welY3SWp2S3VFUjNzZVZ2Z2ZtYjNLOS1ZbDRXakFRWlpGSUg0OUFxeE01UGI1NHY0OUJndjZva0hUZTJTQQ?oc=5"
+    },
+    {
+      "symbol": "BDRX",
+      "date": "2026-12-18",
+      "type": "other",
+      "title": "Why Biodexa Pharmaceuticals (NASDAQ:BDRX) Is Soaring Pre-Market After an ADR Ratio Change - kalkine.com",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "rss:google",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNUWQyXzhDbm14NTNJOERIODQ2Q3VfU2VIOHkyd2NsbG1iVThNeHFtM3ktb1ZUWVVTdlJINWJwVGR3ak5qZ1FhRDBkUlZtUU9GNnNiOWlRQmV6bGExX3YydTBSZ3QzU1A4M0QzX0xYaEFxcXFVOE05VE52QUxhMnBmZ0FCV1FTeDhzencycmhBSDhtLW5OUzFrNDRHb3FjQW5fNl83bWNOb2V6YWpLb0EwYkw2RkFILVlnZDRTVmFmWQ?oc=5"
+    },
+    {
+      "symbol": "BDRX",
+      "date": "2026-12-18",
+      "type": "other",
+      "title": "إفصاح SEC: F-1/A — AMENDMENT NO. 1",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "sec-edgar",
+      "url": "https://www.sec.gov/Archives/edgar/data/1643918/000121465926015626/z1217264f1a1.htm"
+    },
+    {
+      "symbol": "BDRX",
+      "date": "2026-12-17",
+      "type": "other",
+      "title": "ADR Ratio Change",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "rss:yahoo",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/adr-ratio-change-214800060.html?.tsrc=rss"
+    },
+    {
+      "symbol": "BDRX",
+      "date": "2026-12-17",
+      "type": "other",
+      "title": "Biodexa Pharmaceuticals PLC (BDRX) Sets 1-for-40 Reverse ADR Split - TradingView",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "rss:google",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOZnBtOHhrOFA4N0ZLSXRUTjhNUFotSjJVM2N0dkt4MnhiMmc3NGNSWldNeXlqcUk0MnlnMkZIWEhjZ05oUnVpYnloTzNJaDFuNlBpTkNjWHVBQ0w3MmZTdFJlWUFmeXNkSVlVWGd6cFYtNFVjSXJIb29XQUNsU2l4dEJUYnJkaDVLZ3RiZlliTkc3RHRtbml0Mk8xc1hxSlRwdURqTlNfdU1LVHVmYlBKSGJnRmpDclNlRnBueWNjM2NqVHFa?oc=5"
+    },
+    {
+      "symbol": "BDRX",
+      "date": "2026-12-17",
+      "type": "other",
+      "title": "BDRX Plans 1-for-40 ADR Ratio Change in January - GuruFocus",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "rss:google",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQZW1acWg1bEVLcTFOcVBqZUFmNXZBcmVHQWdWNnVaOEJpa09qcmRJSGhXUzE3QWRIU24za3NJamVvNFFpeUVOU3hKcUVkSmRjZ21FdUxyUklIRkF6QkxsS25YOUlNSEhXMlpvSEctVUNudkNOVWh0eDQ3a0dyc2dFV0dOZjJOTG15Qk5fRQ?oc=5"
+    },
+    {
+      "symbol": "BDRX",
+      "date": "2026-12-17",
+      "type": "other",
+      "title": "BDRX: SEC Form 6-K filed by Biodexa Pharmaceuticals plc American Depositary Shs - Quantisnow",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "rss:google",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOUzBqRGNzSUlKZmdoYUhCRXpPWXdKS3NTUGlfTzNzeG5aWkw5ejljbHd1cG9ieHZmNTBSQlc3WTdETXR1c3U3OFhFSzlFWlEzajlldXBsejVfcmFvUHhnbTd3Q1k4QWE4Z1BqZC01NFZWUVlGV1ZJQTBNaDB3dlZVdDFESnVheHRlZWREcVJyeWRNLWRmVkY3SzE2WDhIVVZxTDVNTEY2cklRd05MVFNheGFB?oc=5"
+    },
+    {
+      "symbol": "BDRX",
+      "date": "2026-12-17",
+      "type": "other",
+      "title": "Biodexa Pharmaceuticals Announces ADR Ratio Change to Maintain Nasdaq Compliance - Quiver Quantitative",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "rss:google",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxObV93MTdwcjhyWFF1MktFMDFJZERydmxxNTM1VFViTTZCdmk2Y3FkMGNmWHM1NmE5eGVLWFByYzdQTjFGUzRMeXVYd0p0MFJ1cU1uZUV2WGUxVjZnazNKWkI4RDVDa1hpZ2pOazdIeUlEdkljcXpZeUM1VTM3QjdKZ1hwSVZYWVJQLTJyaDk4bFljMU1tbXAybXUwa0R6cHdfekFKNU1ZZTktQk5LUXJoR0F2NA?oc=5"
+    },
+    {
+      "symbol": "BDRX",
+      "date": "2026-12-17",
+      "type": "other",
+      "title": "ADR Ratio Change - Quantisnow",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "rss:google",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBzcjNQaVphempRLXpPcEdJYlJjSjVmbVNQRkVkUWJKc1dvZ1FwbjE2ZDBVZTV3SjdLSFlodEk0cFVRcE9zN0RiTWViVUVQSXdXUWcwOF84MHkwMnZ1Y0hlWmFjZnRMcjhMYzFz?oc=5"
+    },
+    {
+      "symbol": "BDRX",
+      "date": "2026-12-17",
+      "type": "other",
+      "title": "Biodexa Sets 1-for-40 Reverse ADR Split via Ratio Change - StockTitan",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "rss:google",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE0wbG5rbGJnYmdBV3Nhc2ZzWGk2WVA0X0hjOXpxeGtFN1h6YTFBMFl6VkQxN2VqY3hZODE0TVJkWFl1OGJZS21CQ1VCVldWQTdsVmc2RGFWYmF1dWtuVXlxbWNmODFjMWM3YWhpLXhfM3RFUQ?oc=5"
+    },
+    {
+      "symbol": "BDRX",
+      "date": "2026-12-17",
+      "type": "other",
+      "title": "Biodexa Announces ADR Ratio Change to 1 per 16,000 Shares | BDRX SEC Filing - Form 6-K - StockTitan",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "rss:google",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOSVI1QlR4WXRmbWpZRl8xa1o4VGpFb1RhVk9VOWZqVDI4aFVSMGw0QzhpYzlCcVpqQkJ1ejktZy1yek9URFlYdkdaTURfYTJFYTVLR2lycEs1RF80NTlfZ3FoZ3JwemNvNUkyV2NHaEw5S1N0SXJHTDF4SFVkZWJwUVFFYi1DMlY1c2QySnIyXzE4Nm9LVUE2akxQR3A5cEtFa0dYYUJaTmNSUUkyV3UwN1oxeU5hd0VZM2FzNlJfYi0?oc=5"
+    },
+    {
+      "symbol": "BDRX",
+      "date": "2026-12-17",
+      "type": "other",
+      "title": "إفصاح SEC: 6-K",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "sec-edgar",
+      "url": "https://www.sec.gov/Archives/edgar/data/1643918/000121465926015591/o12162636k.htm"
+    },
+    {
+      "symbol": "BDRX",
+      "date": "2026-12-16",
+      "type": "clinical",
+      "title": "BDRX: Phase 3 SERENTA Trial Now Two-Thirds Enrolled; Futility Analysis Expected in Early 2027",
+      "sentiment": "positive",
+      "impact": "medium",
+      "source": "yahoo-finance",
+      "url": "https://finance.yahoo.com/healthcare/articles/bdrx-phase-3-serenta-trial-110900360.html"
+    },
+    {
+      "symbol": "BDRX",
+      "date": "2026-12-16",
+      "type": "other",
+      "title": "Biodexa Pharmaceuticals plc (BDRX) Stock Price, News & Analysis - StockTitan",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "rss:google",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBXR0NnbDdILVJfeVQ1TVpZMnc3eHl3VTh2cG1VQnpoY091aDQzMjd3RmxEMm01WDAxVnpPNndtdnJnamdJLVk2NTVTRDQ0Zkl4NE84?oc=5"
+    },
+    {
+      "symbol": "BDRX",
+      "date": "2026-12-14",
+      "type": "other",
+      "title": "Biodexa Provides Update on   Preparations for Phase 1 trial of MTX240 in GIST",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "rss:yahoo",
+      "url": "https://finance.yahoo.com/healthcare/articles/biodexa-provides-preparations-phase-1-133000648.html?.tsrc=rss"
+    },
+    {
+      "symbol": "BDRX",
+      "date": "2026-12-14",
+      "type": "other",
+      "title": "BDRX Prospectus Covers Up to 881.69 Million Shares for Stockholder Resale - GuruFocus",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "rss:google",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPUTc0N0xhWEdTLUZlYnk5RDk4OWpzQk4ySEJBVmFqU3Etb2MxVHVUa1FhdXhiUU5sa2hpRDJTN2JqdzJ1Z2tsSVQ3T25kRldpQnBMc19jNWNwQVFhYTc4U0h3OFlqWVp3aWdZbFBWOXJzLXF6ckRHM3l3VWg2T19oRFJEdWtJMDEzQlUzZG9RQ1k4ZVppWXFfUnJ3NmpudkdiMkI3UENpQ1RzNkZxN3RJTg?oc=5"
+    },
+    {
+      "symbol": "BDRX",
+      "date": "2026-12-14",
+      "type": "clinical",
+      "title": "Biodexa Reaches Broad FDA Alignment on MTX240 Phase 1 Design | BDRX SEC Filing - Form 6-K - StockTitan",
+      "sentiment": "positive",
+      "impact": "medium",
+      "source": "rss:google",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxONFZON2JQRV91X2JrSEc1RU1LUGM2QmtuVHdia2dvVy11d2ZBVThmSzZXLV84bkFNU2k5OVVwTEJzUWhtQUNTVDRkS1FhU3JZSDQ5amhmbWdoSjNBWkxHTWdQUTFTZ2lIS3ZWbDh0eTdScmFUREY3ekdzeVp5WHUyMEtKSl9jaXZZVFkzek9STDNOME42S1hvZ2pWTnlHSFc2eWtFWmtsWWxTYkRxY3l3SmpjUUktYVRvX0VnSHNjc1M?oc=5"
+    },
+    {
+      "symbol": "BDRX",
+      "date": "2026-12-14",
+      "type": "other",
+      "title": "إفصاح SEC: F-1 — ACE OFFERING",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "sec-edgar",
+      "url": "https://www.sec.gov/Archives/edgar/data/1643918/000121465926015434/b112266f1.htm"
+    },
+    {
+      "symbol": "BDRX",
+      "date": "2026-12-14",
+      "type": "other",
+      "title": "إفصاح SEC: F-1 — WARRANT EXCHANGE RESALE",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "sec-edgar",
+      "url": "https://www.sec.gov/Archives/edgar/data/1643918/000121465926015433/d1211261f1.htm"
+    },
+    {
+      "symbol": "BDRX",
+      "date": "2026-12-14",
+      "type": "other",
+      "title": "إفصاح SEC: 6-K — FORM 6-K",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "sec-edgar",
+      "url": "https://www.sec.gov/Archives/edgar/data/1643918/000117184326008029/f6k_121426.htm"
+    },
+    {
+      "symbol": "BDRX",
+      "date": "2026-12-11",
+      "type": "other",
+      "title": "European Equities Traded in the US as American Depositary Receipts Fall in Friday Trading, Shed Over 3% for Week",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "yahoo-finance",
+      "url": "https://finance.yahoo.com/markets/world-indices/articles/european-equities-traded-us-american-161157356.html"
+    },
+    {
+      "symbol": "BDRX",
+      "date": "2026-12-10",
+      "type": "other",
+      "title": "European Equities Traded in the US as American Depositary Receipts Tumble in Thursday Trading",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "yahoo-finance",
+      "url": "https://finance.yahoo.com/markets/world-indices/articles/european-equities-traded-us-american-164006274.html"
+    },
+    {
+      "symbol": "BDRX",
+      "date": "2026-12-04",
+      "type": "other",
+      "title": "European Equities Traded in the US as American Depositary Receipts Edge Higher in Friday Trading",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "yahoo-finance",
+      "url": "https://finance.yahoo.com/markets/world-indices/articles/european-equities-traded-us-american-161746960.html"
+    },
+    {
+      "symbol": "BDRX",
+      "date": "2026-12-01",
+      "type": "other",
+      "title": "European Equities Traded in the US as American Depositary Receipts Track Higher in Tuesday Trading",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "yahoo-finance",
+      "url": "https://finance.yahoo.com/markets/world-indices/articles/european-equities-traded-us-american-160749741.html"
+    },
+    {
+      "symbol": "BDRX",
+      "date": "2026-11-25",
+      "type": "other",
+      "title": "إفصاح SEC: DRS",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "sec-edgar",
+      "url": "https://www.sec.gov/Archives/edgar/data/1643918/000121465926014734/filename1.htm"
+    },
+    {
+      "symbol": "BDRX",
+      "date": "2026-11-24",
+      "type": "other",
+      "title": "European Equities Traded in the US as American Depositary Receipts Slip in Tuesday Trading",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "yahoo-finance",
+      "url": "https://finance.yahoo.com/markets/world-indices/articles/european-equities-traded-us-american-161635354.html"
+    },
+    {
+      "symbol": "BDRX",
+      "date": "2026-11-09",
+      "type": "other",
+      "title": "Biodexa provides R&D Update",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "rss:yahoo",
+      "url": "https://finance.yahoo.com/healthcare/articles/biodexa-provides-r-d-133000105.html?.tsrc=rss"
+    },
+    {
+      "symbol": "BDRX",
+      "date": "2026-11-04",
+      "type": "other",
+      "title": "European Equities Traded in the US as American Depositary Receipts Advance Sharply in Wednesday Trading",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "yahoo-finance",
+      "url": "https://finance.yahoo.com/markets/world-indices/articles/european-equities-traded-us-american-161339370.html"
+    },
+    {
+      "symbol": "BDRX",
+      "date": "2026-10-14",
+      "type": "offering",
+      "title": "إفصاح SEC: 424B3 — 333-279994",
+      "sentiment": "negative",
+      "impact": "high",
+      "source": "sec-edgar",
+      "url": "https://www.sec.gov/Archives/edgar/data/1643918/000121465926012866/bdrx1013263424b3_333279994.htm"
+    },
+    {
+      "symbol": "BDRX",
+      "date": "2026-10-14",
+      "type": "offering",
+      "title": "إفصاح SEC: 424B3 — PROSPECTUS SUPPLEMENT NO. 5",
+      "sentiment": "negative",
+      "impact": "high",
+      "source": "sec-edgar",
+      "url": "https://www.sec.gov/Archives/edgar/data/1643918/000121465926012864/bdrx1013261424b3_333272693.htm"
+    },
+    {
+      "symbol": "BDRX",
+      "date": "2026-10-14",
+      "type": "offering",
+      "title": "إفصاح SEC: 424B3 — 333-297473",
+      "sentiment": "negative",
+      "impact": "high",
+      "source": "sec-edgar",
+      "url": "https://www.sec.gov/Archives/edgar/data/1643918/000121465926012870/bdrx1013267424b3_333297473.htm"
+    },
+    {
+      "symbol": "BDRX",
+      "date": "2026-10-14",
+      "type": "offering",
+      "title": "إفصاح SEC: 424B3 — 333-284350 PROSPECTUS SUPPLEMENT NO. 5",
+      "sentiment": "negative",
+      "impact": "high",
+      "source": "sec-edgar",
+      "url": "https://www.sec.gov/Archives/edgar/data/1643918/000121465926012868/bdrx1013265424b3_333284350.htm"
+    },
+    {
+      "symbol": "BDRX",
+      "date": "2026-10-14",
+      "type": "offering",
+      "title": "إفصاح SEC: 424B3 — 333-281489",
+      "sentiment": "negative",
+      "impact": "high",
+      "source": "sec-edgar",
+      "url": "https://www.sec.gov/Archives/edgar/data/1643918/000121465926012867/bdrx1013264424b3_333281489.htm"
+    },
+    {
+      "symbol": "BDRX",
+      "date": "2026-10-14",
+      "type": "offering",
+      "title": "إفصاح SEC: 424B3 — 333-299106",
+      "sentiment": "negative",
+      "impact": "high",
+      "source": "sec-edgar",
+      "url": "https://www.sec.gov/Archives/edgar/data/1643918/000121465926012871/bdrx1013268424b3_333299106.htm"
+    },
+    {
+      "symbol": "BDRX",
+      "date": "2026-10-13",
+      "type": "clinical",
+      "title": "Biodexa Reaches 100-Patient Enrollment Milestone in Phase 3 Serenta Trial as Key Analysis Timeline Accelerates",
+      "sentiment": "positive",
+      "impact": "medium",
+      "source": "yahoo-finance",
+      "url": "https://investorshub.advfn.com/market-news/article/38006/biodexa-reaches-100-patient-enrollment-milestone-in-phase-3-serenta-trial-as-key-analysis-timeline-accelerates"
+    },
+    {
+      "symbol": "BDRX",
+      "date": "2026-10-13",
+      "type": "clinical",
+      "title": "Biodexa announces another Serenta milestone with 100 patients enrolled in its registrational Phase 3 trial in FAP",
+      "sentiment": "positive",
+      "impact": "medium",
+      "source": "rss:yahoo",
+      "url": "https://finance.yahoo.com/healthcare/articles/biodexa-announces-another-serenta-milestone-123000914.html?.tsrc=rss"
+    },
+    {
+      "symbol": "BDRX",
+      "date": "2026-10-06",
+      "type": "offering",
+      "title": "إفصاح SEC: 424B3",
+      "sentiment": "negative",
+      "impact": "high",
+      "source": "sec-edgar",
+      "url": "https://www.sec.gov/Archives/edgar/data/1643918/000121465926012602/b928263424b3.htm"
+    }
+  ],
+  "dilution": [
+    {
+      "symbol": "BDRX",
+      "kind": "news-offering",
+      "date": "2026-12-18",
+      "title": "Biodexa Proposes Offering of up to 2,076,124 Units | BDRX SEC Filing - Form F-1/A - StockTitan",
+      "severity": "high",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOTUxObml5NktHQktsX1h3MVhKMVlKc1ZIanc3Z3RaWVcxcTJRSXBRV1gxN0VmUUJ0d1N0VnFOWDFaSjE1WDgybjQ2NkIwVk1LU3F4ZVMyTXE5a2ZtRVlsQVRyNHc4LVBnaG45dlFyMTRIQTJXN0ljSjBLM1NlUkNRcXBCaVd6M0locHAtV3dqbWV6Z0pucFJ0ZzAwQ1ZreC0xM0lmckZDaXdrTmYtc29BT19YcC1kTE00RnJUNTMxOTRtUXg2UDl6ZmZoaw?oc=5",
+      "source": "rss:google"
+    },
+    {
+      "symbol": "BDRX",
+      "kind": "424B3",
+      "date": "2026-10-14",
+      "title": "إفصاح 424B3 — 333-279994",
+      "severity": "medium",
+      "url": "https://www.sec.gov/Archives/edgar/data/1643918/000121465926012866/bdrx1013263424b3_333279994.htm",
+      "source": "sec-edgar"
+    },
+    {
+      "symbol": "BDRX",
+      "kind": "424B3",
+      "date": "2026-10-14",
+      "title": "إفصاح 424B3 — PROSPECTUS SUPPLEMENT NO. 5",
+      "severity": "medium",
+      "url": "https://www.sec.gov/Archives/edgar/data/1643918/000121465926012864/bdrx1013261424b3_333272693.htm",
+      "source": "sec-edgar"
+    },
+    {
+      "symbol": "BDRX",
+      "kind": "424B3",
+      "date": "2026-10-14",
+      "title": "إفصاح 424B3 — 333-297473",
+      "severity": "medium",
+      "url": "https://www.sec.gov/Archives/edgar/data/1643918/000121465926012870/bdrx1013267424b3_333297473.htm",
+      "source": "sec-edgar"
+    },
+    {
+      "symbol": "BDRX",
+      "kind": "424B3",
+      "date": "2026-10-14",
+      "title": "إفصاح 424B3 — 333-284350 PROSPECTUS SUPPLEMENT NO. 5",
+      "severity": "medium",
+      "url": "https://www.sec.gov/Archives/edgar/data/1643918/000121465926012868/bdrx1013265424b3_333284350.htm",
+      "source": "sec-edgar"
+    },
+    {
+      "symbol": "BDRX",
+      "kind": "424B3",
+      "date": "2026-10-14",
+      "title": "إفصاح 424B3 — 333-281489",
+      "severity": "medium",
+      "url": "https://www.sec.gov/Archives/edgar/data/1643918/000121465926012867/bdrx1013264424b3_333281489.htm",
+      "source": "sec-edgar"
+    },
+    {
+      "symbol": "BDRX",
+      "kind": "424B3",
+      "date": "2026-10-14",
+      "title": "إفصاح 424B3 — 333-299106",
+      "severity": "medium",
+      "url": "https://www.sec.gov/Archives/edgar/data/1643918/000121465926012871/bdrx1013268424b3_333299106.htm",
+      "source": "sec-edgar"
+    },
+    {
+      "symbol": "BDRX",
+      "kind": "424B3",
+      "date": "2026-10-06",
+      "title": "إفصاح 424B3",
+      "severity": "medium",
+      "url": "https://www.sec.gov/Archives/edgar/data/1643918/000121465926012602/b928263424b3.htm",
+      "source": "sec-edgar"
+    },
+    {
+      "symbol": "BDRX",
+      "kind": "effectiveness",
+      "date": "2026-09-30",
+      "title": "إفصاح EFFECT",
+      "severity": "medium",
+      "url": "https://www.sec.gov/Archives/edgar/data/1643918/999999999526003123/xslEFFECTX01/primary_doc.xml",
+      "source": "sec-edgar"
+    },
+    {
+      "symbol": "BDRX",
+      "kind": "424B5",
+      "date": "2026-07-01",
+      "title": "إفصاح 424B5",
+      "severity": "high",
+      "url": "https://www.sec.gov/Archives/edgar/data/1643918/000121465926007998/g630263424b5.htm",
+      "source": "sec-edgar"
+    },
+    {
+      "symbol": "BDRX",
+      "kind": "424B3",
+      "date": "2026-02-04",
+      "title": "إفصاح 424B3 — PROSPECTUS SUPPLEMENT NO. 3",
+      "severity": "medium",
+      "url": "https://www.sec.gov/Archives/edgar/data/1643918/000121465926001148/w129265424b3.htm",
+      "source": "sec-edgar"
+    },
+    {
+      "symbol": "BDRX",
+      "kind": "424B3",
+      "date": "2026-02-04",
+      "title": "إفصاح 424B3 — PROSPECTUS SUPPLEMENT NO. 13",
+      "severity": "medium",
+      "url": "https://www.sec.gov/Archives/edgar/data/1643918/000121465926001144/o129263424b3.htm",
+      "source": "sec-edgar"
+    },
+    {
+      "symbol": "BDRX",
+      "kind": "424B3",
+      "date": "2026-02-04",
+      "title": "إفصاح 424B3 — SUPPLEMENT NO 13",
+      "severity": "medium",
+      "url": "https://www.sec.gov/Archives/edgar/data/1643918/000121465926001143/j129263424b3.htm",
+      "source": "sec-edgar"
+    },
+    {
+      "symbol": "BDRX",
+      "kind": "424B3",
+      "date": "2026-02-04",
+      "title": "إفصاح 424B3 — PROSPECTUS SUPPLEMENT NO. 2",
+      "severity": "medium",
+      "url": "https://www.sec.gov/Archives/edgar/data/1643918/000121465926001140/z129261424b3.htm",
+      "source": "sec-edgar"
+    },
+    {
+      "symbol": "BDRX",
+      "kind": "424B3",
+      "date": "2026-01-06",
+      "title": "إفصاح 424B3 — PROSPECTUS SUPPLEMENT NO. 12",
+      "severity": "medium",
+      "url": "https://www.sec.gov/Archives/edgar/data/1643918/000121465926000191/d16261424b3.htm",
+      "source": "sec-edgar"
+    },
+    {
+      "symbol": "BDRX",
+      "kind": "424B3",
+      "date": "2026-01-06",
+      "title": "إفصاح 424B3 — PROSPECTUS SUPPLEMENT NO. 1",
+      "severity": "medium",
+      "url": "https://www.sec.gov/Archives/edgar/data/1643918/000121465926000193/e16261424b3.htm",
+      "source": "sec-edgar"
+    },
+    {
+      "symbol": "BDRX",
+      "kind": "424B3",
+      "date": "2025-12-18",
+      "title": "إفصاح 424B3 — PROSPECTUS SUPPLEMENT NO. 11",
+      "severity": "medium",
+      "url": "https://www.sec.gov/Archives/edgar/data/1643918/000121465925018206/s1217250424b3.htm",
+      "source": "sec-edgar"
+    }
+  ],
+  "risk_flags": [
+    "⚠ طرح أسهم/تخفيف عالي الخطورة خلال 10 أيام: Biodexa Proposes Offering of up to 2,076,124 Units | BDRX SEC Filing -"
+  ],
+  "positive_news": [
+    {
+      "symbol": "BDRX",
+      "date": "2026-12-16",
+      "type": "clinical",
+      "title": "BDRX: Phase 3 SERENTA Trial Now Two-Thirds Enrolled; Futility Analysis Expected in Early 2027",
+      "sentiment": "positive",
+      "impact": "medium",
+      "source": "yahoo-finance",
+      "url": "https://finance.yahoo.com/healthcare/articles/bdrx-phase-3-serenta-trial-110900360.html"
+    },
+    {
+      "symbol": "BDRX",
+      "date": "2026-12-14",
+      "type": "clinical",
+      "title": "Biodexa Reaches Broad FDA Alignment on MTX240 Phase 1 Design | BDRX SEC Filing - Form 6-K - StockTitan",
+      "sentiment": "positive",
+      "impact": "medium",
+      "source": "rss:google",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxONFZON2JQRV91X2JrSEc1RU1LUGM2QmtuVHdia2dvVy11d2ZBVThmSzZXLV84bkFNU2k5OVVwTEJzUWhtQUNTVDRkS1FhU3JZSDQ5amhmbWdoSjNBWkxHTWdQUTFTZ2lIS3ZWbDh0eTdScmFUREY3ekdzeVp5WHUyMEtKSl9jaXZZVFkzek9STDNOME42S1hvZ2pWTnlHSFc2eWtFWmtsWWxTYkRxY3l3SmpjUUktYVRvX0VnSHNjc1M?oc=5"
+    },
+    {
+      "symbol": "BDRX",
+      "date": "2026-10-13",
+      "type": "clinical",
+      "title": "Biodexa Reaches 100-Patient Enrollment Milestone in Phase 3 Serenta Trial as Key Analysis Timeline Accelerates",
+      "sentiment": "positive",
+      "impact": "medium",
+      "source": "yahoo-finance",
+      "url": "https://investorshub.advfn.com/market-news/article/38006/biodexa-reaches-100-patient-enrollment-milestone-in-phase-3-serenta-trial-as-key-analysis-timeline-accelerates"
+    },
+    {
+      "symbol": "BDRX",
+      "date": "2026-10-13",
+      "type": "clinical",
+      "title": "Biodexa announces another Serenta milestone with 100 patients enrolled in its registrational Phase 3 trial in FAP",
+      "sentiment": "positive",
+      "impact": "medium",
+      "source": "rss:yahoo",
+      "url": "https://finance.yahoo.com/healthcare/articles/biodexa-announces-another-serenta-milestone-123000914.html?.tsrc=rss"
+    }
+  ],
+  "negative_news": [
+    {
+      "symbol": "BDRX",
+      "date": "2026-12-18",
+      "type": "offering",
+      "title": "Biodexa Proposes Offering of up to 2,076,124 Units | BDRX SEC Filing - Form F-1/A - StockTitan",
+      "sentiment": "negative",
+      "impact": "high",
+      "source": "rss:google",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOTUxObml5NktHQktsX1h3MVhKMVlKc1ZIanc3Z3RaWVcxcTJRSXBRV1gxN0VmUUJ0d1N0VnFOWDFaSjE1WDgybjQ2NkIwVk1LU3F4ZVMyTXE5a2ZtRVlsQVRyNHc4LVBnaG45dlFyMTRIQTJXN0ljSjBLM1NlUkNRcXBCaVd6M0locHAtV3dqbWV6Z0pucFJ0ZzAwQ1ZreC0xM0lmckZDaXdrTmYtc29BT19YcC1kTE00RnJUNTMxOTRtUXg2UDl6ZmZoaw?oc=5"
+    },
+    {
+      "symbol": "BDRX",
+      "date": "2026-10-14",
+      "type": "offering",
+      "title": "إفصاح SEC: 424B3 — 333-279994",
+      "sentiment": "negative",
+      "impact": "high",
+      "source": "sec-edgar",
+      "url": "https://www.sec.gov/Archives/edgar/data/1643918/000121465926012866/bdrx1013263424b3_333279994.htm"
+    },
+    {
+      "symbol": "BDRX",
+      "date": "2026-10-14",
+      "type": "offering",
+      "title": "إفصاح SEC: 424B3 — PROSPECTUS SUPPLEMENT NO. 5",
+      "sentiment": "negative",
+      "impact": "high",
+      "source": "sec-edgar",
+      "url": "https://www.sec.gov/Archives/edgar/data/1643918/000121465926012864/bdrx1013261424b3_333272693.htm"
+    },
+    {
+      "symbol": "BDRX",
+      "date": "2026-10-14",
+      "type": "offering",
+      "title": "إفصاح SEC: 424B3 — 333-297473",
+      "sentiment": "negative",
+      "impact": "high",
+      "source": "sec-edgar",
+      "url": "https://www.sec.gov/Archives/edgar/data/1643918/000121465926012870/bdrx1013267424b3_333297473.htm"
+    },
+    {
+      "symbol": "BDRX",
+      "date": "2026-10-14",
+      "type": "offering",
+      "title": "إفصاح SEC: 424B3 — 333-284350 PROSPECTUS SUPPLEMENT NO. 5",
+      "sentiment": "negative",
+      "impact": "high",
+      "source": "sec-edgar",
+      "url": "https://www.sec.gov/Archives/edgar/data/1643918/000121465926012868/bdrx1013265424b3_333284350.htm"
+    },
+    {
+      "symbol": "BDRX",
+      "date": "2026-10-14",
+      "type": "offering",
+      "title": "إفصاح SEC: 424B3 — 333-281489",
+      "sentiment": "negative",
+      "impact": "high",
+      "source": "sec-edgar",
+      "url": "https://www.sec.gov/Archives/edgar/data/1643918/000121465926012867/bdrx1013264424b3_333281489.htm"
+    },
+    {
+      "symbol": "BDRX",
+      "date": "2026-10-14",
+      "type": "offering",
+      "title": "إفصاح SEC: 424B3 — 333-299106",
+      "sentiment": "negative",
+      "impact": "high",
+      "source": "sec-edgar",
+      "url": "https://www.sec.gov/Archives/edgar/data/1643918/000121465926012871/bdrx1013268424b3_333299106.htm"
+    },
+    {
+      "symbol": "BDRX",
+      "date": "2026-10-06",
+      "type": "offering",
+      "title": "إفصاح SEC: 424B3",
+      "sentiment": "negative",
+      "impact": "high",
+      "source": "sec-edgar",
+      "url": "https://www.sec.gov/Archives/edgar/data/1643918/000121465926012602/b928263424b3.htm"
+    }
+  ],
+  "phase": 7,
+  "display_phase": 7,
+  "phase_key": "EXTENDED",
+  "phase_ar": "مرحلة التمدد — بعد الاختراق",
+  "eligible": true,
+  "watchlist": false,
+  "gam_candidate": false,
+  "gam_reasons": [],
+  "gam_rsi_scope": "current_scan_price_series",
+  "rejection_codes": [],
+  "rejections": [],
+  "core_filters": [
+    {
+      "key": "price",
+      "label_ar": "السعر ضمن نطاق البيني",
+      "rule_ar": "1$ ≤ آخر إغلاق ≤ 5$ (الحدان مشمولان)",
+      "value": 2.27,
+      "display": "2.2700$",
+      "ok": true,
+      "data_available": true,
+      "reason": ""
+    },
+    {
+      "key": "reverse_split",
+      "label_ar": "تقسيم عكسي منفّذ حديثاً",
+      "rule_ar": "تقسيم عكسي منفّذ خلال ≤ 60 يوماً وبعامل > 1",
+      "value": 54,
+      "display": "1-for-8 · 2026-10-26 · عمر 54 يوم",
+      "ok": true,
+      "data_available": true,
+      "reason": ""
+    },
+    {
+      "key": "decline",
+      "label_ar": "هبوط كافٍ من قمة ما بعد التقسيم",
+      "rule_ar": "هبوط ≥ 30% من أعلى قمة بعد التقسيم",
+      "value": -79.669,
+      "display": "79.67% من قمة ما بعد التقسيم · القمة 4.2300$",
+      "ok": true,
+      "data_available": true,
+      "reason": ""
+    },
+    {
+      "key": "rsi",
+      "label_ar": "تشبع بيعي أثناء تكوّن القاع",
+      "rule_ar": "RSI(14) < 30 أثناء تكوّن القاع",
+      "value": 27.1928,
+      "display": "أدنى RSI 27.19 (2026-11-20)",
+      "ok": true,
+      "data_available": true,
+      "reason": ""
+    },
+    {
+      "key": "short_shares",
+      "label_ar": "انخفاض الأسهم المكشوفة",
+      "rule_ar": "عدد الأسهم المكشوفة < 20,000 سهم (حصرياً)",
+      "value": 7925.0,
+      "display": "7,925 سهم",
+      "ok": true,
+      "data_available": true,
+      "reason": ""
+    }
+  ],
+  "notes": [
+    "حدث تاريخي متجاهَل: تقسيم عكسي عمره 257 يوماً (1-for-5) — خارج نافذة 60 يوماً المطلوبة",
+    "حدث تاريخي متجاهَل: تقسيم عكسي عمره 506 يوماً (1-for-10) — خارج نافذة 60 يوماً المطلوبة",
+    "حدث تاريخي متجاهَل: تقسيم عكسي عمره 806 يوماً (1-for-25) — خارج نافذة 60 يوماً المطلوبة",
+    "حدث تاريخي متجاهَل: تقسيم عكسي عمره 1263 يوماً (1-for-80) — خارج نافذة 60 يوماً المطلوبة",
+    "حدث تاريخي متجاهَل: تقسيم عكسي عمره 1363 يوماً (1-for-4) — خارج نافذة 60 يوماً المطلوبة",
+    "حدث تاريخي متجاهَل: تقسيم عكسي عمره 1545 يوماً (1-for-5) — خارج نافذة 60 يوماً المطلوبة",
+    "حدث تاريخي متجاهَل: تقسيم عكسي عمره 2482 يوماً (1-for-5) — خارج نافذة 60 يوماً المطلوبة",
+    "حدث تاريخي متجاهَل: تقسيم عكسي عمره 2812 يوماً (1-for-10) — خارج نافذة 60 يوماً المطلوبة",
+    "تسلسل «جاهز فنياً» قيد التكوّن — المقاومة المختبرة بعيدة عن الدعم (أكثر من 28%)",
+    "الثبات على القاع جلسة واحدة — لم يكتمل شرط 3 جلسات بعد (مرحلة تكوّن القاعدة)"
+  ],
+  "score": 40.0,
+  "grade": "D",
+  "breakdown": [
+    {
+      "key": "volume",
+      "ar": "جفاف الحجم",
+      "score": 100.0,
+      "weight": 25,
+      "detail": "أدنى جفاف مستخدم (3 جلسات / 20 سابقة): 0.10 · قاعدة القاع: 165.92 · آخر 3 جلسات: 72.40",
+      "points": 25.0
+    },
+    {
+      "key": "patterns",
+      "ar": "النماذج الفنية البديلة",
+      "score": 0.0,
+      "weight": 35,
+      "detail": "لا نموذج مؤكد/متكوّن — صفر نقاط؛ لا استبعاد",
+      "points": 0.0
+    },
+    {
+      "key": "support",
+      "ar": "اختبار الدعم وسحب السيولة",
+      "score": 60,
+      "weight": 25,
+      "detail": "اختبار دعم: لا · سحب واستعادة: نعم",
+      "points": 15.0
+    },
+    {
+      "key": "ema",
+      "ar": "تفاعل EMA 20 / 30 / 50",
+      "score": 0.0,
+      "weight": 15,
+      "detail": "EMA20: تحته / غير صاعد · EMA30: تحته / غير صاعد · EMA50: تحته / غير صاعد",
+      "points": 0.0
+    }
+  ],
+  "confirmations": [
+    "MACD يتجه للتحسّن",
+    "RSI خرج من التشبع البيعي وتحسّن",
+    "حجم نسبي 14.77x يدعم الحركة",
+    "انطلاقة +212% بعد الثبات (التسلسل قيد التكوين)"
+  ],
+  "levels": {
+    "trigger": 2.8375,
+    "entry_zone": [
+      2.2246,
+      2.8375
+    ],
+    "stop": 2.27,
+    "stop_pct": -20.0,
+    "stop_structural": 0.8084,
+    "stop_structural_pct": -71.51,
+    "targets": {
+      "t1_382": 2.1473,
+      "t2_618": 2.9427,
+      "t3_full": 4.23
+    },
+    "rr_t1": -1.22,
+    "rr_t2": 0.19,
+    "risk_per_share": 0.5675,
+    "reward_t2_per_share": 0.1052,
+    "atr_pct": 25.62,
+    "bottom": 0.86,
+    "peak": 4.23,
+    "last": 2.27,
+    "base_high": 3.06,
+    "ema9": 2.1021,
+    "ema20": 2.3085,
+    "support": 0.86,
+    "impulse_high": 3.06,
+    "resistance": 3.06,
+    "sweep_low": null,
+    "reclaim_level": 0.8643,
+    "position_note_ar": "مخاطرة السهم عالية (ATR 25.6%) — استخدم حجم مركز صغير؛ مثال: مخاطرة 0.5-1% من رأس المال لكل صفقة، والوقف عند 2.27$ (-20.0% من نقطة الدخول)."
+  },
+  "patterns_daily": [
+    {
+      "name": "volume_dryup",
+      "name_ar": "جفاف حجم ثم انفجار",
+      "tf": "1D",
+      "confidence": 0.9,
+      "bias": "bullish",
+      "description_ar": "جفاف الحجم: أدنى حجم في النصف الأخير من النافذة = 3% من متوسط ما قبله ، ثم انفجار حجمي الآن بحجم نسبي 14.8x → دخول مؤسسي محتمل.",
+      "levels": null,
+      "status": "confirmed"
+    },
+    {
+      "name": "descending_channel",
+      "name_ar": "قناة هابطة",
+      "tf": "1D",
+      "confidence": 0.65,
+      "bias": "bearish",
+      "description_ar": "قناة هابطة بانحدار -1.22% للشمعة (30 شمعة). سقف القناة عند 3.869 والسعر أسفله بفارق 41.3% — ننتظر اختراقاً بإغلاق.",
+      "levels": {
+        "channel_upper": 3.8694,
+        "channel_mid": 2.454,
+        "channel_lower": 1.5563
+      },
+      "status": "forming"
+    },
+    {
+      "name": "candlestick_reversal",
+      "name_ar": "شموع انعكاسية (نجمة الصباح)",
+      "tf": "1D",
+      "confidence": 0.55,
+      "bias": "bullish",
+      "description_ar": "ظهرت شموع انعكاسية إيجابية عند منطقة القاع بتاريخ 2026-12-18 — دليل دخول مشترين.",
+      "levels": null,
+      "status": "confirmed"
+    }
+  ],
+  "patterns_4h": [
+    {
+      "name": "candlestick_reversal",
+      "name_ar": "شموع انعكاسية (ابتلاع شرائي، نجمة الصباح)",
+      "tf": "4H",
+      "confidence": 0.7,
+      "bias": "bullish",
+      "description_ar": "ظهرت شموع انعكاسية إيجابية عند منطقة القاع بتاريخ 2026-12-17، 2026-12-18 — دليل دخول مشترين.",
+      "levels": null,
+      "status": "confirmed"
+    },
+    {
+      "name": "descending_channel",
+      "name_ar": "قناة هابطة",
+      "tf": "4H",
+      "confidence": 0.65,
+      "bias": "bearish",
+      "description_ar": "قناة هابطة بانحدار -1.14% للشمعة (30 شمعة). سقف القناة عند 4.089 والسعر أسفله بفارق 43.3% — ننتظر اختراقاً بإغلاق.",
+      "levels": {
+        "channel_upper": 4.0893,
+        "channel_mid": 2.3004,
+        "channel_lower": 1.2941
+      },
+      "status": "forming"
+    },
+    {
+      "name": "higher_lows",
+      "name_ar": "بنية قيعان صاعدة",
+      "tf": "4H",
+      "confidence": 0.55,
+      "bias": "bullish",
+      "description_ar": "بنية قيعان صاعدة: 1 قاع صاعد منذ بداية القاعدة (2.860 → 0.860) وهو أول دليل على انتقال العرض إلى الطلب.",
+      "levels": {
+        "first_low": 2.86,
+        "last_low": 0.8598
+      },
+      "status": "confirmed"
+    },
+    {
+      "name": "volume_dryup",
+      "name_ar": "جفاف حجم ثم انفجار",
+      "tf": "4H",
+      "confidence": 0.5,
+      "bias": "neutral",
+      "description_ar": "جفاف الحجم: أدنى حجم في النصف الأخير من النافذة = 66% من متوسط ما قبله ، ولم يحدث بعد انفجار حجمي (ننتظر تأكيد السيولة).",
+      "levels": null,
+      "status": "forming"
+    }
+  ],
+  "h4": {
+    "available": true,
+    "last": 2.32,
+    "rsi": 53.2,
+    "trend": "neutral",
+    "ema20": 2.0357,
+    "ema50": 2.2826,
+    "rvol": 0.46,
+    "macd_hist": 0.01204,
+    "channel_broken": false,
+    "higher_lows": 4,
+    "bullish_divergence": false,
+    "aligned": false
+  },
+  "why_ar": [
+    "تقسيم عكسي 1-for-8 منفّذ في 2026-10-26 (عمر 54 يوماً) — داخل نافذة الشهرين المطلوبة بالاستراتيجية.",
+    "افتتح يوم التقسيم على 3.3$ وصعد إلى 4.23$ (+28.2%) ثم فشل في الثبات فوق الصعود.",
+    "موجة هبوط 79.7% من القمة 4.23$ إلى القاع المرجعي 0.86$ بتاريخ 2026-12-17 — هبوط يتجاوز شرط 50% (سيناريو مثالي).",
+    "RSI وصل إلى 27.19 (تشبع بيعي و 4 جلسة تحت 30) والحالي 48.14 مع بدء التحسّن.",
+    "ثبات جلسة واحدة على القاع 0.86$ داخل نطاق 255.8% مع جفاف حجم (16592% من المتوسط)، والقاع صامد.",
+    "الانطلاقة بعد الثبات: +211.6% من إغلاق القاعدة (0.982$) إلى 3.06$ (2026-12-18) — أعلى من المستهدف قليلاً.",
+    "أقرب مقاومة عند 3.06$ (تشكّلت 2026-12-18) — على 255.8% من الدعم الرئيسي، واختُبرها السعر في 2026-12-18 عند 3.06$ وتوقف عندها بفارق 0.0% ثم تراجع.",
+    "حالة التسلسل: المقاومة المختبرة بعيدة عن الدعم (أكثر من 28%).",
+    "تأكيدات فنية: MACD يتجه للتحسّن، RSI خرج من التشبع البيعي وتحسّن، حجم نسبي 14.77x يدعم الحركة، انطلاقة +212% بعد الثبات (التسلسل قيد التكوين).",
+    "فريم 4 ساعات: الاتجاه عرضي، RSI 53.2",
+    "عدد الأسهم 524.2K — الفلوت 91.3K سهم.",
+    "البيع المكشوف 1.5% من الفلوت (أيام التغطية 0.04).",
+    "أبرز نموذج فني: جفاف حجم ثم انفجار — جفاف الحجم: أدنى حجم في النصف الأخير من النافذة = 3% من متوسط ما قبله ، ثم انفجار حجمي الآن بحجم نسبي 14.8x → دخول مؤسسي محتمل.",
+    "أخبار سلبية: Biodexa Proposes Offering of up to 2,076,124 Units | BDRX SEC Filing - Form F-1/ | إفصاح SEC: 424B3 — 333-279994",
+    "محفزات إيجابية: BDRX: Phase 3 SERENTA Trial Now Two-Thirds Enrolled; Futility Analysis Expected  | Biodexa Reaches Broad FDA Alignment on MTX240 Phase 1 Design | BDRX SEC Filing -"
+  ],
+  "action_ar": "ممتد بعد الاختراق: انتظر إعادة اختبار القاعدة أو استخدام حجم مركز أصغر بكثير.",
+  "note_ar": "",
+  "phase_info": {
+    "key": "EXTENDED",
+    "ar": "مرحلة التمدد — بعد الاختراق",
+    "color": "#8957e5",
+    "desc": "السهم ابتعد عن منطقة الارتكاز — الدخول يحتاج انتظار إعادة اختبار."
+  },
+  "phase_color": "#8957e5"
+}
