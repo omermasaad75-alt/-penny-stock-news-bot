@@ -1,5 +1,5 @@
 {
- "generated_at_riyadh": "2026-12-22 02:31",
+ "generated_at_riyadh": "2026-12-22 05:42",
  "mode": "live",
  "sources": {
   "mode_setting": "live",
@@ -10,14 +10,14 @@
     "name": "yahoo-finance",
     "ok": true,
     "detail": "",
-    "latency_ms": 82,
+    "latency_ms": 65,
     "source_kind": "live"
    },
    {
     "name": "sec-edgar",
     "ok": true,
     "detail": "",
-    "latency_ms": 197,
+    "latency_ms": 68,
     "source_kind": "live"
    },
    {
@@ -3288,7 +3288,7 @@
    "phase": 1,
    "score": 37.5,
    "grade": "D",
-   "last_close": 0.5172,
+   "last_close": 0.517,
    "eligible": false,
    "watchlist": false,
    "gam_candidate": false,
@@ -3304,7 +3304,7 @@
    "synthetic": false,
    "phase_ar": "مستبعد",
    "rejections": [
-    "سعر الإقفال 0.5172$ خارج نطاق الاستراتيجية (1.0$ - 5.0$)",
+    "سعر الإقفال 0.517$ خارج نطاق الاستراتيجية (1.0$ - 5.0$)",
     "الأسهم المكشوفة 122,457 ليست أقل من 20,000"
    ],
    "missing_step": null,
@@ -3360,7 +3360,7 @@
    "phase": 1,
    "score": 35.0,
    "grade": "D",
-   "last_close": 0.1759,
+   "last_close": 0.176,
    "eligible": false,
    "watchlist": false,
    "gam_candidate": false,
@@ -3368,7 +3368,7 @@
    "lifecycle_ready": false,
    "lifecycle_failed": false,
    "resistance_distance_pct": 16.67,
-   "impulse_pct": 12.22,
+   "impulse_pct": 13.23,
    "price_source": "yahoo-finance",
    "split_source": "yahoo-finance",
    "fundamentals_source": "yahoo-finance",
@@ -3376,7 +3376,7 @@
    "synthetic": false,
    "phase_ar": "مستبعد",
    "rejections": [
-    "سعر الإقفال 0.1759$ خارج نطاق الاستراتيجية (1.0$ - 5.0$)",
+    "سعر الإقفال 0.176$ خارج نطاق الاستراتيجية (1.0$ - 5.0$)",
     "الأسهم المكشوفة 313,147 ليست أقل من 20,000"
    ],
    "missing_step": null,
@@ -3408,7 +3408,7 @@
    "price_source": "yahoo-finance",
    "split_source": "yahoo-finance",
    "fundamentals_source": "yahoo-finance",
-   "news_source": "rss:google+rss:yahoo+sec-edgar+yahoo-finance",
+   "news_source": "rss:yahoo+sec-edgar+yahoo-finance",
    "synthetic": false,
    "phase_ar": "مستبعد",
    "rejections": [
@@ -3469,7 +3469,7 @@
    "phase": 2,
    "score": 25.0,
    "grade": "D",
-   "last_close": 0.6089,
+   "last_close": 0.609,
    "eligible": false,
    "watchlist": false,
    "gam_candidate": false,
@@ -3485,7 +3485,7 @@
    "synthetic": false,
    "phase_ar": "مستبعد",
    "rejections": [
-    "سعر الإقفال 0.6089$ خارج نطاق الاستراتيجية (1.0$ - 5.0$)",
+    "سعر الإقفال 0.609$ خارج نطاق الاستراتيجية (1.0$ - 5.0$)",
     "الأسهم المكشوفة 121,169 ليست أقل من 20,000"
    ],
    "missing_step": null,
@@ -3578,15 +3578,15 @@
    "phase": 2,
    "score": 25.0,
    "grade": "D",
-   "last_close": 0.1142,
+   "last_close": 0.11,
    "eligible": false,
    "watchlist": false,
    "gam_candidate": false,
    "gam_reasons": [],
    "lifecycle_ready": false,
    "lifecycle_failed": false,
-   "resistance_distance_pct": 18.4,
-   "impulse_pct": -1.33,
+   "resistance_distance_pct": 20.0,
+   "impulse_pct": -0.0,
    "price_source": "yahoo-finance",
    "split_source": "yahoo-finance",
    "fundamentals_source": "yahoo-finance",
@@ -3594,7 +3594,7 @@
    "synthetic": false,
    "phase_ar": "مستبعد",
    "rejections": [
-    "سعر الإقفال 0.1142$ خارج نطاق الاستراتيجية (1.0$ - 5.0$)",
+    "سعر الإقفال 0.11$ خارج نطاق الاستراتيجية (1.0$ - 5.0$)",
     "الأسهم المكشوفة 511,429 ليست أقل من 20,000"
    ],
    "missing_step": null,
@@ -3685,7 +3685,7 @@
    "phase": 3,
    "score": 22.3,
    "grade": "D",
-   "last_close": 0.7901,
+   "last_close": 0.79,
    "eligible": false,
    "watchlist": false,
    "gam_candidate": false,
@@ -3701,7 +3701,7 @@
    "synthetic": false,
    "phase_ar": "مستبعد",
    "rejections": [
-    "سعر الإقفال 0.7901$ خارج نطاق الاستراتيجية (1.0$ - 5.0$)",
+    "سعر الإقفال 0.79$ خارج نطاق الاستراتيجية (1.0$ - 5.0$)",
     "RSI لم ينزل تحت 30 (أدنى قيمة 34.60) — لا يوجد تشبع بيعي"
    ],
    "missing_step": null,
@@ -3751,18 +3751,18 @@
   },
   {
    "symbol": "BFLR",
-   "phase": 2,
+   "phase": 3,
    "score": 0.0,
    "grade": "D",
-   "last_close": 0.0037,
+   "last_close": 0.004,
    "eligible": false,
    "watchlist": false,
    "gam_candidate": false,
    "gam_reasons": [],
    "lifecycle_ready": false,
    "lifecycle_failed": false,
-   "resistance_distance_pct": null,
-   "impulse_pct": null,
+   "resistance_distance_pct": 0.0,
+   "impulse_pct": 0.0,
    "price_source": "yahoo-finance",
    "split_source": "yahoo-finance",
    "fundamentals_source": "yahoo-finance",
@@ -3770,7 +3770,7 @@
    "synthetic": false,
    "phase_ar": "مستبعد",
    "rejections": [
-    "سعر الإقفال 0.0037$ خارج نطاق الاستراتيجية (1.0$ - 5.0$)",
+    "سعر الإقفال 0.004$ خارج نطاق الاستراتيجية (1.0$ - 5.0$)",
     "الأسهم المكشوفة 74,135 ليست أقل من 20,000"
    ],
    "missing_step": null,
@@ -3790,7 +3790,7 @@
    "phase": 2,
    "score": 0.0,
    "grade": "D",
-   "last_close": 0.3721,
+   "last_close": 0.372,
    "eligible": false,
    "watchlist": false,
    "gam_candidate": false,
@@ -3806,7 +3806,7 @@
    "synthetic": false,
    "phase_ar": "مستبعد",
    "rejections": [
-    "سعر الإقفال 0.3721$ خارج نطاق الاستراتيجية (1.0$ - 5.0$)"
+    "سعر الإقفال 0.372$ خارج نطاق الاستراتيجية (1.0$ - 5.0$)"
    ],
    "missing_step": null,
    "sequence_done": null,
@@ -3860,7 +3860,7 @@
    "phase": 2,
    "score": 0.0,
    "grade": "D",
-   "last_close": 0.0141,
+   "last_close": 0.014,
    "eligible": false,
    "watchlist": false,
    "gam_candidate": false,
@@ -3876,7 +3876,7 @@
    "synthetic": false,
    "phase_ar": "مستبعد",
    "rejections": [
-    "سعر الإقفال 0.0141$ خارج نطاق الاستراتيجية (1.0$ - 5.0$)",
+    "سعر الإقفال 0.014$ خارج نطاق الاستراتيجية (1.0$ - 5.0$)",
     "الأسهم المكشوفة 29,216 ليست أقل من 20,000"
    ],
    "missing_step": null,
@@ -3896,15 +3896,15 @@
    "phase": 2,
    "score": 0.0,
    "grade": "D",
-   "last_close": 0.227,
+   "last_close": 0.23,
    "eligible": false,
    "watchlist": false,
    "gam_candidate": false,
    "gam_reasons": [],
    "lifecycle_ready": false,
    "lifecycle_failed": false,
-   "resistance_distance_pct": 41.32,
-   "impulse_pct": 34.25,
+   "resistance_distance_pct": 42.11,
+   "impulse_pct": 35.0,
    "price_source": "yahoo-finance",
    "split_source": "yahoo-finance",
    "fundamentals_source": "yahoo-finance",
@@ -3912,7 +3912,7 @@
    "synthetic": false,
    "phase_ar": "مستبعد",
    "rejections": [
-    "سعر الإقفال 0.227$ خارج نطاق الاستراتيجية (1.0$ - 5.0$)"
+    "سعر الإقفال 0.23$ خارج نطاق الاستراتيجية (1.0$ - 5.0$)"
    ],
    "missing_step": null,
    "sequence_done": null,
@@ -3966,7 +3966,7 @@
    "phase": 2,
    "score": 0.0,
    "grade": "D",
-   "last_close": 0.6006,
+   "last_close": 0.601,
    "eligible": false,
    "watchlist": false,
    "gam_candidate": false,
@@ -3982,7 +3982,7 @@
    "synthetic": false,
    "phase_ar": "مستبعد",
    "rejections": [
-    "سعر الإقفال 0.6006$ خارج نطاق الاستراتيجية (1.0$ - 5.0$)",
+    "سعر الإقفال 0.601$ خارج نطاق الاستراتيجية (1.0$ - 5.0$)",
     "RSI لم ينزل تحت 30 (أدنى قيمة 42.90) — لا يوجد تشبع بيعي"
    ],
    "missing_step": null,
@@ -4030,5 +4030,5 @@
    "detail": "معطّل — الوضع الحي لا يستخدم بيانات تجريبية"
   }
  ],
- "run_url": "https://github.com/omermasaad75-alt/-penny-stock-news-bot/actions/runs/50925713692"
+ "run_url": "https://github.com/omermasaad75-alt/-penny-stock-news-bot/actions/runs/50956227860"
 }
