@@ -1,5 +1,5 @@
 {
- "generated_at_riyadh": "2026-12-25 04:23",
+ "generated_at_riyadh": "2026-12-25 22:26",
  "mode": "live",
  "sources": {
   "mode_setting": "live",
@@ -10,14 +10,14 @@
     "name": "yahoo-finance",
     "ok": true,
     "detail": "",
-    "latency_ms": 88,
+    "latency_ms": 164,
     "source_kind": "live"
    },
    {
     "name": "sec-edgar",
     "ok": true,
     "detail": "",
-    "latency_ms": 120,
+    "latency_ms": 108,
     "source_kind": "live"
    },
    {
@@ -1023,7 +1023,7 @@
   "candidate_discovery": {
    "scope": "أسهم أمريكية (region=us) بسعر intraday > 0 وحتى 5$ عبر Yahoo Equity Screener، مرتبة بالنشاط — نطاق مقصود لأسهم البيني، وليس جرداً شاملاً لكل تقسيمات السوق",
    "price_ceiling": 5.0,
-   "total_matching_screener": 10580,
+   "total_matching_screener": 10574,
    "candidate_cap": 1000,
    "pages_fetched": 10,
    "truncated": true,
@@ -2038,7 +2038,7 @@
    "rows_after_split_filter": 25,
    "partial": true,
    "stop_reason": "all_candidates_checked",
-   "total_matching_screener": 10580,
+   "total_matching_screener": 10574,
    "price_ceiling": 5.0,
    "pages_fetched": 10,
    "discovery_truncated": true,
@@ -2088,34 +2088,35 @@
      ]
     },
     "rs_technically_excluded": {
-     "count": 22,
+     "count": 23,
      "symbols": [
       "HUBC",
+      "RIME",
       "CAN",
       "AXG",
       "ALBAF",
+      "IMCC",
       "OTTEF",
-      "RIME",
       "ACCH",
       "BFCH",
       "CRIS",
       "GMEX",
       "LOBO",
+      "PMAX",
       "SPRC",
       "SRTM",
       "WFF",
       "WHLR",
       "SXTC",
-      "IMCC",
       "CDT",
-      "DDC",
-      "NIVF"
+      "DDC"
      ]
     },
     "gam_candidates": {
-     "count": 1,
+     "count": 2,
      "symbols": [
-      "RETO"
+      "SGLY",
+      "JDZG"
      ]
     },
     "watchlist": {
@@ -3109,19 +3110,17 @@
  "summary": {
   "scanned": 25,
   "with_reverse_split": 25,
-  "eligible": 2,
+  "eligible": 0,
   "watchlist": 0,
-  "gam_candidates": 1,
+  "gam_candidates": 2,
   "ready": 0,
-  "failed": 2,
+  "failed": 4,
   "avg_score_watchlist": 0,
-  "top_symbol": "SGLY",
-  "eligible_symbols": [
+  "top_symbol": "",
+  "eligible_symbols": [],
+  "gam_symbols": [
    "SGLY",
    "JDZG"
-  ],
-  "gam_symbols": [
-   "RETO"
   ],
   "ready_symbols": []
  },
@@ -3144,18 +3143,18 @@
  "top": [
   {
    "symbol": "HUBC",
-   "phase": 3,
+   "phase": 2,
    "score": 63.2,
    "grade": "C",
-   "last_close": 0.102,
+   "last_close": 0.103,
    "eligible": false,
    "watchlist": false,
    "gam_candidate": false,
    "gam_reasons": [],
    "lifecycle_ready": false,
    "lifecycle_failed": false,
-   "resistance_distance_pct": 25.0,
-   "impulse_pct": 10.32,
+   "resistance_distance_pct": 19.54,
+   "impulse_pct": 1.96,
    "price_source": "yahoo-finance",
    "split_source": "yahoo-finance",
    "fundamentals_source": "yahoo-finance",
@@ -3163,7 +3162,7 @@
    "synthetic": false,
    "phase_ar": "مستبعد",
    "rejections": [
-    "سعر الإقفال 0.102$ خارج نطاق الاستراتيجية (1.0$ - 5.0$)",
+    "سعر الإقفال 0.103$ خارج نطاق الاستراتيجية (1.0$ - 5.0$)",
     "الأسهم المكشوفة 99,487 ليست أقل من 20,000"
    ],
    "missing_step": null,
@@ -3179,11 +3178,47 @@
    "rs_ratio": 20.0
   },
   {
-   "symbol": "CAN",
+   "symbol": "RIME",
    "phase": 2,
+   "score": 50.0,
+   "grade": "D",
+   "last_close": 0.11,
+   "eligible": false,
+   "watchlist": false,
+   "gam_candidate": false,
+   "gam_reasons": [],
+   "lifecycle_ready": false,
+   "lifecycle_failed": false,
+   "resistance_distance_pct": 20.0,
+   "impulse_pct": -0.0,
+   "price_source": "yahoo-finance",
+   "split_source": "yahoo-finance",
+   "fundamentals_source": "yahoo-finance",
+   "news_source": "rss:google+rss:yahoo+sec-edgar+yahoo-finance",
+   "synthetic": false,
+   "phase_ar": "مستبعد",
+   "rejections": [
+    "سعر الإقفال 0.11$ خارج نطاق الاستراتيجية (1.0$ - 5.0$)",
+    "الأسهم المكشوفة 511,429 ليست أقل من 20,000"
+   ],
+   "missing_step": null,
+   "sequence_done": null,
+   "core_price": null,
+   "core_reverse_split": null,
+   "core_decline": null,
+   "core_rsi": null,
+   "core_short_shares": null,
+   "short_shares": 511429.0,
+   "short_as_of": "1795996800",
+   "rs_date": "2026-11-23",
+   "rs_ratio": 10.0
+  },
+  {
+   "symbol": "CAN",
+   "phase": 7,
    "score": 40.0,
    "grade": "D",
-   "last_close": 1.45,
+   "last_close": 1.77,
    "eligible": false,
    "watchlist": false,
    "gam_candidate": false,
@@ -3219,13 +3254,13 @@
    "phase": 1,
    "score": 37.5,
    "grade": "D",
-   "last_close": 0.518,
+   "last_close": 0.143,
    "eligible": false,
    "watchlist": false,
    "gam_candidate": false,
    "gam_reasons": [],
    "lifecycle_ready": false,
-   "lifecycle_failed": false,
+   "lifecycle_failed": true,
    "resistance_distance_pct": 48.75,
    "impulse_pct": 15.09,
    "price_source": "yahoo-finance",
@@ -3235,7 +3270,7 @@
    "synthetic": false,
    "phase_ar": "مستبعد",
    "rejections": [
-    "سعر الإقفال 0.518$ خارج نطاق الاستراتيجية (1.0$ - 5.0$)",
+    "سعر الإقفال 0.143$ خارج نطاق الاستراتيجية (1.0$ - 5.0$)",
     "الأسهم المكشوفة 122,457 ليست أقل من 20,000"
    ],
    "missing_step": null,
@@ -3287,6 +3322,41 @@
    "rs_ratio": 1500.0
   },
   {
+   "symbol": "IMCC",
+   "phase": 3,
+   "score": 35.0,
+   "grade": "D",
+   "last_close": 0.281,
+   "eligible": false,
+   "watchlist": false,
+   "gam_candidate": false,
+   "gam_reasons": [],
+   "lifecycle_ready": false,
+   "lifecycle_failed": true,
+   "resistance_distance_pct": 68.33,
+   "impulse_pct": 158.06,
+   "price_source": "yahoo-finance",
+   "split_source": "yahoo-finance",
+   "fundamentals_source": "yahoo-finance",
+   "news_source": "rss:google+rss:yahoo+sec-edgar+yahoo-finance",
+   "synthetic": false,
+   "phase_ar": "مستبعد",
+   "rejections": [
+    "سعر الإقفال 0.281$ خارج نطاق الاستراتيجية (1.0$ - 5.0$)"
+   ],
+   "missing_step": null,
+   "sequence_done": null,
+   "core_price": null,
+   "core_reverse_split": null,
+   "core_decline": null,
+   "core_rsi": null,
+   "core_short_shares": null,
+   "short_shares": 13226.0,
+   "short_as_of": "1795996800",
+   "rs_date": "2026-11-23",
+   "rs_ratio": 3.0
+  },
+  {
    "symbol": "OTTEF",
    "phase": 1,
    "score": 35.0,
@@ -3323,47 +3393,11 @@
    "rs_ratio": 100.0
   },
   {
-   "symbol": "RIME",
-   "phase": 2,
-   "score": 35.0,
-   "grade": "D",
-   "last_close": 0.11,
-   "eligible": false,
-   "watchlist": false,
-   "gam_candidate": false,
-   "gam_reasons": [],
-   "lifecycle_ready": false,
-   "lifecycle_failed": false,
-   "resistance_distance_pct": 20.0,
-   "impulse_pct": -0.0,
-   "price_source": "yahoo-finance",
-   "split_source": "yahoo-finance",
-   "fundamentals_source": "yahoo-finance",
-   "news_source": "rss:google+rss:yahoo+sec-edgar+yahoo-finance",
-   "synthetic": false,
-   "phase_ar": "مستبعد",
-   "rejections": [
-    "سعر الإقفال 0.11$ خارج نطاق الاستراتيجية (1.0$ - 5.0$)",
-    "الأسهم المكشوفة 511,429 ليست أقل من 20,000"
-   ],
-   "missing_step": null,
-   "sequence_done": null,
-   "core_price": null,
-   "core_reverse_split": null,
-   "core_decline": null,
-   "core_rsi": null,
-   "core_short_shares": null,
-   "short_shares": 511429.0,
-   "short_as_of": "1795996800",
-   "rs_date": "2026-11-23",
-   "rs_ratio": 10.0
-  },
-  {
    "symbol": "ACCH",
-   "phase": 2,
+   "phase": 3,
    "score": 25.0,
    "grade": "D",
-   "last_close": 2.8,
+   "last_close": 2.32,
    "eligible": false,
    "watchlist": false,
    "gam_candidate": false,
@@ -3398,7 +3432,7 @@
    "phase": 7,
    "score": 25.0,
    "grade": "D",
-   "last_close": 0.13,
+   "last_close": 0.45,
    "eligible": false,
    "watchlist": false,
    "gam_candidate": false,
@@ -3414,7 +3448,7 @@
    "synthetic": false,
    "phase_ar": "مستبعد",
    "rejections": [
-    "سعر الإقفال 0.13$ خارج نطاق الاستراتيجية (1.0$ - 5.0$)",
+    "سعر الإقفال 0.45$ خارج نطاق الاستراتيجية (1.0$ - 5.0$)",
     "RSI لم ينزل تحت 30 (أدنى قيمة 49.39) — لا يوجد تشبع بيعي",
     "عدد الأسهم المكشوفة غير متاح/غير صالح؛ لا يمكن التحقق من شرط أقل من 20,000"
    ],
@@ -3435,15 +3469,15 @@
    "phase": 2,
    "score": 25.0,
    "grade": "D",
-   "last_close": 0.59,
+   "last_close": 0.76,
    "eligible": false,
    "watchlist": false,
    "gam_candidate": false,
    "gam_reasons": [],
    "lifecycle_ready": false,
    "lifecycle_failed": false,
-   "resistance_distance_pct": 32.81,
-   "impulse_pct": 16.44,
+   "resistance_distance_pct": 48.15,
+   "impulse_pct": 35.59,
    "price_source": "yahoo-finance",
    "split_source": "yahoo-finance",
    "fundamentals_source": "yahoo-finance",
@@ -3451,7 +3485,7 @@
    "synthetic": false,
    "phase_ar": "مستبعد",
    "rejections": [
-    "سعر الإقفال 0.59$ خارج نطاق الاستراتيجية (1.0$ - 5.0$)"
+    "سعر الإقفال 0.76$ خارج نطاق الاستراتيجية (1.0$ - 5.0$)"
    ],
    "missing_step": null,
    "sequence_done": null,
@@ -3467,18 +3501,18 @@
   },
   {
    "symbol": "GMEX",
-   "phase": 2,
+   "phase": 3,
    "score": 25.0,
    "grade": "D",
-   "last_close": 0.526,
+   "last_close": 0.465,
    "eligible": false,
    "watchlist": false,
    "gam_candidate": false,
    "gam_reasons": [],
    "lifecycle_ready": false,
    "lifecycle_failed": false,
-   "resistance_distance_pct": 20.17,
-   "impulse_pct": 18.95,
+   "resistance_distance_pct": 27.98,
+   "impulse_pct": 24.19,
    "price_source": "yahoo-finance",
    "split_source": "yahoo-finance",
    "fundamentals_source": "yahoo-finance",
@@ -3486,7 +3520,7 @@
    "synthetic": false,
    "phase_ar": "مستبعد",
    "rejections": [
-    "سعر الإقفال 0.526$ خارج نطاق الاستراتيجية (1.0$ - 5.0$)"
+    "سعر الإقفال 0.465$ خارج نطاق الاستراتيجية (1.0$ - 5.0$)"
    ],
    "missing_step": null,
    "sequence_done": null,
@@ -3505,7 +3539,7 @@
    "phase": 2,
    "score": 25.0,
    "grade": "D",
-   "last_close": 0.938,
+   "last_close": 0.951,
    "eligible": false,
    "watchlist": false,
    "gam_candidate": false,
@@ -3521,7 +3555,7 @@
    "synthetic": false,
    "phase_ar": "مستبعد",
    "rejections": [
-    "سعر الإقفال 0.938$ خارج نطاق الاستراتيجية (1.0$ - 5.0$)"
+    "سعر الإقفال 0.951$ خارج نطاق الاستراتيجية (1.0$ - 5.0$)"
    ],
    "missing_step": null,
    "sequence_done": null,
@@ -3536,26 +3570,29 @@
    "rs_ratio": 10.0
   },
   {
-   "symbol": "SGLY",
+   "symbol": "PMAX",
    "phase": 2,
    "score": 25.0,
    "grade": "D",
-   "last_close": 1.87,
-   "eligible": true,
+   "last_close": 0.821,
+   "eligible": false,
    "watchlist": false,
    "gam_candidate": false,
    "gam_reasons": [],
    "lifecycle_ready": false,
    "lifecycle_failed": false,
-   "resistance_distance_pct": 16.46,
-   "impulse_pct": 27.5,
+   "resistance_distance_pct": 17.43,
+   "impulse_pct": 3.27,
    "price_source": "yahoo-finance",
    "split_source": "yahoo-finance",
    "fundamentals_source": "yahoo-finance",
    "news_source": "rss:google+rss:yahoo+sec-edgar+yahoo-finance",
    "synthetic": false,
-   "phase_ar": "المرحلة 2 — موجة هبوط وتشبع بيعي",
-   "rejections": [],
+   "phase_ar": "مستبعد",
+   "rejections": [
+    "سعر الإقفال 0.821$ خارج نطاق الاستراتيجية (1.0$ - 5.0$)",
+    "RSI لم ينزل تحت 30 (أدنى قيمة 31.20) — لا يوجد تشبع بيعي"
+   ],
    "missing_step": null,
    "sequence_done": null,
    "core_price": null,
@@ -3563,17 +3600,17 @@
    "core_decline": null,
    "core_rsi": null,
    "core_short_shares": null,
-   "short_shares": 16176.0,
+   "short_shares": 705.0,
    "short_as_of": "1795996800",
-   "rs_date": "2026-11-27",
-   "rs_ratio": 10.0
+   "rs_date": "2026-12-17",
+   "rs_ratio": 4.0
   },
   {
    "symbol": "SPRC",
    "phase": 3,
    "score": 25.0,
    "grade": "D",
-   "last_close": 0.282,
+   "last_close": 0.264,
    "eligible": false,
    "watchlist": false,
    "gam_candidate": false,
@@ -3589,7 +3626,7 @@
    "synthetic": false,
    "phase_ar": "مستبعد",
    "rejections": [
-    "سعر الإقفال 0.282$ خارج نطاق الاستراتيجية (1.0$ - 5.0$)",
+    "سعر الإقفال 0.264$ خارج نطاق الاستراتيجية (1.0$ - 5.0$)",
     "الأسهم المكشوفة 57,350 ليست أقل من 20,000"
    ],
    "missing_step": null,
@@ -3609,7 +3646,7 @@
    "phase": 3,
    "score": 25.0,
    "grade": "D",
-   "last_close": 0.048,
+   "last_close": 0.043,
    "eligible": false,
    "watchlist": false,
    "gam_candidate": false,
@@ -3625,8 +3662,7 @@
    "synthetic": false,
    "phase_ar": "مستبعد",
    "rejections": [
-    "سعر الإقفال 0.048$ خارج نطاق الاستراتيجية (1.0$ - 5.0$)",
-    "الأسهم المكشوفة 33,288 ليست أقل من 20,000"
+    "سعر الإقفال 0.043$ خارج نطاق الاستراتيجية (1.0$ - 5.0$)"
    ],
    "missing_step": null,
    "sequence_done": null,
@@ -3635,7 +3671,7 @@
    "core_decline": null,
    "core_rsi": null,
    "core_short_shares": null,
-   "short_shares": 33288.0,
+   "short_shares": 1664.0,
    "short_as_of": "1795996800",
    "rs_date": "2026-11-23",
    "rs_ratio": 9.0
@@ -3645,7 +3681,7 @@
    "phase": 2,
    "score": 25.0,
    "grade": "D",
-   "last_close": 0.501,
+   "last_close": 0.479,
    "eligible": false,
    "watchlist": false,
    "gam_candidate": false,
@@ -3661,8 +3697,8 @@
    "synthetic": false,
    "phase_ar": "مستبعد",
    "rejections": [
-    "سعر الإقفال 0.501$ خارج نطاق الاستراتيجية (1.0$ - 5.0$)",
-    "RSI لم ينزل تحت 30 (أدنى قيمة 42.88) — لا يوجد تشبع بيعي"
+    "سعر الإقفال 0.479$ خارج نطاق الاستراتيجية (1.0$ - 5.0$)",
+    "RSI لم ينزل تحت 30 (أدنى قيمة 42.87) — لا يوجد تشبع بيعي"
    ],
    "missing_step": null,
    "sequence_done": null,
@@ -3681,7 +3717,7 @@
    "phase": 3,
    "score": 25.0,
    "grade": "D",
-   "last_close": 0.286,
+   "last_close": 0.232,
    "eligible": false,
    "watchlist": false,
    "gam_candidate": false,
@@ -3697,7 +3733,7 @@
    "synthetic": false,
    "phase_ar": "مستبعد",
    "rejections": [
-    "سعر الإقفال 0.286$ خارج نطاق الاستراتيجية (1.0$ - 5.0$)",
+    "سعر الإقفال 0.232$ خارج نطاق الاستراتيجية (1.0$ - 5.0$)",
     "الأسهم المكشوفة 203,474 ليست أقل من 20,000"
    ],
    "missing_step": null,
@@ -3714,10 +3750,10 @@
   },
   {
    "symbol": "SXTC",
-   "phase": 2,
+   "phase": 3,
    "score": 10.3,
    "grade": "D",
-   "last_close": 0.631,
+   "last_close": 0.411,
    "eligible": false,
    "watchlist": false,
    "gam_candidate": false,
@@ -3733,7 +3769,7 @@
    "synthetic": false,
    "phase_ar": "مستبعد",
    "rejections": [
-    "سعر الإقفال 0.631$ خارج نطاق الاستراتيجية (1.0$ - 5.0$)"
+    "سعر الإقفال 0.411$ خارج نطاق الاستراتيجية (1.0$ - 5.0$)"
    ],
    "missing_step": null,
    "sequence_done": null,
@@ -3748,19 +3784,21 @@
    "rs_ratio": 25.0
   },
   {
-   "symbol": "IMCC",
-   "phase": 3,
-   "score": 10.0,
+   "symbol": "SGLY",
+   "phase": 7,
+   "score": 7.0,
    "grade": "D",
-   "last_close": 0.31,
+   "last_close": 4.24,
    "eligible": false,
    "watchlist": false,
-   "gam_candidate": false,
-   "gam_reasons": [],
+   "gam_candidate": true,
+   "gam_reasons": [
+    "RSI لم ينزل تحت 30 (أدنى قيمة 57.65) — لا يوجد تشبع بيعي"
+   ],
    "lifecycle_ready": false,
    "lifecycle_failed": false,
-   "resistance_distance_pct": 68.33,
-   "impulse_pct": 158.06,
+   "resistance_distance_pct": null,
+   "impulse_pct": null,
    "price_source": "yahoo-finance",
    "split_source": "yahoo-finance",
    "fundamentals_source": "yahoo-finance",
@@ -3768,7 +3806,7 @@
    "synthetic": false,
    "phase_ar": "مستبعد",
    "rejections": [
-    "سعر الإقفال 0.31$ خارج نطاق الاستراتيجية (1.0$ - 5.0$)"
+    "RSI لم ينزل تحت 30 (أدنى قيمة 57.65) — لا يوجد تشبع بيعي"
    ],
    "missing_step": null,
    "sequence_done": null,
@@ -3777,17 +3815,17 @@
    "core_decline": null,
    "core_rsi": null,
    "core_short_shares": null,
-   "short_shares": 13226.0,
+   "short_shares": 16176.0,
    "short_as_of": "1795996800",
-   "rs_date": "2026-11-23",
-   "rs_ratio": 3.0
+   "rs_date": "2026-11-27",
+   "rs_ratio": 10.0
   },
   {
    "symbol": "CDT",
    "phase": 2,
    "score": 0.0,
    "grade": "D",
-   "last_close": 0.856,
+   "last_close": 0.693,
    "eligible": false,
    "watchlist": false,
    "gam_candidate": false,
@@ -3803,7 +3841,7 @@
    "synthetic": false,
    "phase_ar": "مستبعد",
    "rejections": [
-    "سعر الإقفال 0.856$ خارج نطاق الاستراتيجية (1.0$ - 5.0$)"
+    "سعر الإقفال 0.693$ خارج نطاق الاستراتيجية (1.0$ - 5.0$)"
    ],
    "missing_step": null,
    "sequence_done": null,
@@ -3822,7 +3860,7 @@
    "phase": 7,
    "score": 0.0,
    "grade": "D",
-   "last_close": 0.887,
+   "last_close": 0.9,
    "eligible": false,
    "watchlist": false,
    "gam_candidate": false,
@@ -3838,9 +3876,9 @@
    "synthetic": false,
    "phase_ar": "مستبعد",
    "rejections": [
-    "سعر الإقفال 0.887$ خارج نطاق الاستراتيجية (1.0$ - 5.0$)",
+    "سعر الإقفال 0.9$ خارج نطاق الاستراتيجية (1.0$ - 5.0$)",
     "RSI لم ينزل تحت 30 (أدنى قيمة 35.89) — لا يوجد تشبع بيعي",
-    "الأسهم المكشوفة 51,866 ليست أقل من 20,000"
+    "الأسهم المكشوفة 317,137 ليست أقل من 20,000"
    ],
    "missing_step": null,
    "sequence_done": null,
@@ -3849,32 +3887,36 @@
    "core_decline": null,
    "core_rsi": null,
    "core_short_shares": null,
-   "short_shares": 51866.0,
-   "short_as_of": "1795996800",
+   "short_shares": 317137.0,
+   "short_as_of": "1797292800",
    "rs_date": "2026-11-30",
    "rs_ratio": 8.0
   },
   {
    "symbol": "JDZG",
-   "phase": 7,
+   "phase": 2,
    "score": 0.0,
    "grade": "D",
-   "last_close": 1.48,
-   "eligible": true,
+   "last_close": 1.98,
+   "eligible": false,
    "watchlist": false,
-   "gam_candidate": false,
-   "gam_reasons": [],
+   "gam_candidate": true,
+   "gam_reasons": [
+    "الهبوط 19.8% أقل من الحد المطلوب 30.0%"
+   ],
    "lifecycle_ready": false,
    "lifecycle_failed": false,
-   "resistance_distance_pct": 60.35,
-   "impulse_pct": 60.0,
+   "resistance_distance_pct": null,
+   "impulse_pct": null,
    "price_source": "yahoo-finance",
    "split_source": "yahoo-finance",
    "fundamentals_source": "yahoo-finance",
    "news_source": "rss:google+rss:yahoo+sec-edgar+yahoo-finance",
    "synthetic": false,
-   "phase_ar": "مرحلة التمدد — بعد الاختراق",
-   "rejections": [],
+   "phase_ar": "مستبعد",
+   "rejections": [
+    "الهبوط 19.8% أقل من الحد المطلوب 30.0%"
+   ],
    "missing_step": null,
    "sequence_done": null,
    "core_price": null,
@@ -3889,10 +3931,10 @@
   },
   {
    "symbol": "NIVF",
-   "phase": 2,
+   "phase": 3,
    "score": 0.0,
    "grade": "D",
-   "last_close": 0.01,
+   "last_close": 0.007,
    "eligible": false,
    "watchlist": false,
    "gam_candidate": false,
@@ -3908,7 +3950,7 @@
    "synthetic": false,
    "phase_ar": "مستبعد",
    "rejections": [
-    "سعر الإقفال 0.01$ خارج نطاق الاستراتيجية (1.0$ - 5.0$)",
+    "سعر الإقفال 0.007$ خارج نطاق الاستراتيجية (1.0$ - 5.0$)",
     "الأسهم المكشوفة 29,216 ليست أقل من 20,000"
    ],
    "missing_step": null,
@@ -3959,11 +4001,11 @@
    "rs_ratio": 6.622516556291391
   },
   {
-   "symbol": "PMAX",
+   "symbol": "RETO",
    "phase": 2,
    "score": 0.0,
    "grade": "D",
-   "last_close": 0.796,
+   "last_close": 0.31,
    "eligible": false,
    "watchlist": false,
    "gam_candidate": false,
@@ -3979,45 +4021,8 @@
    "synthetic": false,
    "phase_ar": "مستبعد",
    "rejections": [
-    "سعر الإقفال 0.796$ خارج نطاق الاستراتيجية (1.0$ - 5.0$)",
-    "RSI لم ينزل تحت 30 (أدنى قيمة 31.20) — لا يوجد تشبع بيعي"
-   ],
-   "missing_step": null,
-   "sequence_done": null,
-   "core_price": null,
-   "core_reverse_split": null,
-   "core_decline": null,
-   "core_rsi": null,
-   "core_short_shares": null,
-   "short_shares": 705.0,
-   "short_as_of": "1795996800",
-   "rs_date": "2026-12-17",
-   "rs_ratio": 4.0
-  },
-  {
-   "symbol": "RETO",
-   "phase": 2,
-   "score": 0.0,
-   "grade": "D",
-   "last_close": 5.0,
-   "eligible": false,
-   "watchlist": false,
-   "gam_candidate": true,
-   "gam_reasons": [
-    "RSI لم ينزل تحت 30 (أدنى قيمة 41.90) — لا يوجد تشبع بيعي"
-   ],
-   "lifecycle_ready": false,
-   "lifecycle_failed": false,
-   "resistance_distance_pct": null,
-   "impulse_pct": null,
-   "price_source": "yahoo-finance",
-   "split_source": "yahoo-finance",
-   "fundamentals_source": "yahoo-finance",
-   "news_source": "rss:google+rss:yahoo+sec-edgar+yahoo-finance",
-   "synthetic": false,
-   "phase_ar": "مستبعد",
-   "rejections": [
-    "RSI لم ينزل تحت 30 (أدنى قيمة 41.90) — لا يوجد تشبع بيعي"
+    "سعر الإقفال 0.31$ خارج نطاق الاستراتيجية (1.0$ - 5.0$)",
+    "RSI لم ينزل تحت 30 (أدنى قيمة 41.75) — لا يوجد تشبع بيعي"
    ],
    "missing_step": null,
    "sequence_done": null,
@@ -4064,5 +4069,5 @@
    "detail": "معطّل — الوضع الحي لا يستخدم بيانات تجريبية"
   }
  ],
- "run_url": "https://github.com/omermasaad75-alt/-penny-stock-news-bot/actions/runs/51701058941"
+ "run_url": "https://github.com/omermasaad75-alt/-penny-stock-news-bot/actions/runs/51836228889"
 }
