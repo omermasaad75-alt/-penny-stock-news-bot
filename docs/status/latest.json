@@ -1,5 +1,5 @@
 {
- "generated_at_riyadh": "2026-12-26 00:55",
+ "generated_at_riyadh": "2026-12-26 04:13",
  "mode": "live",
  "sources": {
   "mode_setting": "live",
@@ -10,14 +10,14 @@
     "name": "yahoo-finance",
     "ok": true,
     "detail": "",
-    "latency_ms": 90,
+    "latency_ms": 79,
     "source_kind": "live"
    },
    {
     "name": "sec-edgar",
     "ok": true,
     "detail": "",
-    "latency_ms": 318,
+    "latency_ms": 351,
     "source_kind": "live"
    },
    {
@@ -469,7 +469,7 @@
    "UNVC": "لا تقسيم عكسي منفّذ مؤكّد خلال آخر 60 يوماً",
    "LIDR": "لا تقسيم عكسي منفّذ مؤكّد خلال آخر 60 يوماً",
    "IPKL": "لا تقسيم عكسي منفّذ مؤكّد خلال آخر 60 يوماً",
-   "HMLA": "لا تقسيم عكسي منفّذ مؤكّد خلال آخر 60 يوماً",
+   "HMLA": "الأسعار قديمة — الرمز غير متداول حالياً أو المزوّد متأخر",
    "INDI": "لا تقسيم عكسي منفّذ مؤكّد خلال آخر 60 يوماً",
    "SHMD": "لا تقسيم عكسي منفّذ مؤكّد خلال آخر 60 يوماً",
    "SANA": "لا تقسيم عكسي منفّذ مؤكّد خلال آخر 60 يوماً",
@@ -1476,7 +1476,6 @@
    "UNVC",
    "LIDR",
    "IPKL",
-   "HMLA",
    "INDI",
    "SHMD",
    "SANA",
@@ -2049,12 +2048,13 @@
      "symbols": []
     },
     "no_data": {
-     "count": 9,
+     "count": 10,
      "symbols": [
       "BOLD",
       "LVWR",
       "CHMI",
       "XRXDW",
+      "HMLA",
       "BACCR",
       "HTZWW",
       "SKYD-WT",
@@ -2063,7 +2063,7 @@
      ]
     },
     "no_recent_split": {
-     "count": 966,
+     "count": 965,
      "symbols": [
       "FBLG",
       "TEAD",
@@ -2556,7 +2556,7 @@
   "UNVC": "لا تقسيم عكسي منفّذ مؤكّد خلال آخر 60 يوماً",
   "LIDR": "لا تقسيم عكسي منفّذ مؤكّد خلال آخر 60 يوماً",
   "IPKL": "لا تقسيم عكسي منفّذ مؤكّد خلال آخر 60 يوماً",
-  "HMLA": "لا تقسيم عكسي منفّذ مؤكّد خلال آخر 60 يوماً",
+  "HMLA": "الأسعار قديمة — الرمز غير متداول حالياً أو المزوّد متأخر",
   "INDI": "لا تقسيم عكسي منفّذ مؤكّد خلال آخر 60 يوماً",
   "SHMD": "لا تقسيم عكسي منفّذ مؤكّد خلال آخر 60 يوماً",
   "SANA": "لا تقسيم عكسي منفّذ مؤكّد خلال آخر 60 يوماً",
@@ -3338,7 +3338,7 @@
    "price_source": "yahoo-finance",
    "split_source": "yahoo-finance",
    "fundamentals_source": "yahoo-finance",
-   "news_source": "rss:google+rss:yahoo+sec-edgar+yahoo-finance",
+   "news_source": "rss:yahoo+sec-edgar+yahoo-finance",
    "synthetic": false,
    "phase_ar": "مستبعد",
    "rejections": [
@@ -4069,5 +4069,5 @@
    "detail": "معطّل — الوضع الحي لا يستخدم بيانات تجريبية"
   }
  ],
- "run_url": "https://github.com/omermasaad75-alt/-penny-stock-news-bot/actions/runs/51853655695"
+ "run_url": "https://github.com/omermasaad75-alt/-penny-stock-news-bot/actions/runs/51875888526"
 }
