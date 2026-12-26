@@ -1,0 +1,997 @@
+{
+  "symbol": "JDZG",
+  "name": "JIADE Limited",
+  "sector": "Consumer Defensive",
+  "industry": "Education & Training Services",
+  "exchange": "NCM",
+  "data_source": "live",
+  "price_source": "yahoo-finance",
+  "split_source": "yahoo-finance",
+  "fundamentals_source": "yahoo-finance",
+  "news_source": "rss:google+rss:yahoo+sec-edgar+yahoo-finance",
+  "synthetic": false,
+  "as_of": "2026-12-24",
+  "last_close": 1.98,
+  "change_pct": 33.78,
+  "dollar_volume": 3953942.0,
+  "rs_found": true,
+  "rs_date": "2026-12-11",
+  "rs_age_days": 15,
+  "rs_ratio_str": "1-for-20",
+  "rs_ratio": 20.0,
+  "rs_source": "yahoo-finance",
+  "rs_url": "",
+  "rs_open": 1.57,
+  "spike_high": 2.07,
+  "spike_pct": 31.8471,
+  "spike_date": "2026-12-24",
+  "decline_pct": -19.806762311296588,
+  "peak_date": "2026-12-24",
+  "bottom_price": 1.66,
+  "bottom_date": "2026-12-24",
+  "base_sessions": 0,
+  "base_high": 1.66,
+  "base_low": 1.66,
+  "base_range_pct": 0.0,
+  "base_broken": false,
+  "volume_dryup": 6.808,
+  "atr_pct": 74.03,
+  "rsi_now": 24.94,
+  "rsi_trough": 24.93811696707266,
+  "rsi_trough_date": "2026-12-24",
+  "rsi_sessions_below_30": 1,
+  "rsi_recovered": false,
+  "above_ema9_sessions": 2,
+  "macd_turning": false,
+  "macd_hist": 2.20433,
+  "channel_slope_pct": -2.934,
+  "channel_upper": 2.6946,
+  "channel_broken": false,
+  "rvol": 4.25,
+  "higher_lows": 0,
+  "squeeze": true,
+  "lifecycle_stage": "بانتظار جلسات ما بعد الثبات",
+  "lifecycle_ready": false,
+  "lifecycle_failed": false,
+  "lifecycle_checks": [],
+  "impulse_pct": null,
+  "impulse_high": null,
+  "impulse_date": null,
+  "resistance_level": null,
+  "resistance_distance_pct": null,
+  "resistance_date": null,
+  "pullback_type": null,
+  "pullback_low": null,
+  "pullback_date": null,
+  "sweep_low": null,
+  "sweep_depth_pct": null,
+  "sweep_date": null,
+  "reclaim_level": null,
+  "reclaim_sessions": 0,
+  "reclaim_date": null,
+  "support_level": null,
+  "support_hold_ok": false,
+  "base_close": 1.98,
+  "lifecycle_sequence_ok": false,
+  "resistance_kind": null,
+  "spark": [
+    31.8,
+    18.72,
+    10.52,
+    7.0,
+    6.04,
+    7.9,
+    4.2,
+    5.0,
+    4.22,
+    4.2,
+    3.84,
+    3.68,
+    2.78,
+    2.68,
+    2.4,
+    2.28,
+    1.88,
+    1.88,
+    1.64,
+    2.18,
+    1.64,
+    1.68,
+    1.66,
+    1.68,
+    1.68,
+    2.02,
+    2.22,
+    2.0,
+    1.7,
+    1.44,
+    1.66,
+    1.45,
+    1.36,
+    1.3,
+    1.22,
+    1.08,
+    1.0,
+    1.07,
+    1.48,
+    1.98
+  ],
+  "resistance_tested": false,
+  "resistance_stall_pct": null,
+  "shares_out": 590199.0,
+  "float_shares": 263750.0,
+  "market_cap": 1197721.0,
+  "avg_volume": 1140529.0,
+  "insider_pct": 0.04,
+  "institutional_pct": 0.64,
+  "short_pct_float": 1.74,
+  "short_as_of": "1795996800",
+  "short_shares": 439.7,
+  "days_to_cover": 0.01,
+  "short_change_pct": -81.4,
+  "short_volume_ratio": 0.489,
+  "short_source": "yahoo-finance+finra-regsho",
+  "catalysts": [
+    {
+      "symbol": "JDZG",
+      "date": "2026-12-24",
+      "type": "other",
+      "title": "Morning Market Movers: EHGO, JDZG, RGP, CMRC See Big Swings - RTTNews",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "rss:google",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPeW9TSjBBWlRTUk90R3J5bXBYcUhjTHdVdzlwcDJLM25fenlsYU53cllxbXV1STFseTFoWldaeGdsbS12YlJnLWZ3R251ZEVNaW1hWDZUdlN5Unk5c1pBOURxcDI1NHp0bVduNm1LYnk3NmhuOTJTNzJ0QXhmLXNNaGRmd0I1bVlvUkctVkdGS09mN3daWF9B?oc=5"
+    },
+    {
+      "symbol": "JDZG",
+      "date": "2026-12-23",
+      "type": "other",
+      "title": "Why Has JIADE (NASDAQ:JDZG) Jumped 32% Premarket Without Any Company News? - Kalkine",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "rss:google",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPS2JqNDVrYWVHMTFaSkQyODVqMTNWOFZZSXFidUNCempWeW02VG42NkZOS281bkt6VFNUQTZHdTFJR1lpSzZhUk9vR244RncxbnN1VWJOZjNlLUlrV092MWc2ZWNGMFVOTXVOT3lGTnpCaXN5VjIzVXpZM1F6cnViMTFRZ0htbmlmYm5EM0gwWGY4UUNzakJrUXZGV1hKdldQNXRRYkhUWmZqQQ?oc=5"
+    },
+    {
+      "symbol": "JDZG",
+      "date": "2026-12-23",
+      "type": "other",
+      "title": "Trending Stocks Today | HeartCore Enterprises Shoots up 129.61% Pre-Market - Moomoo",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "rss:google",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNTG1KamVpbUEwbS1hOHl4WExpejA5Y1V6dGZ5UHdxcjY0ZFhrZXRiV2JWZVc1czNaMnl6dVAyUllpdzlINDAyejZHRTB0LU1OMmJiLS1XRGdyUnVoUV9KZTlLOXA0MlJkYW9KVmlJQlpfUDB2eUlDR29xSkZPNkZwTGxpTVlmTE9UaGx0Q05tT0JvSE51dzV1NFRlOEJOR3FDQkZ6T3NoWjhzVlBZ?oc=5"
+    },
+    {
+      "symbol": "JDZG",
+      "date": "2026-12-23",
+      "type": "other",
+      "title": "Why Has JIADE (NASDAQ:JDZG) Climbed 32% Before the Open Without Any News? - kalkine.ca",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "rss:google",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQZUpFeDA3UHI2YmtjNENzdGNkWW9oWWtfZl9Qd3BCTHRsY1NLaGRCZXkzaHlOaEJmUkx6emk3MkN2dDAxRDN4UmItcW9tZkFfRkRodkltaUhrRGF4VFhjZm05bVZadXBIQUlBUHljVTVaT2M5eno2SVNqY3NEc0tYRzhwaWNoLXBWSC1xemkyY3lSV0N5aW0xYjVkeG01bzAwbXNF?oc=5"
+    },
+    {
+      "symbol": "JDZG",
+      "date": "2026-12-23",
+      "type": "other",
+      "title": "Morning Market Movers: HTCR, JDZG, RETO, VCIG See Big Swings - RTTNews",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "rss:google",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNU21CNDFOOUVFdExoLS1ONGFORGd4cy1hSlhMOGhmTk02ZHBkUHYzbWk3d1diRTNrcGpHV1JOeTRVeUJTUEhiUTh2N2NKbHVvcjZySUl1ZlJtMXBMUFZKTFBxOXo5c3pKLW5iTm1pRS1ReThRenpvbUNMOUtvc3MxSDZQOHFFTHc2Tm1lc0cycWhPN2tMTUhHeg?oc=5"
+    },
+    {
+      "symbol": "JDZG",
+      "date": "2026-12-22",
+      "type": "other",
+      "title": "JIADE LIMITED Market Cap – NASDAQ:JDZG - TradingView",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "rss:google",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBQV0xsNWhVN0hyZTc1VjlTOWpGcllOcFJUbWNrSDQ5ekx0MVhSX2s0amVJWWJCQlIzLU5iQ3lFaGlPQzBINmVHUTZIM0tPTjlsdy1PbzR5LUJVeE9FZUc0WWlnLUdaRTlob013bHR2azZzN0Z0ejhJeFd3?oc=5"
+    },
+    {
+      "symbol": "JDZG",
+      "date": "2026-12-22",
+      "type": "other",
+      "title": "Morning Market Movers: VBIO, DGNX, PEPG, JDZG See Big Swings - RTTNews",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "rss:google",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQbHd0ZU85cDI2LURRR3p2Y2xhNE5oYnNRb2lxMEtzN3JtRWcyenE3X0NTSXlXOHkzZG5OM0dDaVpvSXJMS2x4cXAxY0hESHdNeVByVDZUYlJfQUZVNDgyQUFiV0VFNTFIZkJVVHlabVpheV9pY2V4VkxPV2M2UWhhbVJoekdTYnNTdzVsM0NXRDFuajd1Y3BlVQ?oc=5"
+    },
+    {
+      "symbol": "JDZG",
+      "date": "2026-12-19",
+      "type": "other",
+      "title": "JIADE Limited Stock Price Prediction: Today, Tomorrow, Next Week (JDZG) - Traders Union",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "rss:google",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFA3YTJtZ254RVNGWm1rY2cyd3ZXSWRrUmZ4Zkw3aDlGd0hYMG9ranoyTjFkSDdhUjZFelphb21zcVpLRGZxWU1rdVJ2ZXRTRFZZT1Z0SF9DN1YxM2wxV25hbUtGLWplX0RCM1pyZVcwWnQtSTFSRTViRElucw?oc=5"
+    },
+    {
+      "symbol": "JDZG",
+      "date": "2026-12-18",
+      "type": "other",
+      "title": "JIADE Ltd Appoints Dongsheng Mu Chief Technology Officer | JDZG SEC Filing - Form 6-K - StockTitan",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "rss:google",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOYjRfNjlFWmpMbkdBUk1oRDZQSE0zeE1fSjFmQ0V4UUZLSHpDOWI3WE9HWGxLWWZ0c2FtTXJXdGpCbHVLVU80VWZCMkVHekV5dEMzT3JyVi1VS2E0emRpdWpDN3BpNW1aOVJuamJfRVVncmVwQzhrME5Sd19BTF82YVlCVy1KSHQ2QjdRbTFGc3hrdFpDUEprZmxpb09SbXhhMDhXSFlKUlU?oc=5"
+    },
+    {
+      "symbol": "JDZG",
+      "date": "2026-12-18",
+      "type": "other",
+      "title": "إفصاح SEC: 6-K — FORM 6-K",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "sec-edgar",
+      "url": "https://www.sec.gov/Archives/edgar/data/1976908/000110465926139157/tm2632331d1_6k.htm"
+    },
+    {
+      "symbol": "JDZG",
+      "date": "2026-12-09",
+      "type": "offering",
+      "title": "Jiade To Carry Out 1-for-20 Reverse Stock Split On December 11th, 2026 - Moomoo",
+      "sentiment": "negative",
+      "impact": "high",
+      "source": "rss:google",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxORWhaVmFUV1JIckwyLWNVX3prNFZKVUpVV3RiTWl5NDVlTnZuQWNvbGRPeXUtazVUWWsydHBnQ0Jfd2xxaTVud3hKX0RtVTBrT0RBdklhaWFodWJEZHpTWHo1cEluM3c1R2RSRDFXYWIzeXdiY0FLTjRJLTQwMzQzTTVRQjRlczItUllqUVJQUlJGV0x0b3c?oc=5"
+    },
+    {
+      "symbol": "JDZG",
+      "date": "2026-12-08",
+      "type": "other",
+      "title": "JIADE LIMITED Announces 1-for-20 Share Consolidation",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "rss:yahoo",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/jiade-limited-announces-1-20-211500186.html?.tsrc=rss"
+    },
+    {
+      "symbol": "JDZG",
+      "date": "2026-12-08",
+      "type": "other",
+      "title": "Twenty JIADE shares will become one as it seeks to keep its Nasdaq listing - StockTitan",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "rss:google",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQcDYtQUZWeXJ3cWY4US1lY2tFdzhlbnJqeFYxZXRlVU5GMmZUc2ZaQ21maGZJWEQzWGxuYWNQd24yQ1RtQTkxNFd6WkNvajZuUEI1YVNuLTBQaGVQWlV2M1NhWTlGSkpZY1U1bUZvcWVtM293anVPbVVUX1pIWDNBS3RQOVNkWkVMcFhBd3g5Zm1KdkpYMXRvdA?oc=5"
+    },
+    {
+      "symbol": "JDZG",
+      "date": "2026-12-08",
+      "type": "other",
+      "title": "Jiade Limited announces 1-for-20 share consolidation to maintain Nasdaq listing - TradingView",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "rss:google",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOV2hJY1lER2dGdnF5TlBZMGFQVTJjaVhHc0hURkMwYWFYVzdKZkxKTlAtaEd1WWpyYXI2ZkljMjBxVHhfNzZ4UW5yUWxYdUJoUE9IYWNuOGZYaGw4SHdkdEo3dTk0a3JsTElGWHNOWlBfWnJRWS1KaGt3NlNmTU5aWm42cDZNYWJ5THlvS0oteFk5OGFiRUgxSlRhaWQzd25Oa0lhTGdqWVRWcUFvUV9OaW1IOEZEOW84RzBsYkx1N01TQVVtZlIzUDBvR29YZ1JzNkVDTVljTFBFQQ?oc=5"
+    },
+    {
+      "symbol": "JDZG",
+      "date": "2026-12-04",
+      "type": "other",
+      "title": "After-Hours Movers: MOD and JDZG Lead Postmarket Gainers; FTHM and RETO Slide - ChartMill",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "rss:google",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNQ2plMlVTWHVTN2N0bXJRWVpZcW5qeklyUmFaSDktV2lLWldwSF9zbjdNOTR2VWNxSXNWek1WLU14ck95eV9VNllleHc0MkkyYmVxcWIyeFN6dzY1cGtDTnNkcTUxNU1aOE1Ub2pvRVBBeC1QM00yWWxMQ3NiYjdOTWUxX0xwN3RVMXNOUnBuWFJGaGlMQ0Y0bXhQdEFqYzh3T3NTLUVleGF2WWFWbmdaZjhjamk5Rm5wTXlwZVQ4eDYxc2pt?oc=5"
+    },
+    {
+      "symbol": "JDZG",
+      "date": "2026-11-25",
+      "type": "other",
+      "title": "12 Consumer Discretionary Stocks Moving In Wednesday's After-Market Session - Jiade (NASDAQ:JDZG), Fitnes - Benzinga",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "rss:google",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxONWJDel9wSWt1RGJJUVR4TUx0V1lGU0dMRlNGeWFFN0lGRjktd083SWNVSElWNWV1MnRicjFsMlJMem5SRUk1YmZMOFlmdFZLSjM5LTRsQ2VDenJsV2pVOXB5VWxENzNmWDhZejBkNWI3WkhXM0ZUeU5WMnFIUmpPTWMtT1pOU0FrTXBYWUpsRVpyTktOVjlvQlI0UnlMTngzbEdMVjE2Y2NraXdIaktqUS05clk0dG1LWll5QkZkaEV4MkREMENyWEIwbHNkZw?oc=5"
+    },
+    {
+      "symbol": "JDZG",
+      "date": "2026-11-10",
+      "type": "offering",
+      "title": "Univest Securities, LLC Announces Closing of $1.2 Million Registered Direct Offering for its Client JIADE LIMITED (NASDAQ: JDZG)",
+      "sentiment": "negative",
+      "impact": "high",
+      "source": "rss:yahoo",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/univest-securities-llc-announces-closing-223000870.html?.tsrc=rss"
+    },
+    {
+      "symbol": "JDZG",
+      "date": "2026-11-10",
+      "type": "offering",
+      "title": "إفصاح SEC: 424B5 — 424B5",
+      "sentiment": "negative",
+      "impact": "high",
+      "source": "sec-edgar",
+      "url": "https://www.sec.gov/Archives/edgar/data/1976908/000110465926124977/tm2629451d1_424b5.htm"
+    },
+    {
+      "symbol": "JDZG",
+      "date": "2026-11-09",
+      "type": "other",
+      "title": "BC-Most Active Stocks",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "yahoo-finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/bc-most-active-stocks-153021871.html"
+    },
+    {
+      "symbol": "JDZG",
+      "date": "2026-11-09",
+      "type": "offering",
+      "title": "JIADE LIMITED Announces Pricing of $1.2 Million Registered Direct Offering",
+      "sentiment": "negative",
+      "impact": "high",
+      "source": "rss:yahoo",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/jiade-limited-announces-pricing-1-185300641.html?.tsrc=rss"
+    },
+    {
+      "symbol": "JDZG",
+      "date": "2026-11-09",
+      "type": "other",
+      "title": "Most Active Stocks: November 9, 2026 Session - ChartMill",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "rss:google",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNb3ZoOWpBMGZsS1NNYkx3UXY2SkhGMW1wei05Sk5xSGNxY0hfRGdOVy1JeTJnNkhzb1JNRGhGTmpya2QyN3l4V2VjY0hGbV9qNHZfTElnVmV1OGpUalM3elBBQzByTndyM09Jc3hLX1VDa1VpcmdTUUstczluRE43eWJ4c2kzU2pCaFZGZmIzYVQ1MllzaVpkTzR3?oc=5"
+    },
+    {
+      "symbol": "JDZG",
+      "date": "2026-11-09",
+      "type": "other",
+      "title": "Today's Unusual Volume Movers: PARA, OMH, NTCL and JDZG - ChartMill",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "rss:google",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOQW10VThBc21yaXVWZWdNbGVSSzRkaTJwcUFYU2JySjFocWY4QTF3eU1MR2lkbHZNWEFtRlJsTjhQbHJyS3RzRVBESWxnTW9haV85UmtDS1AtQXI5RFR5RkZsT1JyLUVLdGdmZUxpeHZEU1VFMEtROUVBTWJzdGVITFctSnN1R2tBRy1HNTdmLVhNdUdJRkNrRC1Wa2RhcjNPRVA3YQ?oc=5"
+    },
+    {
+      "symbol": "JDZG",
+      "date": "2026-11-09",
+      "type": "other",
+      "title": "إفصاح SEC: 6-K — 6-K",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "sec-edgar",
+      "url": "https://www.sec.gov/Archives/edgar/data/1976908/000110465926124209/jdzg-20261109x6k.htm"
+    },
+    {
+      "symbol": "JDZG",
+      "date": "2026-11-02",
+      "type": "other",
+      "title": "Is Jiade (NASDAQ:JDZG) a Penny Stock in Freefall After Sliding 28 Percent Pre-Market Following a Wild Week? - Kalkine",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "rss:google",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOaGpFa3RWblRscFdrOTJFX2pha0o5d3B4ZUZIOVlxT3VtbEpKX3VXdl9tVnQwekNjS0ZqcGowS1dpcEhBUjV6V0xLaUZCRE94aTZIUHpSdVRWOVBxY3hmUjl4VW1Td0VqZ2h0UlBvb1l3d0VPZ1R3czlZRUVoRTgyNXBPTTN3VnZsRXNCVGxvR0h4VWNXSFRhLXdyLVJiWEF0UlVGd2tHdGNjalJIQllMYlRUaGd3Rl9IWTJWTzRtYW50OFM0OG1hNmc0dXJPbFB4RWZwWktENFJadURW?oc=5"
+    },
+    {
+      "symbol": "JDZG",
+      "date": "2026-10-29",
+      "type": "other",
+      "title": "JIADE Limited (JDZG) Seasonal returns chart - Yahoo Finance - Yahoo Finance Singapore",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "rss:google",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9qZkcycVNldG9GYTd5dFprWlBPYXBsTC10TzRZdFNodm5oQmgxanJPWVNnODc0N3JnbmZsOS1BOGlEZjQ3ODhtLUZQNy0tMUNjTjk3ckhBaklvSjVJZUV5bGVB?oc=5"
+    },
+    {
+      "symbol": "JDZG",
+      "date": "2026-07-30",
+      "type": "other",
+      "title": "JIADE LIMITED Announces Resumption of Trading on Nasdaq",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "rss:yahoo",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/jiade-limited-announces-resumption-trading-203000067.html?.tsrc=rss"
+    },
+    {
+      "symbol": "JDZG",
+      "date": "2026-07-30",
+      "type": "other",
+      "title": "JIADE LIMITED Announces Resumption of Trading on Nasdaq - Yahoo Finance",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "rss:google",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNdzg4UnVEMVE1allTNFNUZTRkWDdBWUpWdU9adW1hN1dXSmhYSUJBa0VEN2dfNEhsVWs4NDRfejU2S21PMm9SSDRmcGRWaENONVJUR2FJYUljU3p1SXJXb3hXd1BLMlVFRzBTVWZaekgtdVVWNnZjSVhUUW9xanRmWEJQbkhudnpZcEQzNEFJS2FEejJJdldfUUdEUEJSTWtURi1vbXc0Q21IeUk?oc=5"
+    },
+    {
+      "symbol": "JDZG",
+      "date": "2026-06-11",
+      "type": "other",
+      "title": "إفصاح SEC: 3 — OWNERSHIP DOCUMENT",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "sec-edgar",
+      "url": "https://www.sec.gov/Archives/edgar/data/1976908/000110465926072717/xslF345X06/tm2617556-1_3seq1.xml"
+    },
+    {
+      "symbol": "JDZG",
+      "date": "2026-06-01",
+      "type": "other",
+      "title": "Upcoming Stock Splits This Week (June 1 to June 5) – Stay Invested",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "yahoo-finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/upcoming-stock-splits-week-june-061400116.html"
+    },
+    {
+      "symbol": "JDZG",
+      "date": "2026-06-01",
+      "type": "offering",
+      "title": "JIADE LIMITED Announces Closing of Additional $8.64 Million Registered Direct Offering",
+      "sentiment": "negative",
+      "impact": "high",
+      "source": "rss:yahoo",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/jiade-limited-announces-closing-additional-223000069.html?.tsrc=rss"
+    },
+    {
+      "symbol": "JDZG",
+      "date": "2026-05-13",
+      "type": "other",
+      "title": "12 Consumer Discretionary Stocks Moving In Wednesday's Intraday Session",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "yahoo-finance",
+      "url": "https://finance.yahoo.com/news/12-consumer-discretionary-stocks-moving-170622683.html"
+    },
+    {
+      "symbol": "JDZG",
+      "date": "2026-05-04",
+      "type": "offering",
+      "title": "JIADE LIMITED Announces Pricing of up to $12.0 Million Registered Direct Offering",
+      "sentiment": "negative",
+      "impact": "high",
+      "source": "rss:yahoo",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/jiade-limited-announces-pricing-12-211000767.html?.tsrc=rss"
+    },
+    {
+      "symbol": "JDZG",
+      "date": "2026-04-10",
+      "type": "other",
+      "title": "JIADE LIMITED Announces Fiscal Year 2025 Financial Results",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "rss:yahoo",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/jiade-limited-announces-fiscal-2025-210000727.html?.tsrc=rss"
+    },
+    {
+      "symbol": "JDZG",
+      "date": "2026-04-10",
+      "type": "other",
+      "title": "إفصاح SEC: 20-F — 20-F",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "sec-edgar",
+      "url": "https://www.sec.gov/Archives/edgar/data/1976908/000110465926041971/jdzg-20251231x20f.htm"
+    },
+    {
+      "symbol": "JDZG",
+      "date": "2026-03-18",
+      "type": "offering",
+      "title": "JIADE LIMITED Announces 1-for-25 Reverse Stock Split Effective March 23, 2026",
+      "sentiment": "negative",
+      "impact": "high",
+      "source": "rss:yahoo",
+      "url": "https://finance.yahoo.com/news/jiade-limited-announces-1-25-201000785.html?.tsrc=rss"
+    },
+    {
+      "symbol": "JDZG",
+      "date": "2026-02-24",
+      "type": "other",
+      "title": "JIADE LIMITED Signs Non-Binding MOU to Explore Korea–U.S. Technology Investments",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "rss:yahoo",
+      "url": "https://finance.yahoo.com/news/jiade-limited-signs-non-binding-161000316.html?.tsrc=rss"
+    },
+    {
+      "symbol": "JDZG",
+      "date": "2026-02-19",
+      "type": "offering",
+      "title": "Univest Securities, LLC Announces Closing of $3.0 Million Registered Direct Offering for its Client JIADE LIMITED (NASDAQ: JDZG)",
+      "sentiment": "negative",
+      "impact": "high",
+      "source": "rss:yahoo",
+      "url": "https://finance.yahoo.com/news/univest-securities-llc-announces-closing-220000476.html?.tsrc=rss"
+    },
+    {
+      "symbol": "JDZG",
+      "date": "2026-02-18",
+      "type": "offering",
+      "title": "JIADE LIMITED Announces Pricing of $3 Million Registered Direct Offering",
+      "sentiment": "negative",
+      "impact": "high",
+      "source": "rss:yahoo",
+      "url": "https://finance.yahoo.com/news/jiade-limited-announces-pricing-3-161700679.html?.tsrc=rss"
+    },
+    {
+      "symbol": "JDZG",
+      "date": "2026-01-13",
+      "type": "other",
+      "title": "إفصاح SEC: EFFECT",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "sec-edgar",
+      "url": "https://www.sec.gov/Archives/edgar/data/1976908/999999999526000162/xslEFFECTX01/primary_doc.xml"
+    },
+    {
+      "symbol": "JDZG",
+      "date": "2026-01-09",
+      "type": "other",
+      "title": "إفصاح SEC: CORRESP",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "sec-edgar",
+      "url": "https://www.sec.gov/Archives/edgar/data/1976908/000110465926002390/filename1.htm"
+    }
+  ],
+  "dilution": [
+    {
+      "symbol": "JDZG",
+      "kind": "news-offering",
+      "date": "2026-12-09",
+      "title": "Jiade To Carry Out 1-for-20 Reverse Stock Split On December 11th, 2026 - Moomoo",
+      "severity": "high",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxORWhaVmFUV1JIckwyLWNVX3prNFZKVUpVV3RiTWl5NDVlTnZuQWNvbGRPeXUtazVUWWsydHBnQ0Jfd2xxaTVud3hKX0RtVTBrT0RBdklhaWFodWJEZHpTWHo1cEluM3c1R2RSRDFXYWIzeXdiY0FLTjRJLTQwMzQzTTVRQjRlczItUllqUVJQUlJGV0x0b3c?oc=5",
+      "source": "rss:google"
+    },
+    {
+      "symbol": "JDZG",
+      "kind": "424B5",
+      "date": "2026-11-10",
+      "title": "إفصاح 424B5 — 424B5",
+      "severity": "high",
+      "url": "https://www.sec.gov/Archives/edgar/data/1976908/000110465926124977/tm2629451d1_424b5.htm",
+      "source": "sec-edgar"
+    },
+    {
+      "symbol": "JDZG",
+      "kind": "news-offering",
+      "date": "2026-11-10",
+      "title": "Univest Securities, LLC Announces Closing of $1.2 Million Registered Direct Offering for its Client JIADE LIMITED (NASDAQ: JDZG)",
+      "severity": "high",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/univest-securities-llc-announces-closing-223000870.html?.tsrc=rss",
+      "source": "rss:yahoo"
+    },
+    {
+      "symbol": "JDZG",
+      "kind": "news-offering",
+      "date": "2026-11-09",
+      "title": "JIADE LIMITED Announces Pricing of $1.2 Million Registered Direct Offering",
+      "severity": "high",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/jiade-limited-announces-pricing-1-185300641.html?.tsrc=rss",
+      "source": "rss:yahoo"
+    },
+    {
+      "symbol": "JDZG",
+      "kind": "news-offering",
+      "date": "2026-06-01",
+      "title": "JIADE LIMITED Announces Closing of Additional $8.64 Million Registered Direct Offering",
+      "severity": "high",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/jiade-limited-announces-closing-additional-223000069.html?.tsrc=rss",
+      "source": "rss:yahoo"
+    },
+    {
+      "symbol": "JDZG",
+      "kind": "news-offering",
+      "date": "2026-05-04",
+      "title": "JIADE LIMITED Announces Pricing of up to $12.0 Million Registered Direct Offering",
+      "severity": "high",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/jiade-limited-announces-pricing-12-211000767.html?.tsrc=rss",
+      "source": "rss:yahoo"
+    },
+    {
+      "symbol": "JDZG",
+      "kind": "news-offering",
+      "date": "2026-03-18",
+      "title": "JIADE LIMITED Announces 1-for-25 Reverse Stock Split Effective March 23, 2026",
+      "severity": "high",
+      "url": "https://finance.yahoo.com/news/jiade-limited-announces-1-25-201000785.html?.tsrc=rss",
+      "source": "rss:yahoo"
+    },
+    {
+      "symbol": "JDZG",
+      "kind": "news-offering",
+      "date": "2026-02-19",
+      "title": "Univest Securities, LLC Announces Closing of $3.0 Million Registered Direct Offering for its Client JIADE LIMITED (NASDAQ: JDZG)",
+      "severity": "high",
+      "url": "https://finance.yahoo.com/news/univest-securities-llc-announces-closing-220000476.html?.tsrc=rss",
+      "source": "rss:yahoo"
+    },
+    {
+      "symbol": "JDZG",
+      "kind": "news-offering",
+      "date": "2026-02-18",
+      "title": "JIADE LIMITED Announces Pricing of $3 Million Registered Direct Offering",
+      "severity": "high",
+      "url": "https://finance.yahoo.com/news/jiade-limited-announces-pricing-3-161700679.html?.tsrc=rss",
+      "source": "rss:yahoo"
+    },
+    {
+      "symbol": "JDZG",
+      "kind": "effectiveness",
+      "date": "2026-01-13",
+      "title": "إفصاح EFFECT",
+      "severity": "medium",
+      "url": "https://www.sec.gov/Archives/edgar/data/1976908/999999999526000162/xslEFFECTX01/primary_doc.xml",
+      "source": "sec-edgar"
+    }
+  ],
+  "risk_flags": [],
+  "positive_news": [],
+  "negative_news": [
+    {
+      "symbol": "JDZG",
+      "date": "2026-12-09",
+      "type": "offering",
+      "title": "Jiade To Carry Out 1-for-20 Reverse Stock Split On December 11th, 2026 - Moomoo",
+      "sentiment": "negative",
+      "impact": "high",
+      "source": "rss:google",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxORWhaVmFUV1JIckwyLWNVX3prNFZKVUpVV3RiTWl5NDVlTnZuQWNvbGRPeXUtazVUWWsydHBnQ0Jfd2xxaTVud3hKX0RtVTBrT0RBdklhaWFodWJEZHpTWHo1cEluM3c1R2RSRDFXYWIzeXdiY0FLTjRJLTQwMzQzTTVRQjRlczItUllqUVJQUlJGV0x0b3c?oc=5"
+    },
+    {
+      "symbol": "JDZG",
+      "date": "2026-11-10",
+      "type": "offering",
+      "title": "Univest Securities, LLC Announces Closing of $1.2 Million Registered Direct Offering for its Client JIADE LIMITED (NASDAQ: JDZG)",
+      "sentiment": "negative",
+      "impact": "high",
+      "source": "rss:yahoo",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/univest-securities-llc-announces-closing-223000870.html?.tsrc=rss"
+    },
+    {
+      "symbol": "JDZG",
+      "date": "2026-11-10",
+      "type": "offering",
+      "title": "إفصاح SEC: 424B5 — 424B5",
+      "sentiment": "negative",
+      "impact": "high",
+      "source": "sec-edgar",
+      "url": "https://www.sec.gov/Archives/edgar/data/1976908/000110465926124977/tm2629451d1_424b5.htm"
+    },
+    {
+      "symbol": "JDZG",
+      "date": "2026-11-09",
+      "type": "offering",
+      "title": "JIADE LIMITED Announces Pricing of $1.2 Million Registered Direct Offering",
+      "sentiment": "negative",
+      "impact": "high",
+      "source": "rss:yahoo",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/jiade-limited-announces-pricing-1-185300641.html?.tsrc=rss"
+    },
+    {
+      "symbol": "JDZG",
+      "date": "2026-06-01",
+      "type": "offering",
+      "title": "JIADE LIMITED Announces Closing of Additional $8.64 Million Registered Direct Offering",
+      "sentiment": "negative",
+      "impact": "high",
+      "source": "rss:yahoo",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/jiade-limited-announces-closing-additional-223000069.html?.tsrc=rss"
+    },
+    {
+      "symbol": "JDZG",
+      "date": "2026-05-04",
+      "type": "offering",
+      "title": "JIADE LIMITED Announces Pricing of up to $12.0 Million Registered Direct Offering",
+      "sentiment": "negative",
+      "impact": "high",
+      "source": "rss:yahoo",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/jiade-limited-announces-pricing-12-211000767.html?.tsrc=rss"
+    },
+    {
+      "symbol": "JDZG",
+      "date": "2026-03-18",
+      "type": "offering",
+      "title": "JIADE LIMITED Announces 1-for-25 Reverse Stock Split Effective March 23, 2026",
+      "sentiment": "negative",
+      "impact": "high",
+      "source": "rss:yahoo",
+      "url": "https://finance.yahoo.com/news/jiade-limited-announces-1-25-201000785.html?.tsrc=rss"
+    },
+    {
+      "symbol": "JDZG",
+      "date": "2026-02-19",
+      "type": "offering",
+      "title": "Univest Securities, LLC Announces Closing of $3.0 Million Registered Direct Offering for its Client JIADE LIMITED (NASDAQ: JDZG)",
+      "sentiment": "negative",
+      "impact": "high",
+      "source": "rss:yahoo",
+      "url": "https://finance.yahoo.com/news/univest-securities-llc-announces-closing-220000476.html?.tsrc=rss"
+    },
+    {
+      "symbol": "JDZG",
+      "date": "2026-02-18",
+      "type": "offering",
+      "title": "JIADE LIMITED Announces Pricing of $3 Million Registered Direct Offering",
+      "sentiment": "negative",
+      "impact": "high",
+      "source": "rss:yahoo",
+      "url": "https://finance.yahoo.com/news/jiade-limited-announces-pricing-3-161700679.html?.tsrc=rss"
+    }
+  ],
+  "phase": 2,
+  "display_phase": 2,
+  "phase_key": "REJECTED",
+  "phase_ar": "مستبعد",
+  "eligible": false,
+  "watchlist": false,
+  "gam_candidate": true,
+  "gam_reasons": [
+    "الهبوط 19.8% أقل من الحد المطلوب 30.0%"
+  ],
+  "gam_rsi_scope": "current_scan_price_series",
+  "rejection_codes": [
+    "decline"
+  ],
+  "rejections": [
+    "الهبوط 19.8% أقل من الحد المطلوب 30.0%"
+  ],
+  "core_filters": [
+    {
+      "key": "price",
+      "label_ar": "السعر ضمن نطاق البيني",
+      "rule_ar": "1$ ≤ آخر إغلاق ≤ 5$ (الحدان مشمولان)",
+      "value": 1.98,
+      "display": "1.9800$",
+      "ok": true,
+      "data_available": true,
+      "reason": ""
+    },
+    {
+      "key": "reverse_split",
+      "label_ar": "تقسيم عكسي منفّذ حديثاً",
+      "rule_ar": "تقسيم عكسي منفّذ خلال ≤ 60 يوماً وبعامل > 1",
+      "value": 15,
+      "display": "1-for-20 · 2026-12-11 · عمر 15 يوم",
+      "ok": true,
+      "data_available": true,
+      "reason": ""
+    },
+    {
+      "key": "decline",
+      "label_ar": "هبوط كافٍ من قمة ما بعد التقسيم",
+      "rule_ar": "هبوط ≥ 30% من أعلى قمة بعد التقسيم",
+      "value": -19.8068,
+      "display": "19.81% من قمة ما بعد التقسيم · القمة 2.0700$",
+      "ok": false,
+      "data_available": true,
+      "reason": "الهبوط 19.8% أقل من الحد المطلوب 30.0%"
+    },
+    {
+      "key": "rsi",
+      "label_ar": "تشبع بيعي أثناء تكوّن القاع",
+      "rule_ar": "RSI(14) < 30 أثناء تكوّن القاع",
+      "value": 24.9381,
+      "display": "أدنى RSI 24.94 (2026-12-24)",
+      "ok": true,
+      "data_available": true,
+      "reason": ""
+    },
+    {
+      "key": "short_shares",
+      "label_ar": "انخفاض الأسهم المكشوفة",
+      "rule_ar": "عدد الأسهم المكشوفة < 20,000 سهم (حصرياً)",
+      "value": 439.7,
+      "display": "440 سهم",
+      "ok": true,
+      "data_available": true,
+      "reason": ""
+    }
+  ],
+  "notes": [
+    "حدث تاريخي متجاهَل: تقسيم عكسي عمره 208 يوماً (1-for-10) — خارج نافذة 60 يوماً المطلوبة",
+    "حدث تاريخي متجاهَل: تقسيم عكسي عمره 278 يوماً (1-for-25) — خارج نافذة 60 يوماً المطلوبة",
+    "حدث تاريخي متجاهَل: تقسيم عكسي عمره 550 يوماً (1-for-8) — خارج نافذة 60 يوماً المطلوبة",
+    "الثبات على القاع 0 جلسة — لم يكتمل شرط 3 جلسات بعد (مرحلة تكوّن القاعدة)",
+    "تقرير الأسهم المكشوفة (2026-11-30) سابق للتقسيم العكسي (2026-12-11) — عُدّل 8,794 ÷ 20 = 440 سهماً",
+    "مرشح GAM للمراجعة فقط — غير مؤهل وفق الشروط الصارمة، وليس فرصة أو توصية. تقييم RSI مبني على بيانات السعر في المسح الحالي ولا تُحفظ حالات رفض تاريخية بين المسوح."
+  ],
+  "score": 0.0,
+  "grade": "D",
+  "breakdown": [
+    {
+      "key": "volume",
+      "ar": "جفاف الحجم",
+      "score": 0.0,
+      "weight": 25,
+      "detail": "أدنى جفاف مستخدم (3 جلسات / 20 سابقة): 6.81 · قاعدة القاع: 6.81",
+      "points": 0.0
+    },
+    {
+      "key": "patterns",
+      "ar": "النماذج الفنية البديلة",
+      "score": 0.0,
+      "weight": 35,
+      "detail": "لا نموذج مؤكد/متكوّن — صفر نقاط؛ لا استبعاد",
+      "points": 0.0
+    },
+    {
+      "key": "support",
+      "ar": "اختبار الدعم وسحب السيولة",
+      "score": 0,
+      "weight": 25,
+      "detail": "اختبار دعم: لا · سحب واستعادة: لا",
+      "points": 0.0
+    },
+    {
+      "key": "ema",
+      "ar": "تفاعل EMA 20 / 30 / 50",
+      "score": 0.0,
+      "weight": 15,
+      "detail": "EMA20: تحته / غير صاعد · EMA30: تحته / غير صاعد · EMA50: تحته / غير صاعد",
+      "points": 0.0
+    }
+  ],
+  "confirmations": [
+    "إغلاق جلستان فوق EMA9",
+    "حجم نسبي 4.25x يدعم الحركة"
+  ],
+  "levels": {
+    "trigger": 2.0948,
+    "entry_zone": [
+      1.6926,
+      2.0948
+    ],
+    "stop": 1.6759,
+    "stop_pct": -20.0,
+    "stop_structural": 1.5604,
+    "stop_structural_pct": -25.51,
+    "targets": {
+      "t1_382": 1.8166,
+      "t2_618": 1.9134,
+      "t3_full": 2.07
+    },
+    "rr_t1": -0.66,
+    "rr_t2": -0.43,
+    "risk_per_share": 0.419,
+    "reward_t2_per_share": -0.1815,
+    "atr_pct": 74.03,
+    "bottom": 1.66,
+    "peak": 2.07,
+    "last": 1.98,
+    "base_high": 1.66,
+    "ema9": 1.4723,
+    "ema20": 3.7425,
+    "support": 1.66,
+    "impulse_high": null,
+    "resistance": null,
+    "sweep_low": null,
+    "reclaim_level": null,
+    "position_note_ar": "مخاطرة السهم عالية (ATR 74.0%) — استخدم حجم مركز صغير؛ مثال: مخاطرة 0.5-1% من رأس المال لكل صفقة، والوقف عند 1.6759$ (-20.0% من نقطة الدخول)."
+  },
+  "patterns_daily": [
+    {
+      "name": "descending_channel",
+      "name_ar": "قناة هابطة",
+      "tf": "1D",
+      "confidence": 0.5763265248261313,
+      "bias": "bearish",
+      "description_ar": "قناة هابطة بانحدار -0.23% للشمعة (30 شمعة). سقف القناة عند 1.998 والسعر أسفله بفارق 0.9% — ننتظر اختراقاً بإغلاق.",
+      "levels": {
+        "channel_upper": 1.998,
+        "channel_mid": 1.3351,
+        "channel_lower": 0.8921
+      },
+      "status": "forming"
+    },
+    {
+      "name": "candlestick_reversal",
+      "name_ar": "شموع انعكاسية (نجمة الصباح)",
+      "tf": "1D",
+      "confidence": 0.55,
+      "bias": "bullish",
+      "description_ar": "ظهرت شموع انعكاسية إيجابية عند منطقة القاع بتاريخ 2026-12-24 — دليل دخول مشترين.",
+      "levels": null,
+      "status": "confirmed"
+    }
+  ],
+  "patterns_4h": [
+    {
+      "name": "falling_wedge",
+      "name_ar": "وتد هابط",
+      "tf": "4H",
+      "confidence": 0.8620336776095536,
+      "bias": "bullish",
+      "description_ar": "وتد هابط يتشكل من 5 قمة و8 قاع؛ السقف ينحدر 2.90% للشمعة والقاع 1.39%، والسعر اخترق سقف الوتد فعلياً → انعكاس مؤكد.",
+      "levels": {
+        "resistance": 0.8396,
+        "support": 0.896
+      },
+      "status": "confirmed"
+    },
+    {
+      "name": "descending_channel",
+      "name_ar": "قناة هابطة",
+      "tf": "4H",
+      "confidence": 0.65,
+      "bias": "bearish",
+      "description_ar": "قناة هابطة بانحدار -0.99% للشمعة (30 شمعة). سقف القناة عند 2.023 والسعر أسفله بفارق 6.6% — ننتظر اختراقاً بإغلاق.",
+      "levels": {
+        "channel_upper": 2.0232,
+        "channel_mid": 1.4416,
+        "channel_lower": 1.0273
+      },
+      "status": "forming"
+    },
+    {
+      "name": "volume_dryup",
+      "name_ar": "جفاف حجم ثم انفجار",
+      "tf": "4H",
+      "confidence": 0.65,
+      "bias": "neutral",
+      "description_ar": "جفاف الحجم: أدنى حجم في النصف الأخير من النافذة = 12% من متوسط ما قبله ، ولم يحدث بعد انفجار حجمي (ننتظر تأكيد السيولة).",
+      "levels": null,
+      "status": "forming"
+    },
+    {
+      "name": "candlestick_reversal",
+      "name_ar": "شموع انعكاسية (شمعة المطرقة)",
+      "tf": "4H",
+      "confidence": 0.55,
+      "bias": "bullish",
+      "description_ar": "ظهرت شموع انعكاسية إيجابية عند منطقة القاع بتاريخ 2026-12-23 — دليل دخول مشترين.",
+      "levels": null,
+      "status": "confirmed"
+    },
+    {
+      "name": "higher_lows",
+      "name_ar": "بنية قيعان صاعدة",
+      "tf": "4H",
+      "confidence": 0.55,
+      "bias": "bullish",
+      "description_ar": "بنية قيعان صاعدة: 1 قاع صاعد منذ بداية القاعدة (1.200 → 1.060) وهو أول دليل على انتقال العرض إلى الطلب.",
+      "levels": {
+        "first_low": 1.2,
+        "last_low": 1.06
+      },
+      "status": "confirmed"
+    }
+  ],
+  "h4": {
+    "available": true,
+    "last": 1.89,
+    "rsi": 63.61,
+    "trend": "neutral",
+    "ema20": 1.4051,
+    "ema50": 2.6571,
+    "rvol": 0.18,
+    "macd_hist": 0.10753,
+    "channel_broken": true,
+    "higher_lows": 3,
+    "bullish_divergence": false,
+    "aligned": false
+  },
+  "why_ar": [
+    "تقسيم عكسي 1-for-20 منفّذ في 2026-12-11 (عمر 15 يوماً) — داخل نافذة الشهرين المطلوبة بالاستراتيجية.",
+    "افتتح يوم التقسيم على 1.57$ وصعد إلى 2.07$ (+31.8%) ثم فشل في الثبات فوق الصعود.",
+    "موجة هبوط 19.8% من القمة 2.07$ إلى القاع المرجعي 1.66$ بتاريخ 2026-12-24 — أقل من شرط 30%.",
+    "RSI وصل إلى 24.94 (تشبع بيعي قوي و 1 جلسة تحت 30) والحالي 24.94 ولم يتأكد التحسّن بعد.",
+    "ثبات 0 جلسة على القاع 1.66$ داخل نطاق 0.0% مع جفاف حجم (681% من المتوسط)، والقاع صامد.",
+    "حالة التسلسل: بانتظار جلسات ما بعد الثبات.",
+    "تأكيدات فنية: إغلاق جلستان فوق EMA9، حجم نسبي 4.25x يدعم الحركة.",
+    "فريم 4 ساعات: الاتجاه عرضي، RSI 63.61، والقناة الهابطة مكسورة على الفريم.",
+    "عدد الأسهم 590.2K — الفلوت 263.8K سهم.",
+    "البيع المكشوف 1.7% من الفلوت (أيام التغطية 0.01).",
+    "أبرز نموذج فني: قناة هابطة — قناة هابطة بانحدار -0.23% للشمعة (30 شمعة). سقف القناة عند 1.998 والسعر أسفله بفارق 0.9% — ننتظر اختراقاً بإغلاق.",
+    "أخبار سلبية: Jiade To Carry Out 1-for-20 Reverse Stock Split On December 11th, 2026 - Moomoo | Univest Securities, LLC Announces Closing of $1.2 Million Registered Direct Offe"
+  ],
+  "action_ar": "مرشح GAM للمراجعة في المسار الثانوي فقط؛ لم يجتز الأهلية الصارمة بسبب الهبوط 19.8% أقل من الحد المطلوب 30.0%. لا يُعرض كفرصة مؤهلة أو في قائمة المتابعة، وليس توصية أو إشارة دخول.",
+  "note_ar": "",
+  "phase_info": {
+    "key": "REJECTED",
+    "ar": "مستبعد",
+    "color": "#5b6472",
+    "desc": "لم يستوفِ شروط الاستراتيجية (راجع أسباب الاستبعاد)."
+  },
+  "phase_color": "#5b6472"
+}

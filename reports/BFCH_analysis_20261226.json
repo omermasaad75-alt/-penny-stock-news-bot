@@ -1,0 +1,920 @@
+{
+  "symbol": "BFCH",
+  "name": "Unlockd Inc",
+  "sector": "Consumer Defensive",
+  "industry": "Packaged Foods",
+  "exchange": "PNK",
+  "data_source": "live",
+  "price_source": "yahoo-finance",
+  "split_source": "yahoo-finance",
+  "fundamentals_source": "yahoo-finance",
+  "news_source": "rss:google+rss:yahoo+sec-edgar+yahoo-finance",
+  "synthetic": false,
+  "as_of": "2026-12-24",
+  "last_close": 0.45,
+  "change_pct": 246.15,
+  "dollar_volume": 2805.0,
+  "rs_found": true,
+  "rs_date": "2026-12-16",
+  "rs_age_days": 10,
+  "rs_ratio_str": "1-for-4000",
+  "rs_ratio": 4000.0,
+  "rs_source": "yahoo-finance",
+  "rs_url": "",
+  "rs_open": 0.4,
+  "spike_high": 0.75,
+  "spike_pct": 87.5,
+  "spike_date": "2026-12-17",
+  "decline_pct": -93.33333323399225,
+  "peak_date": "2026-12-17",
+  "bottom_price": 0.05,
+  "bottom_date": "2026-12-17",
+  "base_sessions": 1,
+  "base_high": 0.65,
+  "base_low": 0.05,
+  "base_range_pct": 1199.9999,
+  "base_broken": false,
+  "volume_dryup": 0.0,
+  "atr_pct": 72.94,
+  "rsi_now": 46.69,
+  "rsi_trough": 49.39086070234289,
+  "rsi_trough_date": "2026-12-17",
+  "rsi_sessions_below_30": 0,
+  "rsi_recovered": false,
+  "above_ema9_sessions": 1,
+  "macd_turning": true,
+  "macd_hist": -0.03063,
+  "channel_slope_pct": -3.101,
+  "channel_upper": 1.3219,
+  "channel_broken": false,
+  "rvol": 0.03,
+  "higher_lows": 1,
+  "squeeze": true,
+  "lifecycle_stage": "انطلاقة ضعيفة (+-0% — المستهدف ≈20%)",
+  "lifecycle_ready": false,
+  "lifecycle_failed": false,
+  "lifecycle_checks": [
+    {
+      "key": "support_hold",
+      "ar": "ثبات على الدعم (أقلها 3 جلسات تداول)",
+      "std": "≥ 3 جلسات داخل ±9% حول الدعم دون كسره",
+      "ok": false,
+      "detail": "جلسة واحدة ثبات على الدعم 0.050",
+      "state": "active"
+    },
+    {
+      "key": "impulse",
+      "ar": "الانطلاقة بعد الثبات (≈20%)",
+      "std": "≥ 15% (المثالي 20%)",
+      "ok": false,
+      "detail": "+-0.0% من 0.650 إلى 0.650",
+      "state": "pending"
+    },
+    {
+      "key": "resistance",
+      "ar": "اختبار مقاومة قريبة",
+      "std": "مقاومة ≤ 28% فوق الدعم",
+      "ok": false,
+      "detail": "أقرب مقاومة 0.650 (على 1200.0% من الدعم 0.050) — توقف السعر عندها بفارق 0.0%",
+      "state": "pending"
+    },
+    {
+      "key": "pullback",
+      "ar": "العودة لاختبار الدعم الرئيسي",
+      "std": "ملامسة الدعم (تسامح 2%)",
+      "ok": false,
+      "detail": "أدنى نقطة بعد القمة 0.130 مقابل الدعم 0.050",
+      "state": "pending"
+    },
+    {
+      "key": "sweep",
+      "ar": "سحب سيولة تحت الدعم ثم العودة فوقه (أو إعادة اختبار الدعم)",
+      "std": "كسر الدعم ≥ 1% ثم إغلاق فوقه",
+      "ok": false,
+      "detail": "لم يتحقق بعد",
+      "state": "pending"
+    },
+    {
+      "key": "reclaim",
+      "ar": "الاستقرار فوق الدعم بعد السحب",
+      "std": "≥ 1 إغلاق فوق الدعم +0.5%",
+      "ok": true,
+      "detail": "4 إغلاق فوق 0.050 (آخرها 2026-12-24)",
+      "state": "ok"
+    }
+  ],
+  "impulse_pct": -0.0,
+  "impulse_high": 0.65,
+  "impulse_date": "2026-12-18",
+  "resistance_level": 0.65,
+  "resistance_distance_pct": 1200.0,
+  "resistance_date": "2026-12-17",
+  "pullback_type": "shallow_pullback",
+  "pullback_low": 0.13,
+  "pullback_date": "2026-12-21",
+  "sweep_low": null,
+  "sweep_depth_pct": null,
+  "sweep_date": null,
+  "reclaim_level": 0.0502,
+  "reclaim_sessions": 4,
+  "reclaim_date": "2026-12-24",
+  "support_level": 0.05,
+  "support_hold_ok": false,
+  "base_close": 0.65,
+  "lifecycle_sequence_ok": false,
+  "resistance_kind": "base",
+  "spark": [
+    0.8,
+    0.8,
+    0.8,
+    0.8,
+    0.8,
+    0.8,
+    0.8,
+    0.8,
+    0.6,
+    0.8,
+    0.8,
+    0.8,
+    0.8,
+    0.8,
+    0.8,
+    0.8,
+    0.6,
+    0.8,
+    0.8,
+    0.4,
+    0.8,
+    0.4,
+    0.8,
+    0.4,
+    0.4,
+    0.8,
+    0.8,
+    0.8,
+    0.8,
+    0.8,
+    0.8,
+    0.4,
+    0.4,
+    0.4,
+    0.65,
+    0.65,
+    0.49,
+    0.131,
+    0.13,
+    0.45
+  ],
+  "resistance_tested": false,
+  "resistance_stall_pct": 0.0,
+  "shares_out": 647810.0,
+  "float_shares": 12345205936.0,
+  "market_cap": 291514.0,
+  "avg_volume": 4133.0,
+  "insider_pct": 0.4,
+  "institutional_pct": null,
+  "short_pct_float": null,
+  "short_as_of": null,
+  "short_shares": null,
+  "days_to_cover": null,
+  "short_change_pct": null,
+  "short_volume_ratio": null,
+  "short_source": "",
+  "catalysts": [
+    {
+      "symbol": "BFCH",
+      "date": "2026-12-23",
+      "type": "other",
+      "title": "Unlockd Inc (BFCH) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "rss:google",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE91c2ZhMFJLa3lNLVhDNW50Z3JiQmJXZTdKQU5JNVBESnFXT2x1clljaVpISjFGU1BMb0RGNHdzWExZT29LMjRSLTlfYy02ZkdxR0E?oc=5"
+    },
+    {
+      "symbol": "BFCH",
+      "date": "2026-12-23",
+      "type": "other",
+      "title": "BFCH.D: Static price chart | UNLOCKD, Inc. | US09174L2034 - www.marketscreener.com",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "rss:google",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPdlhLbVVwRndUWjZwS1lROEkxQnVRRlVvX2oxX1ExVUVPczl1elVxbGRKRl9wTTRLbDJpaDNneGlpQkk4T0taTTZIQmNJbW15RnRpZ18wd21fdFhyQ3BWLVJxZ210Q3oxal9oVlVPQ2tEZVVwcGFXRmhCX1FPUjJ0ZElKOTY3MUhMalNpbTVR?oc=5"
+    },
+    {
+      "symbol": "BFCH",
+      "date": "2026-12-23",
+      "type": "other",
+      "title": "BIOFIL CHEMICALS Stock/Share price , NSE/BSE Forecast News and Live Quotes - Equitymaster",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "rss:google",
+      "url": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxOTlFSbTVzY0pUdDgxaWdaOGt4RV9lX1Z5c2VqSmRNeW9xVkdKQjlWanRva2JjWkNLalVNemZQWjdBZzNYVmoxWHk4NmZvZmJqSTd0VGZLeWdXbjIyXzlBb1U4Q0x4Umx4U0VkY2FCUUdyTFpVLS1YclZWN3dPZ25NU2VEc0thOUhsd2p6UlVJUkhMNHpFQ2locUdpWE9EZFFLcTVodGZZRnZHUXNiSl9CUE11dlBWaDAxT1l1WGtWYmJIZTlSeF9fUndxdmhwVnJhT0hKQlVxWkdiUndab29YNGNXVi1YTnQ0eWNoeU8tbFZMRHhEbjEzVlhNU0M5ME5CNlBXYVp5ellHMWR0TFoxaDA1cUZRVVctZTJ1LTYyT3dZOG5DclN5RU5ZcnR1S2JZa1A1aVJTdmQ?oc=5"
+    },
+    {
+      "symbol": "BFCH",
+      "date": "2026-12-19",
+      "type": "other",
+      "title": "Bitfrontier Capital Holdings Stock Price Forecast. Should You Buy BFCH? - StockInvest.us",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "rss:google",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1UMmNMMEJhNGQxX3oxbVJ4MlB5NEJac3RFSlNTVlIxMWc0NGN4VXdIdDhqZlFuWkNMNmNBd0ZXV3VyNUZOMlgyNg?oc=5"
+    },
+    {
+      "symbol": "BFCH",
+      "date": "2026-12-18",
+      "type": "other",
+      "title": "Compare KIRAN SYNTEX with BIOFIL CHEMICALS - Equitymaster",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "rss:google",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQTm9DVHBQVXA4bWV2RzUwSDJmU1dIZ1lfTjBMWG9BdnJ4R25HQy0zTWdKMWxLM1lpaVR3T3VoY2MxSTJDX3VuVjVKb1VKMUlqbldTdWN0UVhHazEwb2R6cmFJai0tWTJ4cm0tVTdpZ3B5OHVrUndRbDJ2LXRKejJNcUdKMnJEZWRVX2tpMzdlUlh2dW5vYmx5V2VTZ2RsMU9z?oc=5"
+    },
+    {
+      "symbol": "BFCH",
+      "date": "2026-12-17",
+      "type": "other",
+      "title": "UNLOCKD, Inc. (BFCH.D) Company Information - Simply Wall St",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "rss:google",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5jSzJkMTR5YlVJMUZyLWJkLVlUQThaOUNhRDVNUjJ3VmZrOHY0YldQZzNIUm5ueXhpdmFkblZNRVg3QUoxSkFsVlBheFJldHdIUmFCejZYNk5PSWlPUEVZa281aXVrN0lDSGNZOFJRQTluOXNPQWpjRHc5Zw?oc=5"
+    },
+    {
+      "symbol": "BFCH",
+      "date": "2026-12-16",
+      "type": "other",
+      "title": "BFCH Announces Corporate Actions, Transition to UNLOCKD, Inc. and Next Phase of Strategic Growth",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "rss:yahoo",
+      "url": "https://finance.yahoo.com/healthcare/articles/bfch-announces-corporate-actions-transition-113500489.html?.tsrc=rss"
+    },
+    {
+      "symbol": "BFCH",
+      "date": "2026-12-16",
+      "type": "other",
+      "title": "BitFrontier Capital Holdings, Inc. has Changed its Name to UNLOCKD, Inc - marketscreener.com",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "rss:google",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOODVnLUp3V2ZlOW9wODhpNDVRLTBLVEpLR0F0NkYtSDdWZXBjbnR0LVBtMWg4eThPUVBRV0VDR3dnOXJfS3IwLWtPSGxGU2RyUFlHWWppMjBlR21tc19JSHZhTk5ZSTcyTnV1VWVTM1pTNFQySDhhNTg4WjR4ZVR2anV2TnJqYmxHM2o4Z2UzdzB3Vndzdi1uYnNNaDFIcnVvc3dlbWE3M1ZMTWdIdUJqaDR3MHJ6Z01uclpZSkt3?oc=5"
+    },
+    {
+      "symbol": "BFCH",
+      "date": "2026-12-08",
+      "type": "other",
+      "title": "UNLOCKD (BFCH) and Ancient Extracts UK Begin Operating Integration Ahead of Proposed Acquisition",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "rss:yahoo",
+      "url": "https://finance.yahoo.com/small-business/articles/unlockd-bfch-ancient-extracts-uk-113000898.html?.tsrc=rss"
+    },
+    {
+      "symbol": "BFCH",
+      "date": "2026-12-03",
+      "type": "other",
+      "title": "إفصاح SEC: 1-A POS",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "sec-edgar",
+      "url": "https://www.sec.gov/Archives/edgar/data/1395005/000168316826009287/xsl1-A_X01/primary_doc.xml"
+    },
+    {
+      "symbol": "BFCH",
+      "date": "2026-11-05",
+      "type": "other",
+      "title": "UNLOCKD (BFCH) Details Ancient Extracts' Growth Strategy, Highlighting Strong Operating Economics and International Expansion Opportunity",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "rss:yahoo",
+      "url": "https://finance.yahoo.com/small-business/articles/unlockd-bfch-details-ancient-extracts-122900211.html?.tsrc=rss"
+    },
+    {
+      "symbol": "BFCH",
+      "date": "2026-11-05",
+      "type": "other",
+      "title": "BitFrontier Capital Holdings, Inc. (BFCH) Seeks to Acquire Ancient Extracts UK - TradingView",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "rss:google",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQOU5TRDhZVFpmOExFNkZGcmFYTFN5Uk5YN1lmTW0wNXpvVk1Hcnc4cVJ6WXEyX2dtSm1yTmtKdVdkb05zaVFFSHBSMzU3WW1GTmM4TFRUR3BIWExZbjJ3VFdMLUUwZ0N1OWc1dGJxWDdQd2RlZEJyVndRY1BQRnl0aVprWHNOM0VuQThHVUt1bW5SUWV5N21MS1FPcGxMMzI0QmtSTDJ6bDZFNTBqcmxrbjJnLVdERGU2XzlSbDM4WDFPMzk1M054emhEOUQxTUhHT1E?oc=5"
+    },
+    {
+      "symbol": "BFCH",
+      "date": "2026-11-04",
+      "type": "offering",
+      "title": "BFCH Plans 10-Fold Increase in Regulation A Offering Price to $0.001 Per Share",
+      "sentiment": "negative",
+      "impact": "high",
+      "source": "rss:yahoo",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/bfch-plans-10-fold-increase-120000340.html?.tsrc=rss"
+    },
+    {
+      "symbol": "BFCH",
+      "date": "2026-11-03",
+      "type": "other",
+      "title": "UNLOCKD (OTC: BFCH) Expands Consumer Health and Wellness Portfolio Through Three Strategic Acquisitions",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "rss:yahoo",
+      "url": "https://finance.yahoo.com/healthcare/articles/unlockd-otc-bfch-expands-consumer-160800951.html?.tsrc=rss"
+    },
+    {
+      "symbol": "BFCH",
+      "date": "2026-11-03",
+      "type": "other",
+      "title": "UNLOCKD (BFCH) Signs Binding LOI to Acquire Ancient Extracts UK, Adding Nearly $1 Million in Annualized Revenue Upon Closing",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "rss:yahoo",
+      "url": "https://finance.yahoo.com/small-business/articles/unlockd-bfch-signs-binding-loi-145000923.html?.tsrc=rss"
+    },
+    {
+      "symbol": "BFCH",
+      "date": "2026-10-27",
+      "type": "other",
+      "title": "UNLOCKD (BFCH) Completes Acquisition of 1ENERGY, Expanding Consumer Wellness Portfolio to Three Brands",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "rss:yahoo",
+      "url": "https://finance.yahoo.com/small-business/articles/unlockd-bfch-completes-acquisition-1energy-144800969.html?.tsrc=rss"
+    },
+    {
+      "symbol": "BFCH",
+      "date": "2026-10-06",
+      "type": "other",
+      "title": "BFCH and NEXT10 Advance Strategy to Build Scalable Health, Wellness and Longevity Platform",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "rss:yahoo",
+      "url": "https://finance.yahoo.com/healthcare/articles/bfch-next10-advance-strategy-build-100000981.html?.tsrc=rss"
+    },
+    {
+      "symbol": "BFCH",
+      "date": "2026-09-30",
+      "type": "other",
+      "title": "NEXT10 Outlines Strategy to Build BFCH Into a High-Growth Health-and-Wellness Platform",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "rss:yahoo",
+      "url": "https://finance.yahoo.com/healthcare/articles/next10-outlines-strategy-build-bfch-103000993.html?.tsrc=rss"
+    },
+    {
+      "symbol": "BFCH",
+      "date": "2026-09-24",
+      "type": "other",
+      "title": "NEXT10 Binding LOI Targets Approximately 75% Ownership of BitFrontier Capital Holdings",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "yahoo-finance",
+      "url": "https://investorshub.advfn.com/market-news/article/36905/next10-binding-loi-targets-approximately-75-ownership-of-bitfrontier-capital-holdings"
+    },
+    {
+      "symbol": "BFCH",
+      "date": "2026-09-24",
+      "type": "other",
+      "title": "NEXT10, Inc. Signs Binding LOI with BitFrontier Capital Holdings for Strategic Transaction",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "rss:yahoo",
+      "url": "https://finance.yahoo.com/healthcare/articles/next10-inc-signs-binding-loi-103000514.html?.tsrc=rss"
+    },
+    {
+      "symbol": "BFCH",
+      "date": "2026-09-23",
+      "type": "other",
+      "title": "BFCH Signs Binding LOI With NEXT10 (OTC: NXTN) at $0.0004 Per Share to Build Expanded Health, Wellness and Longevity Platform",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "rss:yahoo",
+      "url": "https://finance.yahoo.com/healthcare/articles/bfch-signs-binding-loi-next10-132000192.html?.tsrc=rss"
+    },
+    {
+      "symbol": "BFCH",
+      "date": "2026-09-15",
+      "type": "contract",
+      "title": "UNLOCKD Adds Third Brand to Growing Portfolio With Binding Agreement to Acquire 1ENERGY",
+      "sentiment": "positive",
+      "impact": "medium",
+      "source": "rss:yahoo",
+      "url": "https://finance.yahoo.com/small-business/articles/unlockd-adds-third-brand-growing-103000494.html?.tsrc=rss"
+    },
+    {
+      "symbol": "BFCH",
+      "date": "2026-09-01",
+      "type": "other",
+      "title": "UNLOCKD Expands Ancient Extracts Into Nine Mushroom World Locations as Companies Explore Next-Generation Functional Wellness Retail Concept",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "rss:yahoo",
+      "url": "https://finance.yahoo.com/small-business/articles/unlockd-expands-ancient-extracts-nine-100000652.html?.tsrc=rss"
+    },
+    {
+      "symbol": "BFCH",
+      "date": "2026-08-20",
+      "type": "other",
+      "title": "UNLOCKD Completes Initial Production Run of Morning Magic Functional Mushroom K-Cups, Targets E-Commerce and Retail Expansion",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "rss:yahoo",
+      "url": "https://finance.yahoo.com/small-business/articles/unlockd-completes-initial-production-run-103000042.html?.tsrc=rss"
+    },
+    {
+      "symbol": "BFCH",
+      "date": "2026-08-14",
+      "type": "other",
+      "title": "إفصاح SEC: 253G1 — FORM 253G1",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "sec-edgar",
+      "url": "https://www.sec.gov/Archives/edgar/data/1395005/000168316826006409/unlockd_253g1.htm"
+    },
+    {
+      "symbol": "BFCH",
+      "date": "2026-08-13",
+      "type": "other",
+      "title": "إفصاح SEC: QUALIF",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "sec-edgar",
+      "url": "https://www.sec.gov/Archives/edgar/data/1395005/999999999426000153/xslQUALIFX01/primary_doc.xml"
+    },
+    {
+      "symbol": "BFCH",
+      "date": "2026-07-27",
+      "type": "other",
+      "title": "UNLOCKD Expands International Growth Strategy With Appointment of Ancient Extracts UK Co-Founder to Its Board of Directors",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "rss:yahoo",
+      "url": "https://finance.yahoo.com/small-business/articles/unlockd-expands-international-growth-strategy-093000377.html?.tsrc=rss"
+    },
+    {
+      "symbol": "BFCH",
+      "date": "2026-07-24",
+      "type": "other",
+      "title": "إفصاح SEC: 253G2 — FORM 253(G)(2)",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "sec-edgar",
+      "url": "https://www.sec.gov/Archives/edgar/data/1395005/000168316826005758/unlockd_253g2.htm"
+    },
+    {
+      "symbol": "BFCH",
+      "date": "2026-07-24",
+      "type": "other",
+      "title": "إفصاح SEC: 253G1 — FORM 253(G)(1)",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "sec-edgar",
+      "url": "https://www.sec.gov/Archives/edgar/data/1395005/000168316826005755/unlockd_253g1.htm"
+    },
+    {
+      "symbol": "BFCH",
+      "date": "2026-07-09",
+      "type": "other",
+      "title": "إفصاح SEC: 1-A",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "sec-edgar",
+      "url": "https://www.sec.gov/Archives/edgar/data/1395005/000168316826005366/xsl1-A_X01/primary_doc.xml"
+    },
+    {
+      "symbol": "BFCH",
+      "date": "2026-06-11",
+      "type": "other",
+      "title": "UNLOCKD Reports 76% Month-Over-Month Revenue Growth at Ancient Extracts Following Acquisition",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "rss:yahoo",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/unlockd-reports-76-month-over-112235162.html?.tsrc=rss"
+    },
+    {
+      "symbol": "BFCH",
+      "date": "2026-05-19",
+      "type": "other",
+      "title": "BFCH Closes Ancient Extracts USA Acquisition, Accelerating UNLOCKD's Transition Into a Scalable Consumer Wellness Operating Platform",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "rss:yahoo",
+      "url": "https://finance.yahoo.com/sectors/healthcare/articles/bfch-closes-ancient-extracts-usa-100200813.html?.tsrc=rss"
+    },
+    {
+      "symbol": "BFCH",
+      "date": "2026-05-14",
+      "type": "other",
+      "title": "BFCH Appoints Veteran Public Company Operator John P. Gorst as Chief Executive Officer as Company Advances Ancient Extracts USA Acquisition and Platform Expansion",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "rss:yahoo",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/bfch-appoints-veteran-public-company-100000103.html?.tsrc=rss"
+    },
+    {
+      "symbol": "BFCH",
+      "date": "2026-04-23",
+      "type": "other",
+      "title": "UNLOCKD Inc. (OTCID: BFCH) Executes Binding LOI to Acquire Ancient Extracts USA Platform",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "rss:yahoo",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/unlockd-inc-otcid-bfch-executes-130000478.html?.tsrc=rss"
+    },
+    {
+      "symbol": "BFCH",
+      "date": "2026-01-14",
+      "type": "other",
+      "title": "BitFrontier Capital Holdings Inc (OTC: BFCH) Stock Price, News & Analysis - kalkine.ca",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "rss:google",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE90UDBQcTVCVFl0ZkExZTRWTWVvcDFtWFJMY3JpNGtTazhMZmVTNnZSVmljVXdkN3NmdndYdXBsMDY4MENpZHNqVFU2OUM?oc=5"
+    },
+    {
+      "symbol": "BFCH",
+      "date": "2025-10-20",
+      "type": "other",
+      "title": "UNLOCKD Inc. (OTCID: BFCH) - From Reset to Execution: Building the Public Platform for High-Growth Consumer Brands - NewMediaWire",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "rss:google",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOMVdpYURRZ0RrLUhONXpZSW5aUVcwTWZUQUl3MEdCNGFXRWMtWVFDOUN5NVJIM0RadzZYbnB4bUZMcVJFVmpsYzJCZFM5NXlfcHVWU3ZhYzhSMndBSHZ6YTlvdU1EUE9FZmpiNWR4bW1odjNtMHI2eUVFX0FiZ2tPLTNWczRlN2RsRFFTUUp3bmZiVFNLbXN0TXM1RkVlMko0M3hod0U0LWJ5VDVzcHhwM2hnYnNXYWFRd0FsV2lYT2h4OG9JbnR3bEVZMF9qYmVNQVJ3b0lRWEpQR29nbGFXOU9Ubw?oc=5"
+    },
+    {
+      "symbol": "BFCH",
+      "date": "2025-09-05",
+      "type": "other",
+      "title": "إفصاح SEC: 3",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "sec-edgar",
+      "url": "https://www.sec.gov/Archives/edgar/data/1395005/000118518525001132/xslF345X02/ownership.xml"
+    },
+    {
+      "symbol": "BFCH",
+      "date": "2023-02-13",
+      "type": "other",
+      "title": "BitFrontier Capital Holdings, Inc. completed the acquisition of ASIC Miners US from Andrew Gilton. - www.marketscreener.com",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "rss:google",
+      "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOVlg3d2VxNjVuMHZTR1ZUa3hESUFLSVVETWVfQWRjOFhwRGpHdHRzQmxkTDVRVjhjNVViRmpGZjhWS090d3RLV3huQmx4VEkweEl2aVhnby0zYnBnUmdpQ0dodGtBRlpHM3dWYm1pUDVoM1BzX2p6aGVyMWtkZEd5Q1EwZ3RHbUNqNFBBOTdtUlpzZmRDczZ5UFZvN2MybWJwNThYX2JxRl96aHIwVENBRFZNWEdOT2gta0o5V3NsREQ2enA0WWc1TkN6bmN2cmJ5blg0QXRicE5aZTY5Y1lKTktNQTVJbE9VWl80aXQ3M1hRb0dXZktvNDM5M3M5UU9tREFkU0lB?oc=5"
+    },
+    {
+      "symbol": "BFCH",
+      "date": "2022-11-15",
+      "type": "other",
+      "title": "BitFrontier Capital Holdings, Inc. (BFCH) Company Information - Simply Wall St",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "rss:google",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNZ1NMb1lJYWtUMWxldnVwSzlwakY5VkRBbFkwS09nMUs2eTltbWJ2VWtwN0JOV01Yd05raFRvSlNxNm5zRzZ0WnJaVUFXbk8xemxBcS1OYlV2UTkwM0FCNUR1d0M4Z0gtU2c2UjQybjZGNFpwcWZQTlN6blFYd2x5c1hrYnpXS3FLdnBfaTIzX1JJeWN4?oc=5"
+    },
+    {
+      "symbol": "BFCH",
+      "date": "2019-07-18",
+      "type": "other",
+      "title": "إفصاح SEC: 1-Z",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "sec-edgar",
+      "url": "https://www.sec.gov/Archives/edgar/data/1395005/000139500519000001/xsl1-Z_X01/primary_doc.xml"
+    }
+  ],
+  "dilution": [
+    {
+      "symbol": "BFCH",
+      "kind": "news-offering",
+      "date": "2026-11-04",
+      "title": "BFCH Plans 10-Fold Increase in Regulation A Offering Price to $0.001 Per Share",
+      "severity": "high",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/bfch-plans-10-fold-increase-120000340.html?.tsrc=rss",
+      "source": "rss:yahoo"
+    },
+    {
+      "symbol": "BFCH",
+      "kind": "delay",
+      "date": "2009-08-17",
+      "title": "تأخير في تقديم NT 10-Q (مخاطر امتثال)",
+      "severity": "high",
+      "url": "https://www.sec.gov/Archives/edgar/data/1395005/000141540809000363/purio-nt10q.htm",
+      "source": "sec-edgar"
+    },
+    {
+      "symbol": "BFCH",
+      "kind": "8-K",
+      "date": "2008-03-19",
+      "title": "8-K بند 1.01,9.01 — اتفاقية/إصدار أسهم",
+      "severity": "medium",
+      "url": "https://www.sec.gov/Archives/edgar/data/1395005/000106299308001136/form8k.htm",
+      "source": "sec-edgar"
+    },
+    {
+      "symbol": "BFCH",
+      "kind": "delay",
+      "date": "2008-02-29",
+      "title": "تأخير في تقديم NT 10-K (مخاطر امتثال)",
+      "severity": "high",
+      "url": "https://www.sec.gov/Archives/edgar/data/1395005/000108503708000257/formnt.htm",
+      "source": "sec-edgar"
+    },
+    {
+      "symbol": "BFCH",
+      "kind": "8-K",
+      "date": "2008-02-14",
+      "title": "8-K بند 1.01,2.01,5.01,5.02,5.03,5.06,9.01 — اتفاقية/إصدار أسهم",
+      "severity": "medium",
+      "url": "https://www.sec.gov/Archives/edgar/data/1395005/000141540808000085/purio8-k.htm",
+      "source": "sec-edgar"
+    },
+    {
+      "symbol": "BFCH",
+      "kind": "8-K",
+      "date": "2007-12-11",
+      "title": "8-K بند 1.01,5.03,7.01,9.01 — اتفاقية/إصدار أسهم",
+      "severity": "medium",
+      "url": "https://www.sec.gov/Archives/edgar/data/1395005/000108503707002632/form8k.htm",
+      "source": "sec-edgar"
+    },
+    {
+      "symbol": "BFCH",
+      "kind": "effectiveness",
+      "date": "2007-05-17",
+      "title": "إفصاح EFFECT",
+      "severity": "medium",
+      "url": "https://www.sec.gov/Archives/edgar/data/1395005/999999999507002002/xslEFFECTX01/primary_doc.xml",
+      "source": "sec-edgar"
+    }
+  ],
+  "risk_flags": [
+    "سيولة منخفضة — تنبيه فقط وليس شرط استبعاد"
+  ],
+  "positive_news": [
+    {
+      "symbol": "BFCH",
+      "date": "2026-09-15",
+      "type": "contract",
+      "title": "UNLOCKD Adds Third Brand to Growing Portfolio With Binding Agreement to Acquire 1ENERGY",
+      "sentiment": "positive",
+      "impact": "medium",
+      "source": "rss:yahoo",
+      "url": "https://finance.yahoo.com/small-business/articles/unlockd-adds-third-brand-growing-103000494.html?.tsrc=rss"
+    }
+  ],
+  "negative_news": [
+    {
+      "symbol": "BFCH",
+      "date": "2026-11-04",
+      "type": "offering",
+      "title": "BFCH Plans 10-Fold Increase in Regulation A Offering Price to $0.001 Per Share",
+      "sentiment": "negative",
+      "impact": "high",
+      "source": "rss:yahoo",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/bfch-plans-10-fold-increase-120000340.html?.tsrc=rss"
+    }
+  ],
+  "phase": 7,
+  "display_phase": 7,
+  "phase_key": "REJECTED",
+  "phase_ar": "مستبعد",
+  "eligible": false,
+  "watchlist": false,
+  "gam_candidate": false,
+  "gam_reasons": [],
+  "gam_rsi_scope": "current_scan_price_series",
+  "rejection_codes": [
+    "price",
+    "rsi",
+    "missing_short_shares"
+  ],
+  "rejections": [
+    "سعر الإقفال 0.45$ خارج نطاق الاستراتيجية (1.0$ - 5.0$)",
+    "RSI لم ينزل تحت 30 (أدنى قيمة 49.39) — لا يوجد تشبع بيعي",
+    "عدد الأسهم المكشوفة غير متاح/غير صالح؛ لا يمكن التحقق من شرط أقل من 20,000"
+  ],
+  "core_filters": [
+    {
+      "key": "price",
+      "label_ar": "السعر ضمن نطاق البيني",
+      "rule_ar": "1$ ≤ آخر إغلاق ≤ 5$ (الحدان مشمولان)",
+      "value": 0.45,
+      "display": "0.4500$",
+      "ok": false,
+      "data_available": true,
+      "reason": "سعر الإقفال 0.45$ خارج نطاق الاستراتيجية (1.0$ - 5.0$)"
+    },
+    {
+      "key": "reverse_split",
+      "label_ar": "تقسيم عكسي منفّذ حديثاً",
+      "rule_ar": "تقسيم عكسي منفّذ خلال ≤ 60 يوماً وبعامل > 1",
+      "value": 10,
+      "display": "1-for-4000 · 2026-12-16 · عمر 10 يوم",
+      "ok": true,
+      "data_available": true,
+      "reason": ""
+    },
+    {
+      "key": "decline",
+      "label_ar": "هبوط كافٍ من قمة ما بعد التقسيم",
+      "rule_ar": "هبوط ≥ 30% من أعلى قمة بعد التقسيم",
+      "value": -93.3333,
+      "display": "93.33% من قمة ما بعد التقسيم · القمة 0.7500$",
+      "ok": true,
+      "data_available": true,
+      "reason": ""
+    },
+    {
+      "key": "rsi",
+      "label_ar": "تشبع بيعي أثناء تكوّن القاع",
+      "rule_ar": "RSI(14) < 30 أثناء تكوّن القاع",
+      "value": 49.3909,
+      "display": "أدنى RSI 49.39 (2026-12-17)",
+      "ok": false,
+      "data_available": true,
+      "reason": "RSI لم ينزل تحت 30 (أدنى قيمة 49.39) — لا يوجد تشبع بيعي"
+    },
+    {
+      "key": "short_shares",
+      "label_ar": "انخفاض الأسهم المكشوفة",
+      "rule_ar": "عدد الأسهم المكشوفة < 20,000 سهم (حصرياً)",
+      "value": null,
+      "display": "بيانات المراكز المكشوفة غير متاحة",
+      "ok": false,
+      "data_available": false,
+      "reason": "عدد الأسهم المكشوفة غير متاح/غير صالح؛ لا يمكن التحقق من شرط أقل من 20,000"
+    }
+  ],
+  "notes": [
+    "حدث تاريخي متجاهَل: تقسيم عكسي عمره 5917 يوماً (1-for-400) — خارج نافذة 60 يوماً المطلوبة",
+    "الثبات على القاع جلسة واحدة — لم يكتمل شرط 3 جلسات بعد (مرحلة تكوّن القاعدة)",
+    "مستبعد من قائمة الفرص — راجع أسباب الاستبعاد"
+  ],
+  "score": 25.0,
+  "grade": "D",
+  "breakdown": [
+    {
+      "key": "volume",
+      "ar": "جفاف الحجم",
+      "score": 100.0,
+      "weight": 25,
+      "detail": "أدنى جفاف مستخدم (3 جلسات / 20 سابقة): 0.00 · قاعدة القاع: 0.00",
+      "points": 25.0
+    },
+    {
+      "key": "patterns",
+      "ar": "النماذج الفنية البديلة",
+      "score": 0.0,
+      "weight": 35,
+      "detail": "لا نموذج مؤكد/متكوّن — صفر نقاط؛ لا استبعاد",
+      "points": 0.0
+    },
+    {
+      "key": "support",
+      "ar": "اختبار الدعم وسحب السيولة",
+      "score": 0,
+      "weight": 25,
+      "detail": "اختبار دعم: لا · سحب واستعادة: لا",
+      "points": 0.0
+    },
+    {
+      "key": "ema",
+      "ar": "تفاعل EMA 20 / 30 / 50",
+      "score": 0.0,
+      "weight": 15,
+      "detail": "EMA20: تحته / غير صاعد · EMA30: تحته / غير صاعد · EMA50: تحته / غير صاعد",
+      "points": 0.0
+    }
+  ],
+  "confirmations": [
+    "MACD يتجه للتحسّن",
+    "1 قاع صاعد في البنية"
+  ],
+  "levels": {
+    "trigger": 0.5625,
+    "entry_zone": [
+      0.441,
+      0.5625
+    ],
+    "stop": 0.45,
+    "stop_pct": -20.0,
+    "stop_structural": 0.047,
+    "stop_structural_pct": -91.64,
+    "targets": {
+      "t1_382": 0.3174,
+      "t2_618": 0.4826,
+      "t3_full": 0.75
+    },
+    "rr_t1": -2.18,
+    "rr_t2": -0.71,
+    "risk_per_share": 0.1125,
+    "reward_t2_per_share": -0.0799,
+    "atr_pct": 72.94,
+    "bottom": 0.05,
+    "peak": 0.75,
+    "last": 0.45,
+    "base_high": 0.65,
+    "ema9": 0.4244,
+    "ema20": 0.5311,
+    "support": 0.05,
+    "impulse_high": 0.65,
+    "resistance": 0.65,
+    "sweep_low": null,
+    "reclaim_level": 0.0502,
+    "position_note_ar": "مخاطرة السهم عالية (ATR 72.9%) — استخدم حجم مركز صغير؛ مثال: مخاطرة 0.5-1% من رأس المال لكل صفقة، والوقف عند 0.45$ (-20.0% من نقطة الدخول)."
+  },
+  "patterns_daily": [
+    {
+      "name": "higher_lows",
+      "name_ar": "بنية قيعان صاعدة",
+      "tf": "1D",
+      "confidence": 0.55,
+      "bias": "bullish",
+      "description_ar": "بنية قيعان صاعدة: 1 قاع صاعد منذ بداية القاعدة (0.050 → 0.130) وهو أول دليل على انتقال العرض إلى الطلب.",
+      "levels": {
+        "first_low": 0.05,
+        "last_low": 0.13
+      },
+      "status": "confirmed"
+    }
+  ],
+  "patterns_4h": [
+    {
+      "name": "descending_channel",
+      "name_ar": "قناة هابطة",
+      "tf": "4H",
+      "confidence": 0.65,
+      "bias": "bearish",
+      "description_ar": "قناة هابطة بانحدار -0.59% للشمعة (30 شمعة). سقف القناة عند 1.072 والسعر أسفله بفارق 62.7% — ننتظر اختراقاً بإغلاق.",
+      "levels": {
+        "channel_upper": 1.0719,
+        "channel_mid": 0.764,
+        "channel_lower": 0.5445
+      },
+      "status": "forming"
+    },
+    {
+      "name": "volume_dryup",
+      "name_ar": "جفاف حجم ثم انفجار",
+      "tf": "4H",
+      "confidence": 0.65,
+      "bias": "neutral",
+      "description_ar": "جفاف الحجم: أدنى حجم في النصف الأخير من النافذة = 0% من متوسط ما قبله ، ولم يحدث بعد انفجار حجمي (ننتظر تأكيد السيولة).",
+      "levels": null,
+      "status": "forming"
+    },
+    {
+      "name": "double_bottom",
+      "name_ar": "قاع مزدوج (W)",
+      "tf": "4H",
+      "confidence": 0.6,
+      "bias": "bullish",
+      "description_ar": "قاع مزدوج: قاع 0.400 بتاريخ 2026-11-12 وقاع 0.400 بتاريخ 2026-11-30 بفارق 0.0%، وخط العنق عند 0.800 (100.0% فوق القاع). ننتظر إغلاقاً فوق 0.800 لتأكيد الاختراق.",
+      "levels": {
+        "bottom1": 0.4,
+        "bottom2": 0.4,
+        "neckline": 0.8
+      },
+      "status": "forming"
+    }
+  ],
+  "h4": {
+    "available": true,
+    "last": 0.4,
+    "rsi": 35.85,
+    "trend": "down",
+    "ema20": 0.7162,
+    "ema50": 0.7616,
+    "rvol": 0.0,
+    "macd_hist": -0.03539,
+    "channel_broken": false,
+    "higher_lows": 0,
+    "bullish_divergence": false,
+    "aligned": false
+  },
+  "why_ar": [
+    "تقسيم عكسي 1-for-4000 منفّذ في 2026-12-16 (عمر 10 يوماً) — داخل نافذة الشهرين المطلوبة بالاستراتيجية.",
+    "افتتح يوم التقسيم على 0.4$ وصعد إلى 0.75$ (+87.5%) ثم فشل في الثبات فوق الصعود.",
+    "موجة هبوط 93.3% من القمة 0.75$ إلى القاع المرجعي 0.05$ بتاريخ 2026-12-17 — هبوط يتجاوز شرط 50% (سيناريو مثالي).",
+    "RSI وصل إلى 49.39 (تشبع بيعي و 0 جلسة تحت 30) والحالي 46.69 ولم يتأكد التحسّن بعد.",
+    "ثبات جلسة واحدة على القاع 0.05$ داخل نطاق 1200.0%، والقاع صامد.",
+    "الانطلاقة بعد الثبات: +-0.0% من إغلاق القاعدة (0.65$) إلى 0.65$ (2026-12-18) — أقل من المستهدف (20%) قليلاً.",
+    "أقرب مقاومة عند 0.65$ (تشكّلت 2026-12-17) — على 1200.0% من الدعم الرئيسي، واختُبرها السعر في 2026-12-18 عند 0.65$ وتوقف عندها بفارق 0.0% ثم تراجع.",
+    "حالة التسلسل: انطلاقة ضعيفة (+-0% — المستهدف ≈20%).",
+    "تأكيدات فنية: MACD يتجه للتحسّن، 1 قاع صاعد في البنية.",
+    "فريم 4 ساعات: الاتجاه هابط، RSI 35.85",
+    "عدد الأسهم 647.8K — الفلوت 12.35B سهم.",
+    "أبرز نموذج فني: بنية قيعان صاعدة — بنية قيعان صاعدة: 1 قاع صاعد منذ بداية القاعدة (0.050 → 0.130) وهو أول دليل على انتقال العرض إلى الطلب.",
+    "أخبار سلبية: BFCH Plans 10-Fold Increase in Regulation A Offering Price to $0.001 Per Share",
+    "محفزات إيجابية: UNLOCKD Adds Third Brand to Growing Portfolio With Binding Agreement to Acquire "
+  ],
+  "action_ar": "غير مؤهل حالياً — يبقى في الجدول العام كمستبعد، ولا توجد إشارة دخول أو توصية.",
+  "note_ar": "",
+  "phase_info": {
+    "key": "REJECTED",
+    "ar": "مستبعد",
+    "color": "#5b6472",
+    "desc": "لم يستوفِ شروط الاستراتيجية (راجع أسباب الاستبعاد)."
+  },
+  "phase_color": "#5b6472"
+}

@@ -1,0 +1,1124 @@
+{
+  "symbol": "SGLY",
+  "name": "Compower Ltd.",
+  "sector": "Industrials",
+  "industry": "Integrated Freight & Logistics",
+  "exchange": "NCM",
+  "data_source": "live",
+  "price_source": "yahoo-finance",
+  "split_source": "yahoo-finance",
+  "fundamentals_source": "yahoo-finance",
+  "news_source": "rss:google+rss:yahoo+sec-edgar+yahoo-finance",
+  "synthetic": false,
+  "as_of": "2026-12-24",
+  "last_close": 4.24,
+  "change_pct": 126.74,
+  "dollar_volume": 7195275.0,
+  "rs_found": true,
+  "rs_date": "2026-11-27",
+  "rs_age_days": 29,
+  "rs_ratio_str": "1-for-10",
+  "rs_ratio": 10.0,
+  "rs_source": "yahoo-finance",
+  "rs_url": "",
+  "rs_open": 3.47,
+  "spike_high": 5.75,
+  "spike_pct": 65.7061,
+  "spike_date": "2026-12-24",
+  "decline_pct": -66.08695569245711,
+  "peak_date": "2026-12-24",
+  "bottom_price": 1.95,
+  "bottom_date": "2026-12-24",
+  "base_sessions": 0,
+  "base_high": 1.95,
+  "base_low": 1.95,
+  "base_range_pct": 0.0,
+  "base_broken": false,
+  "volume_dryup": 336.234,
+  "atr_pct": 19.4,
+  "rsi_now": 57.65,
+  "rsi_trough": 57.64632979621247,
+  "rsi_trough_date": "2026-12-24",
+  "rsi_sessions_below_30": 0,
+  "rsi_recovered": true,
+  "above_ema9_sessions": 1,
+  "macd_turning": true,
+  "macd_hist": 0.14579,
+  "channel_slope_pct": -3.692,
+  "channel_upper": 5.4568,
+  "channel_broken": false,
+  "rvol": 19.62,
+  "higher_lows": 0,
+  "squeeze": false,
+  "lifecycle_stage": "بانتظار جلسات ما بعد الثبات",
+  "lifecycle_ready": false,
+  "lifecycle_failed": false,
+  "lifecycle_checks": [],
+  "impulse_pct": null,
+  "impulse_high": null,
+  "impulse_date": null,
+  "resistance_level": null,
+  "resistance_distance_pct": null,
+  "resistance_date": null,
+  "pullback_type": null,
+  "pullback_low": null,
+  "pullback_date": null,
+  "sweep_low": null,
+  "sweep_depth_pct": null,
+  "sweep_date": null,
+  "reclaim_level": null,
+  "reclaim_sessions": 0,
+  "reclaim_date": null,
+  "support_level": null,
+  "support_hold_ok": false,
+  "base_close": 4.24,
+  "lifecycle_sequence_ok": false,
+  "resistance_kind": null,
+  "spark": [
+    5.0,
+    5.1,
+    4.2,
+    5.3,
+    4.8,
+    4.2,
+    4.0,
+    4.6,
+    5.8,
+    5.8,
+    6.3,
+    6.8,
+    5.5,
+    5.0,
+    4.2,
+    4.1,
+    3.9,
+    3.7,
+    3.5,
+    3.5,
+    4.03,
+    3.46,
+    3.41,
+    3.25,
+    4.7,
+    4.08,
+    3.96,
+    3.9,
+    3.82,
+    3.01,
+    2.67,
+    2.51,
+    1.82,
+    1.8,
+    1.72,
+    1.67,
+    1.6,
+    1.74,
+    1.87,
+    4.24
+  ],
+  "resistance_tested": false,
+  "resistance_stall_pct": null,
+  "shares_out": 559987.0,
+  "float_shares": 559987.0,
+  "market_cap": 2374344.0,
+  "avg_volume": 640016.0,
+  "insider_pct": null,
+  "institutional_pct": 8.52,
+  "short_pct_float": 2.89,
+  "short_as_of": "1795996800",
+  "short_shares": 16176.0,
+  "days_to_cover": 0.47,
+  "short_change_pct": -76.1,
+  "short_volume_ratio": 0.506,
+  "short_source": "yahoo-finance+finra-regsho",
+  "catalysts": [
+    {
+      "symbol": "SGLY",
+      "date": "2026-12-25",
+      "type": "other",
+      "title": "Biggest movers of the December 24, 2026 session - Quantisnow",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "rss:google",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5QUXZMbkdPSkRUY1lsUDJHYktPSDh4MGN0cXVfRWJsNy1palp6d0d5TjBJNU12eUZxS1Y0SGVUdnlXSU5LdnIxYWRPam1PSGFlMVk5amtkbnZpeHRIXzdKVVRiZHhRTl9xSGI2ZXFzdw?oc=5"
+    },
+    {
+      "symbol": "SGLY",
+      "date": "2026-12-24",
+      "type": "other",
+      "title": "Today's US Session Stock Market Movers: SGLY and CLRB Lead Gainers, AXG and MIRA Lead Losers - ChartMill",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "rss:google",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQTGl1alVBNndtd3FYTTYtbUxhN3FnRDBIS0dHa0xQYmhOMFdqdlA4aFlYTUI5cmNudFRWRUVyWE9JX2xNeWlWMk1zeEoyUEN5YXZoek1OM1dNSER6emVnbU5EVGJUeGVSY1RHajVtbE5FbzJDZGZtZW11T2VyVVJ0VUlaSXF4eVFScGVXY3RoMWx5VjYwaWNKd1ZHeUowcGk2QnFyLTVVS1pWTHRCM20xd193aGZZTlVkTlJGcTRFZ181Y1hnZkFRYmFKLW1FdFhZM3E0U1dVX3A?oc=5"
+    },
+    {
+      "symbol": "SGLY",
+      "date": "2026-12-24",
+      "type": "other",
+      "title": "Compower shares surge as traders appear to focus on micro-float dynamics after reverse split - Quiver Quantitative",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "rss:google",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQdEhqOXIxUTR0alp2U2l3bzNhNjJiSkk0alBlc2h2NWljYXRUekp2OVVCRVdFUTFqTVlGNjlvSFBBQW8zYjVDbENnemR3R0lINHp0d3JGMEtxcDZlVUFqd2RlRlRmZ0xSTVA4eThNV3pCRndad2t6SUtpaXVpdkVtN2VySEI3Tzhnd2lEZElBb3FoVHowQ3M4ZnRqMllHaGFDWG5zM1I1bHNUU2dtaUh2QVlmWG5HUW5lMGphREd3aEdVMjQ?oc=5"
+    },
+    {
+      "symbol": "SGLY",
+      "date": "2026-12-24",
+      "type": "other",
+      "title": "Top Stock Gainers and Losers in Today's US Session - ChartMill",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "rss:google",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNY0Jac1Vya0EwaDBobW0tdHl5a3lBWW0zS21neVVtRVI2VklmYnc4am83N2JBeW9tTWpUaVBxUGhESW5UMmhqby1ZMnpnbFhWaGptcmxzX0lrRzdZOWtlYndJd1BlQ2hsQldZbGZWajRJOWxIQ1ViVm9wMENxQUl5cGtseXgxZURmeEk4RTBFZmpVVTUtQktRaEJhcHNhMzBzeUVj?oc=5"
+    },
+    {
+      "symbol": "SGLY",
+      "date": "2026-12-23",
+      "type": "other",
+      "title": "Compower Ltd. Market Cap – NASDAQ:SGLY - TradingView",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "rss:google",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1JZEN1YnMwVmgxLWU5a0w3cTVKX1Rjbmw5anRjTndPOXlLalVsOWVJQlZWLWotRHpoSVlpa0I3NWhtb05GS1BCVmxGTDdLUHhTcmtBRTBzazBtTmt5QnozcTF4Ym9xYklKaE9Hd1NZOWR3bFV3eGYzZzRR?oc=5"
+    },
+    {
+      "symbol": "SGLY",
+      "date": "2026-12-20",
+      "type": "other",
+      "title": "Singularity Future Technology Ltd. (SGLY) Stock Price History & Data - Traders Union",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "rss:google",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1venRQYTV2Zm5pN0xvemhNRXZZVjBKUl9kYWE0VTROVk5aUlFtRTQ1WFRtWHgwUlpFVWg2RlNFWHBiT3VXY2pFNDNpYjBQY0hobjFwQXpIbm1TRmwtT3A1blN3cl90QUhwVXFV?oc=5"
+    },
+    {
+      "symbol": "SGLY",
+      "date": "2026-12-01",
+      "type": "other",
+      "title": "12 Industrials Stocks Moving In Tuesday's Pre-Market Session - Lichen International (NASDAQ:LICN), Compow - Benzinga",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "rss:google",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQeVN4VFB2NkxSMkhlSFViUl8wOFdxWnRkaUo5Rm05aVJ6VlFUNTZaUXhES0F2Q3JIbnU1NGNzR0VxNUdkVHVYVzVIT3MxdEFKcU83b2luaDBSOHI1WXhPQlJ5aVRuREVoWDI4X0dMMnNjM1RpdU1oWkdlOGp4WnZKZEE4dk45bUJ5THJIR0NhcGtONHBHbDNKakluSUIyckpMcXZ5NVFuZFF4YTBvamJQbzJvLUlBRUVVUXc?oc=5"
+    },
+    {
+      "symbol": "SGLY",
+      "date": "2026-11-27",
+      "type": "other",
+      "title": "12 Industrials Stocks Moving In Friday's Intraday Session - Benzinga",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "rss:google",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOZVZQVGVwV3FwLU85Z216Z0ZfbXBrWVBLVUdHZVg4RGczMkVnTnBqM1R3Z2dCOWZJUlRsOWdnZG1KMTZQcGpxS0FsT0N5VUdLNlRaRDY5RWFtS0ZoelhPUGtWc256cmRFdjhrVWN2a1A1ajR2aHFzNUpMLWIzbGFJLXQ5cloxZ0x4dGx6RE4zeXEzVmJ4V1FaTG9GcWhOYTlLb3FOVVdMMEJodHJyc3BLX2l4SFBrZw?oc=5"
+    },
+    {
+      "symbol": "SGLY",
+      "date": "2026-11-24",
+      "type": "other",
+      "title": "Compower (SGLY): Singularity Future Technology Ltd. filed SEC Form... - Quantisnow",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "rss:google",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPT3VLZFZlV0g1WkJWSENmeGZxWWtPNmtPWkh2N2ZCMUlYY0IzRDNIeGt4RTZNa3JnUHUtU1FYRUlmaU5ISHlrOGM2czNuU3lUdy1hQnNpc3lqY1RkbVlUcWEwUlZFN1hZRWhxYUhaQUVpY1Flb21vT08xeE0xMWs0cVlfRVR0aUcxcHV5Y3ZiRkZQVDlnRGx2dThncGZwek1YeS1MVV9fT2xKV3hiRUhMc010NlBkakw1?oc=5"
+    },
+    {
+      "symbol": "SGLY",
+      "date": "2026-11-24",
+      "type": "other",
+      "title": "Fractional shares will be rounded up in the reverse split at Singularity Future (SGLY). - StockTitan",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "rss:google",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPQXVvYnRrNEozOXZ1MHJhcm9HZllHdzZ6dEk0ZVBsUm9fM0JFMllObTRHcFo5UkZQQXhtdWFiQjJyU25vMTF3VzNhU3l5Y1FIc3VCalBNS05GWi0tUVJ4czItX09TejRVakJ1TDNkXzY3X0JIbUQzSldjLXhNZGhtU3JmWlNGN19zajNzZlhYc0M4eVUzNDVaUkZqZE5EVlJQVHJLYmVHakIxZjRtb05TSFpPXzMxdmZOQ0JTUlc2bw?oc=5"
+    },
+    {
+      "symbol": "SGLY",
+      "date": "2026-11-24",
+      "type": "other",
+      "title": "إفصاح SEC: 8-K — CURRENT REPORT",
+      "sentiment": "neutral",
+      "impact": "medium",
+      "source": "sec-edgar",
+      "url": "https://www.sec.gov/Archives/edgar/data/1422892/000121390026123446/ea0313291-8k_singularity.htm"
+    },
+    {
+      "symbol": "SGLY",
+      "date": "2026-11-16",
+      "type": "earnings",
+      "title": "إفصاح SEC: 10-Q — QUARTERLY REPORT",
+      "sentiment": "neutral",
+      "impact": "medium",
+      "source": "sec-edgar",
+      "url": "https://www.sec.gov/Archives/edgar/data/1422892/000121390026120610/ea0311470-10q_singular.htm"
+    },
+    {
+      "symbol": "SGLY",
+      "date": "2026-11-13",
+      "type": "other",
+      "title": "A July reverse split leaves Singularity Future (SGLY) without Nasdaq’s usual 180-day grace period. - StockTitan",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "rss:google",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOQWxIVFVJbVB1dE1Dc0tMNWhXd2VHZGhGTW9HdWt1enBUVS1aY3RlaW03aEJ5Z0dxV2xyTEZUSXZoSzA0OWVQMGoyWlhqVVdEcm1kLVpkT3FqZU1WZVJYSlp0N0dyQXpGbjlpeWo5X3dvUEdWYi00VFU3ckg4Z1l1MFZEUVJNOEtPWEJ5YlFacDc3VjUxRU83b204QW5yVFJac2JMblZuWC1WdURVVW50OWFvODRUWlJWNDhIc0czbw?oc=5"
+    },
+    {
+      "symbol": "SGLY",
+      "date": "2026-10-29",
+      "type": "other",
+      "title": "Why Is Singularity Future Technology (NASDAQ:SGLY) Penny Stock Up 23% Today Without a New Company Release? - kalkine.ca",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "rss:google",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPdDN3NzVmZUJ5WUpSXzBWcFJNWTM2dWc1dVVZZ0pfcmNNNW83X2dUcmRiQXJNakM2cUlORmxmU19sMDUyRjJsd3I2UFg5c1V4SG9kTFNwZkVsZ21KMkhZVzgxVUl1dUhTZzZ5a0FYMVRwR3VkQkdIay16LUZtMmQzMU94ZHBuWDRZQ092Tk1GN0phSU1VcmgtZW1MbEtsOHA4bVF5MzU2UXc5NTdkX09NbHVCakdPTU0tSnBvc21sN0ZvTW9QWG1hbDA0RHpiRlMwWUtMTg?oc=5"
+    },
+    {
+      "symbol": "SGLY",
+      "date": "2026-10-27",
+      "type": "other",
+      "title": "إفصاح SEC: DEFR14A — REVISED DEFINITIVE PROXY STATEMENT",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "sec-edgar",
+      "url": "https://www.sec.gov/Archives/edgar/data/1422892/000121390026112755/ea0307929-defr14a_singular.htm"
+    },
+    {
+      "symbol": "SGLY",
+      "date": "2026-09-29",
+      "type": "earnings",
+      "title": "إفصاح SEC: 10-K — ANNUAL REPORT",
+      "sentiment": "neutral",
+      "impact": "medium",
+      "source": "sec-edgar",
+      "url": "https://www.sec.gov/Archives/edgar/data/1422892/000121390026104650/ea0305950-10k_singularity.htm"
+    },
+    {
+      "symbol": "SGLY",
+      "date": "2026-09-29",
+      "type": "other",
+      "title": "إفصاح SEC: NT 10-K — NOTIFICATION OF LATE FILING",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "sec-edgar",
+      "url": "https://www.sec.gov/Archives/edgar/data/1422892/000121390026104272/ea0306947-nt10k_singularity.htm"
+    },
+    {
+      "symbol": "SGLY",
+      "date": "2026-09-10",
+      "type": "other",
+      "title": "إفصاح SEC: SCHEDULE 13G/A",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "sec-edgar",
+      "url": "https://www.sec.gov/Archives/edgar/data/1422892/000149315226042211/xslSCHEDULE_13G_X02/primary_doc.xml"
+    },
+    {
+      "symbol": "SGLY",
+      "date": "2026-09-02",
+      "type": "other",
+      "title": "إفصاح SEC: PRER14A — REVISED PRELIMINARY PROXY STATEMENT",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "sec-edgar",
+      "url": "https://www.sec.gov/Archives/edgar/data/1422892/000121390026096762/ea0304358-prer14a_singular.htm"
+    },
+    {
+      "symbol": "SGLY",
+      "date": "2026-08-27",
+      "type": "other",
+      "title": "إفصاح SEC: DEF 14A — DEFINITIVE PROXY STATEMENT",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "sec-edgar",
+      "url": "https://www.sec.gov/Archives/edgar/data/1422892/000121390026094212/ea0303541-def14a_singularity.htm"
+    },
+    {
+      "symbol": "SGLY",
+      "date": "2026-08-26",
+      "type": "contract",
+      "title": "Singularity and AKD Development Inc. Enter Into Development Services Framework Agreement for Florence, South Carolina Data Center and Power Infrastructure Project",
+      "sentiment": "positive",
+      "impact": "medium",
+      "source": "rss:yahoo",
+      "url": "https://finance.yahoo.com/technology/articles/singularity-akd-development-inc-enter-100000377.html?.tsrc=rss"
+    },
+    {
+      "symbol": "SGLY",
+      "date": "2026-08-25",
+      "type": "offering",
+      "title": "Singularity Future Technology Raises $6.8 Million in Two Registered Direct Offerings; Ends Allocation Right - TradingView",
+      "sentiment": "negative",
+      "impact": "high",
+      "source": "rss:google",
+      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPR1M2Y20zRDFMRDcyVWRZZmdTR0Z3dHVjQjVfdUJjblBoQmRXLWNBZGQ1a2x3ZWJpbHhyNm5SSEFqVHpLSS04VGs1bHo1dXVYZlZzczBMcHluajlGSjNFV21WcXBMbmktMy1WcU5KQ3o5akQ5N3Nsam1JSE1FenQ0ZWR1bnowUVp3RXQ4NzlCeTNDaXFDMGNvN0N1SE9uSjdGUUtEVE45WnVVYTJDYkxSUXdhV2xrTFAxMXF4aUxpWVhZbzJZcUFKNnZvcXJUc2VsVGYwdno3dy1wc2JCYldtN3dUUjh4Z2Nvd3BDWWRQMENwMEdETjF5UGtGOA?oc=5"
+    },
+    {
+      "symbol": "SGLY",
+      "date": "2026-08-25",
+      "type": "other",
+      "title": "إفصاح SEC: SCHEDULE 13G",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "sec-edgar",
+      "url": "https://www.sec.gov/Archives/edgar/data/1422892/000149315226040071/xslSCHEDULE_13G_X02/primary_doc.xml"
+    },
+    {
+      "symbol": "SGLY",
+      "date": "2026-08-21",
+      "type": "offering",
+      "title": "Univest Securities, LLC Announces Closing of $5.0 Million Registered Direct Offering Priced At-The-Market Under Nasdaq Rules for its Client Singularity Future Technology Ltd. (NASDAQ: SGLY)",
+      "sentiment": "negative",
+      "impact": "high",
+      "source": "rss:yahoo",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/univest-securities-llc-announces-closing-210000732.html?.tsrc=rss"
+    },
+    {
+      "symbol": "SGLY",
+      "date": "2026-08-21",
+      "type": "offering",
+      "title": "إفصاح SEC: 424B5 — PROSPECTUS SUPPLEMENT",
+      "sentiment": "negative",
+      "impact": "high",
+      "source": "sec-edgar",
+      "url": "https://www.sec.gov/Archives/edgar/data/1422892/000121390026092429/ea0302988-424b5_singularity.htm"
+    },
+    {
+      "symbol": "SGLY",
+      "date": "2026-08-20",
+      "type": "contract",
+      "title": "Singularity Future Technology Signs Framework Agreement for Potential 900-Acre AI Data Center Campus",
+      "sentiment": "positive",
+      "impact": "medium",
+      "source": "yahoo-finance",
+      "url": "https://investorshub.advfn.com/market-news/article/34747/singularity-future-technology-signs-framework-agreement-for-potential-900-acre-ai-data-center-campus"
+    },
+    {
+      "symbol": "SGLY",
+      "date": "2026-08-20",
+      "type": "offering",
+      "title": "Singularity Future Technology Ltd. Announces Pricing of $5.0 Million Registered Direct Offering Priced At-The-Market Under Nasdaq Rules",
+      "sentiment": "negative",
+      "impact": "high",
+      "source": "rss:yahoo",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/singularity-future-technology-ltd-announces-132900736.html?.tsrc=rss"
+    },
+    {
+      "symbol": "SGLY",
+      "date": "2026-08-20",
+      "type": "contract",
+      "title": "SGLY Enters Into Non-Binding Strategic Framework Agreement for Potential 900-Acre South Carolina AI Data Center Campus",
+      "sentiment": "positive",
+      "impact": "medium",
+      "source": "rss:yahoo",
+      "url": "https://finance.yahoo.com/technology/ai/articles/sgly-enters-non-binding-strategic-100000928.html?.tsrc=rss"
+    },
+    {
+      "symbol": "SGLY",
+      "date": "2026-08-20",
+      "type": "other",
+      "title": "Why Is Singularity Future Tech Stock Soaring Today? - Compower (NASDAQ:SGLY) - Benzinga",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "rss:google",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNVzVMMGplZ3VyUWtNanRKOTFXcnllaTFYRDdqdFFsRkxoR2Ezck9mQmJ2Rk1QOWJHc0lJWDhGYTFMZEJCQkFTak1IZ2I3aUdYTlBrZm9XM2QxOGtaaklFYkpnSkh4UlR5X1NYbWVFdWxzU2tuWFBIOEctenh6dzVSREUyZ1FoVGZDTHgwSTJFdTJlZU1LejAxQ0l2RUx2SGhBekdsY24xaVY1Tmdka0F4Tw?oc=5"
+    },
+    {
+      "symbol": "SGLY",
+      "date": "2026-08-20",
+      "type": "other",
+      "title": "SGLY Stock Whipsaws As Traders Target High-Volatility Moves - timothysykes.com",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "rss:google",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPeEdRNElIRDk1amp4VGY0RHlxZFNfQ0dOa0V1aHJ5eUkzZ3lhd2RRNUJ2V1d1elRCbnNsTlZkRGNWbWo2ckllUGwwTXI4R2dTb2JPREVfa0g2Z1lZNExxa0NUbkZkUUh6NlhJczFfa3JOS2h3SVBkUmc3dUdyRWNqOVh6NEFFMm9FRGEtZ0Jn?oc=5"
+    },
+    {
+      "symbol": "SGLY",
+      "date": "2026-08-20",
+      "type": "offering",
+      "title": "Singularity Future Technology prices $5M stock offering - Investing.com",
+      "sentiment": "negative",
+      "impact": "high",
+      "source": "rss:google",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPNVhqME9BR3ZLRTRCeHR4OHN3elNHdXNZTzE4MnhxUnpQRTZ3czBGa1IyUzZxOW9wN2ZtYXV5QkQzTGRYTjVsMUVtNVFPdUl4b00ydTU4SkpyVHlaa3hFaGh2MlVQeGxIQlRxY2pIUGZlenpPRUFKWDZEUzVlMlFTNHNScktkSjgwMWtiNmJrUTk2QU9mRVJyTi12NktRMnpid3lpRks2dzJUWi0wdjV0dg?oc=5"
+    },
+    {
+      "symbol": "SGLY",
+      "date": "2026-08-20",
+      "type": "other",
+      "title": "Why Is Singularity Future Tech Stock Soaring Today? - TradingView",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "rss:google",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPSmhXSG8xcDVnc0lFQ19fOFVkYVNRX2ZCNlptRlhPc19VUzY1LW9FcWxVdDU0OWpER3pGZWdENmdhZzRkTlZBTUJGaFBwRm9rbHFpbW5VQkVGTW9XMXVQMElZekhyQ2lSZVRoaEJabmtqa3hxeWhEcGh4ZjZ3X3d0ZUNrQ25GeWlsMlRZQ2xFemh2S2h2ZkRTTDZvTGg5MDcya2ZDVU9oeE84Q0lqOXc?oc=5"
+    },
+    {
+      "symbol": "SGLY",
+      "date": "2026-08-19",
+      "type": "offering",
+      "title": "Univest Securities, LLC Announces Closing of $1.8 Million Registered Direct Offering for its Client Singularity Future Technology Ltd. (NASDAQ: SGLY)",
+      "sentiment": "negative",
+      "impact": "high",
+      "source": "rss:yahoo",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/univest-securities-llc-announces-closing-210000991.html?.tsrc=rss"
+    },
+    {
+      "symbol": "SGLY",
+      "date": "2026-08-18",
+      "type": "offering",
+      "title": "Singularity Future Technology Ltd. Announces Pricing of $1.8 Million Registered Direct Offering",
+      "sentiment": "negative",
+      "impact": "high",
+      "source": "rss:yahoo",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/singularity-future-technology-ltd-announces-190900018.html?.tsrc=rss"
+    },
+    {
+      "symbol": "SGLY",
+      "date": "2026-08-18",
+      "type": "other",
+      "title": "Singularity Future Technology expects to sell 600,000 shares at $3 each - StockTitan",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "rss:google",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxObWRSVFktU3pLblRibUlvRi1QOEo1cmQ1SGZVM2FxU3o0ODRhdnRJQmhxdXNuczV2ZEp1cXVqd3B1RTBOX3ZrVVFhTXBzcVVwanJ4VWs0UVMyNDZNX3pHU1h5MGswM0dNLVFBT0VWRXIwWHJsbXdraDN4eVFVdEJfbXhpQ1lySF9BR0U2VkNDa0xpTkl0cjhUdEl4UlJkcUg1LWppSmg2LWhWUHlOX3dLRFd0ZXM3cmxUdnRfQktR?oc=5"
+    },
+    {
+      "symbol": "SGLY",
+      "date": "2026-08-17",
+      "type": "offering",
+      "title": "Singularity Future Technology Raises $30 Million in Reg S Private Placement at $1.394 - TradingView",
+      "sentiment": "negative",
+      "impact": "high",
+      "source": "rss:google",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOcExIQ0QwMEplVGxmWHZpY0RiZWxNZ2xSUlBQYlRnaV9IR2JVaWRjYmotR2tya0FGcTVJSVFoVS0xbUFOdVJPWWtxRnhqcy1DMnNEM2IzaWZadnQzMXA3WWVrQm9XS2E4UTRvVG41V05tUklxN0Ridmo0dG5XVXVKUWstbnNwbW80N3NTTWRYRTB1SzB6LWRRNkxsTTd2QlVuYVFCaHhBeUhiOUpEMUFobFVBVTNZT281RmlLZjVZSWEwbXQ3TkpYSDZWX0xEY1BRUERqSTJwTTRMRFRkU0E?oc=5"
+    },
+    {
+      "symbol": "SGLY",
+      "date": "2026-08-17",
+      "type": "other",
+      "title": "إفصاح SEC: PRE 14A — PRELIMINARY PROXY STATEMENT",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "sec-edgar",
+      "url": "https://www.sec.gov/Archives/edgar/data/1422892/000121390026090836/ea0302394-pre14a_singular.htm"
+    },
+    {
+      "symbol": "SGLY",
+      "date": "2026-03-30",
+      "type": "other",
+      "title": "إفصاح SEC: 3 — PRIMARY DOCUMENT",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "sec-edgar",
+      "url": "https://www.sec.gov/Archives/edgar/data/1422892/000212565726000001/xslF345X06/primary_doc.xml"
+    },
+    {
+      "symbol": "SGLY",
+      "date": "2026-03-09",
+      "type": "other",
+      "title": "إفصاح SEC: 10-Q/A — AMENDMENT NO. 1 TO FORM 10-Q",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "sec-edgar",
+      "url": "https://www.sec.gov/Archives/edgar/data/1422892/000121390026025031/ea0280279-10qa1_singular.htm"
+    }
+  ],
+  "dilution": [
+    {
+      "symbol": "SGLY",
+      "kind": "delay",
+      "date": "2026-09-29",
+      "title": "تأخير في تقديم NT 10-K (مخاطر امتثال)",
+      "severity": "high",
+      "url": "https://www.sec.gov/Archives/edgar/data/1422892/000121390026104272/ea0306947-nt10k_singularity.htm",
+      "source": "sec-edgar"
+    },
+    {
+      "symbol": "SGLY",
+      "kind": "8-K",
+      "date": "2026-08-25",
+      "title": "8-K بند 1.01,9.01 — اتفاقية/إصدار أسهم",
+      "severity": "medium",
+      "url": "https://www.sec.gov/Archives/edgar/data/1422892/000121390026093148/ea0303205-8k_singularity.htm",
+      "source": "sec-edgar"
+    },
+    {
+      "symbol": "SGLY",
+      "kind": "news-offering",
+      "date": "2026-08-25",
+      "title": "Singularity Future Technology Raises $6.8 Million in Two Registered Direct Offerings; Ends Allocation Right - TradingView",
+      "severity": "high",
+      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPR1M2Y20zRDFMRDcyVWRZZmdTR0Z3dHVjQjVfdUJjblBoQmRXLWNBZGQ1a2x3ZWJpbHhyNm5SSEFqVHpLSS04VGs1bHo1dXVYZlZzczBMcHluajlGSjNFV21WcXBMbmktMy1WcU5KQ3o5akQ5N3Nsam1JSE1FenQ0ZWR1bnowUVp3RXQ4NzlCeTNDaXFDMGNvN0N1SE9uSjdGUUtEVE45WnVVYTJDYkxSUXdhV2xrTFAxMXF4aUxpWVhZbzJZcUFKNnZvcXJUc2VsVGYwdno3dy1wc2JCYldtN3dUUjh4Z2Nvd3BDWWRQMENwMEdETjF5UGtGOA?oc=5",
+      "source": "rss:google"
+    },
+    {
+      "symbol": "SGLY",
+      "kind": "424B5",
+      "date": "2026-08-21",
+      "title": "إفصاح 424B5 — PROSPECTUS SUPPLEMENT",
+      "severity": "high",
+      "url": "https://www.sec.gov/Archives/edgar/data/1422892/000121390026092429/ea0302988-424b5_singularity.htm",
+      "source": "sec-edgar"
+    },
+    {
+      "symbol": "SGLY",
+      "kind": "news-offering",
+      "date": "2026-08-21",
+      "title": "Univest Securities, LLC Announces Closing of $5.0 Million Registered Direct Offering Priced At-The-Market Under Nasdaq Rules for its Client Singularity Future Technology Ltd. (NASDAQ: SGLY)",
+      "severity": "high",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/univest-securities-llc-announces-closing-210000732.html?.tsrc=rss",
+      "source": "rss:yahoo"
+    },
+    {
+      "symbol": "SGLY",
+      "kind": "news-offering",
+      "date": "2026-08-20",
+      "title": "Singularity Future Technology Ltd. Announces Pricing of $5.0 Million Registered Direct Offering Priced At-The-Market Under Nasdaq Rules",
+      "severity": "high",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/singularity-future-technology-ltd-announces-132900736.html?.tsrc=rss",
+      "source": "rss:yahoo"
+    },
+    {
+      "symbol": "SGLY",
+      "kind": "news-offering",
+      "date": "2026-08-20",
+      "title": "Singularity Future Technology prices $5M stock offering - Investing.com",
+      "severity": "high",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPNVhqME9BR3ZLRTRCeHR4OHN3elNHdXNZTzE4MnhxUnpQRTZ3czBGa1IyUzZxOW9wN2ZtYXV5QkQzTGRYTjVsMUVtNVFPdUl4b00ydTU4SkpyVHlaa3hFaGh2MlVQeGxIQlRxY2pIUGZlenpPRUFKWDZEUzVlMlFTNHNScktkSjgwMWtiNmJrUTk2QU9mRVJyTi12NktRMnpid3lpRks2dzJUWi0wdjV0dg?oc=5",
+      "source": "rss:google"
+    },
+    {
+      "symbol": "SGLY",
+      "kind": "news-offering",
+      "date": "2026-08-19",
+      "title": "Univest Securities, LLC Announces Closing of $1.8 Million Registered Direct Offering for its Client Singularity Future Technology Ltd. (NASDAQ: SGLY)",
+      "severity": "high",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/univest-securities-llc-announces-closing-210000991.html?.tsrc=rss",
+      "source": "rss:yahoo"
+    },
+    {
+      "symbol": "SGLY",
+      "kind": "8-K",
+      "date": "2026-08-18",
+      "title": "8-K بند 1.01,3.02,9.01 — اتفاقية/إصدار أسهم",
+      "severity": "medium",
+      "url": "https://www.sec.gov/Archives/edgar/data/1422892/000121390026091215/ea0302109-8k_singularity.htm",
+      "source": "sec-edgar"
+    },
+    {
+      "symbol": "SGLY",
+      "kind": "news-offering",
+      "date": "2026-08-18",
+      "title": "Singularity Future Technology Ltd. Announces Pricing of $1.8 Million Registered Direct Offering",
+      "severity": "high",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/singularity-future-technology-ltd-announces-190900018.html?.tsrc=rss",
+      "source": "rss:yahoo"
+    },
+    {
+      "symbol": "SGLY",
+      "kind": "news-offering",
+      "date": "2026-08-17",
+      "title": "Singularity Future Technology Raises $30 Million in Reg S Private Placement at $1.394 - TradingView",
+      "severity": "high",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOcExIQ0QwMEplVGxmWHZpY0RiZWxNZ2xSUlBQYlRnaV9IR2JVaWRjYmotR2tya0FGcTVJSVFoVS0xbUFOdVJPWWtxRnhqcy1DMnNEM2IzaWZadnQzMXA3WWVrQm9XS2E4UTRvVG41V05tUklxN0Ridmo0dG5XVXVKUWstbnNwbW80N3NTTWRYRTB1SzB6LWRRNkxsTTd2QlVuYVFCaHhBeUhiOUpEMUFobFVBVTNZT281RmlLZjVZSWEwbXQ3TkpYSDZWX0xEY1BRUERqSTJwTTRMRFRkU0E?oc=5",
+      "source": "rss:google"
+    },
+    {
+      "symbol": "SGLY",
+      "kind": "8-K",
+      "date": "2026-07-01",
+      "title": "8-K بند 1.01,5.07 — اتفاقية/إصدار أسهم",
+      "severity": "medium",
+      "url": "https://www.sec.gov/Archives/edgar/data/1422892/000121390026074223/ea0296728-8k_singularity.htm",
+      "source": "sec-edgar"
+    },
+    {
+      "symbol": "SGLY",
+      "kind": "8-K",
+      "date": "2025-06-23",
+      "title": "8-K بند 1.01,3.02,8.01,9.01 — اتفاقية/إصدار أسهم",
+      "severity": "medium",
+      "url": "https://www.sec.gov/Archives/edgar/data/1422892/000121390025056393/ea0246432-8k_singul.htm",
+      "source": "sec-edgar"
+    },
+    {
+      "symbol": "SGLY",
+      "kind": "delay",
+      "date": "2025-02-12",
+      "title": "تأخير في تقديم NT 10-Q (مخاطر امتثال)",
+      "severity": "high",
+      "url": "https://www.sec.gov/Archives/edgar/data/1422892/000121390025012670/ea0230844-nt10q_singularity.htm",
+      "source": "sec-edgar"
+    },
+    {
+      "symbol": "SGLY",
+      "kind": "8-K",
+      "date": "2025-01-27",
+      "title": "8-K بند 1.01,7.01,9.01 — اتفاقية/إصدار أسهم",
+      "severity": "medium",
+      "url": "https://www.sec.gov/Archives/edgar/data/1422892/000121390025007014/ea0228835-8k_singular.htm",
+      "source": "sec-edgar"
+    },
+    {
+      "symbol": "SGLY",
+      "kind": "effectiveness",
+      "date": "2024-10-24",
+      "title": "إفصاح EFFECT",
+      "severity": "medium",
+      "url": "https://www.sec.gov/Archives/edgar/data/1422892/999999999524003268/xslEFFECTX01/primary_doc.xml",
+      "source": "sec-edgar"
+    },
+    {
+      "symbol": "SGLY",
+      "kind": "S-3",
+      "date": "2024-10-17",
+      "title": "إفصاح S-3/A — AMENDMENT NO. 2 TO FORM S-3",
+      "severity": "medium",
+      "url": "https://www.sec.gov/Archives/edgar/data/1422892/000121390024088383/ea0217830-s3a2_singular.htm",
+      "source": "sec-edgar"
+    },
+    {
+      "symbol": "SGLY",
+      "kind": "S-3",
+      "date": "2024-10-16",
+      "title": "إفصاح S-3/A — AMENDMENT NO. 1 TO FORM S-3",
+      "severity": "medium",
+      "url": "https://www.sec.gov/Archives/edgar/data/1422892/000121390024088104/ea0217670-s3a1_singular.htm",
+      "source": "sec-edgar"
+    },
+    {
+      "symbol": "SGLY",
+      "kind": "S-3",
+      "date": "2024-09-09",
+      "title": "إفصاح S-3 — REGISTRATION STATEMENT",
+      "severity": "medium",
+      "url": "https://www.sec.gov/Archives/edgar/data/1422892/000121390024076814/ea0213664-s3_singular.htm",
+      "source": "sec-edgar"
+    },
+    {
+      "symbol": "SGLY",
+      "kind": "8-K",
+      "date": "2023-01-13",
+      "title": "8-K بند 1.01,1.02,5.02,9.01 — اتفاقية/إصدار أسهم",
+      "severity": "medium",
+      "url": "https://www.sec.gov/Archives/edgar/data/1422892/000121390023002787/ea171630-8k_singularity.htm",
+      "source": "sec-edgar"
+    },
+    {
+      "symbol": "SGLY",
+      "kind": "8-K",
+      "date": "2023-01-05",
+      "title": "8-K بند 1.01,8.01,9.01 — اتفاقية/إصدار أسهم",
+      "severity": "medium",
+      "url": "https://www.sec.gov/Archives/edgar/data/1422892/000121390023000926/ea171208-8k_singularity.htm",
+      "source": "sec-edgar"
+    }
+  ],
+  "risk_flags": [
+    "محفزات قادمة: 2026-12-25 Biggest movers of the December 24, 2026 sessi"
+  ],
+  "positive_news": [
+    {
+      "symbol": "SGLY",
+      "date": "2026-08-26",
+      "type": "contract",
+      "title": "Singularity and AKD Development Inc. Enter Into Development Services Framework Agreement for Florence, South Carolina Data Center and Power Infrastructure Project",
+      "sentiment": "positive",
+      "impact": "medium",
+      "source": "rss:yahoo",
+      "url": "https://finance.yahoo.com/technology/articles/singularity-akd-development-inc-enter-100000377.html?.tsrc=rss"
+    },
+    {
+      "symbol": "SGLY",
+      "date": "2026-08-20",
+      "type": "contract",
+      "title": "Singularity Future Technology Signs Framework Agreement for Potential 900-Acre AI Data Center Campus",
+      "sentiment": "positive",
+      "impact": "medium",
+      "source": "yahoo-finance",
+      "url": "https://investorshub.advfn.com/market-news/article/34747/singularity-future-technology-signs-framework-agreement-for-potential-900-acre-ai-data-center-campus"
+    },
+    {
+      "symbol": "SGLY",
+      "date": "2026-08-20",
+      "type": "contract",
+      "title": "SGLY Enters Into Non-Binding Strategic Framework Agreement for Potential 900-Acre South Carolina AI Data Center Campus",
+      "sentiment": "positive",
+      "impact": "medium",
+      "source": "rss:yahoo",
+      "url": "https://finance.yahoo.com/technology/ai/articles/sgly-enters-non-binding-strategic-100000928.html?.tsrc=rss"
+    }
+  ],
+  "negative_news": [
+    {
+      "symbol": "SGLY",
+      "date": "2026-08-25",
+      "type": "offering",
+      "title": "Singularity Future Technology Raises $6.8 Million in Two Registered Direct Offerings; Ends Allocation Right - TradingView",
+      "sentiment": "negative",
+      "impact": "high",
+      "source": "rss:google",
+      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPR1M2Y20zRDFMRDcyVWRZZmdTR0Z3dHVjQjVfdUJjblBoQmRXLWNBZGQ1a2x3ZWJpbHhyNm5SSEFqVHpLSS04VGs1bHo1dXVYZlZzczBMcHluajlGSjNFV21WcXBMbmktMy1WcU5KQ3o5akQ5N3Nsam1JSE1FenQ0ZWR1bnowUVp3RXQ4NzlCeTNDaXFDMGNvN0N1SE9uSjdGUUtEVE45WnVVYTJDYkxSUXdhV2xrTFAxMXF4aUxpWVhZbzJZcUFKNnZvcXJUc2VsVGYwdno3dy1wc2JCYldtN3dUUjh4Z2Nvd3BDWWRQMENwMEdETjF5UGtGOA?oc=5"
+    },
+    {
+      "symbol": "SGLY",
+      "date": "2026-08-21",
+      "type": "offering",
+      "title": "Univest Securities, LLC Announces Closing of $5.0 Million Registered Direct Offering Priced At-The-Market Under Nasdaq Rules for its Client Singularity Future Technology Ltd. (NASDAQ: SGLY)",
+      "sentiment": "negative",
+      "impact": "high",
+      "source": "rss:yahoo",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/univest-securities-llc-announces-closing-210000732.html?.tsrc=rss"
+    },
+    {
+      "symbol": "SGLY",
+      "date": "2026-08-21",
+      "type": "offering",
+      "title": "إفصاح SEC: 424B5 — PROSPECTUS SUPPLEMENT",
+      "sentiment": "negative",
+      "impact": "high",
+      "source": "sec-edgar",
+      "url": "https://www.sec.gov/Archives/edgar/data/1422892/000121390026092429/ea0302988-424b5_singularity.htm"
+    },
+    {
+      "symbol": "SGLY",
+      "date": "2026-08-20",
+      "type": "offering",
+      "title": "Singularity Future Technology Ltd. Announces Pricing of $5.0 Million Registered Direct Offering Priced At-The-Market Under Nasdaq Rules",
+      "sentiment": "negative",
+      "impact": "high",
+      "source": "rss:yahoo",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/singularity-future-technology-ltd-announces-132900736.html?.tsrc=rss"
+    },
+    {
+      "symbol": "SGLY",
+      "date": "2026-08-20",
+      "type": "offering",
+      "title": "Singularity Future Technology prices $5M stock offering - Investing.com",
+      "sentiment": "negative",
+      "impact": "high",
+      "source": "rss:google",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPNVhqME9BR3ZLRTRCeHR4OHN3elNHdXNZTzE4MnhxUnpQRTZ3czBGa1IyUzZxOW9wN2ZtYXV5QkQzTGRYTjVsMUVtNVFPdUl4b00ydTU4SkpyVHlaa3hFaGh2MlVQeGxIQlRxY2pIUGZlenpPRUFKWDZEUzVlMlFTNHNScktkSjgwMWtiNmJrUTk2QU9mRVJyTi12NktRMnpid3lpRks2dzJUWi0wdjV0dg?oc=5"
+    },
+    {
+      "symbol": "SGLY",
+      "date": "2026-08-19",
+      "type": "offering",
+      "title": "Univest Securities, LLC Announces Closing of $1.8 Million Registered Direct Offering for its Client Singularity Future Technology Ltd. (NASDAQ: SGLY)",
+      "sentiment": "negative",
+      "impact": "high",
+      "source": "rss:yahoo",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/univest-securities-llc-announces-closing-210000991.html?.tsrc=rss"
+    },
+    {
+      "symbol": "SGLY",
+      "date": "2026-08-18",
+      "type": "offering",
+      "title": "Singularity Future Technology Ltd. Announces Pricing of $1.8 Million Registered Direct Offering",
+      "sentiment": "negative",
+      "impact": "high",
+      "source": "rss:yahoo",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/singularity-future-technology-ltd-announces-190900018.html?.tsrc=rss"
+    },
+    {
+      "symbol": "SGLY",
+      "date": "2026-08-17",
+      "type": "offering",
+      "title": "Singularity Future Technology Raises $30 Million in Reg S Private Placement at $1.394 - TradingView",
+      "sentiment": "negative",
+      "impact": "high",
+      "source": "rss:google",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOcExIQ0QwMEplVGxmWHZpY0RiZWxNZ2xSUlBQYlRnaV9IR2JVaWRjYmotR2tya0FGcTVJSVFoVS0xbUFOdVJPWWtxRnhqcy1DMnNEM2IzaWZadnQzMXA3WWVrQm9XS2E4UTRvVG41V05tUklxN0Ridmo0dG5XVXVKUWstbnNwbW80N3NTTWRYRTB1SzB6LWRRNkxsTTd2QlVuYVFCaHhBeUhiOUpEMUFobFVBVTNZT281RmlLZjVZSWEwbXQ3TkpYSDZWX0xEY1BRUERqSTJwTTRMRFRkU0E?oc=5"
+    }
+  ],
+  "phase": 7,
+  "display_phase": 7,
+  "phase_key": "REJECTED",
+  "phase_ar": "مستبعد",
+  "eligible": false,
+  "watchlist": false,
+  "gam_candidate": true,
+  "gam_reasons": [
+    "RSI لم ينزل تحت 30 (أدنى قيمة 57.65) — لا يوجد تشبع بيعي"
+  ],
+  "gam_rsi_scope": "current_scan_price_series",
+  "rejection_codes": [
+    "rsi"
+  ],
+  "rejections": [
+    "RSI لم ينزل تحت 30 (أدنى قيمة 57.65) — لا يوجد تشبع بيعي"
+  ],
+  "core_filters": [
+    {
+      "key": "price",
+      "label_ar": "السعر ضمن نطاق البيني",
+      "rule_ar": "1$ ≤ آخر إغلاق ≤ 5$ (الحدان مشمولان)",
+      "value": 4.24,
+      "display": "4.2400$",
+      "ok": true,
+      "data_available": true,
+      "reason": ""
+    },
+    {
+      "key": "reverse_split",
+      "label_ar": "تقسيم عكسي منفّذ حديثاً",
+      "rule_ar": "تقسيم عكسي منفّذ خلال ≤ 60 يوماً وبعامل > 1",
+      "value": 29,
+      "display": "1-for-10 · 2026-11-27 · عمر 29 يوم",
+      "ok": true,
+      "data_available": true,
+      "reason": ""
+    },
+    {
+      "key": "decline",
+      "label_ar": "هبوط كافٍ من قمة ما بعد التقسيم",
+      "rule_ar": "هبوط ≥ 30% من أعلى قمة بعد التقسيم",
+      "value": -66.087,
+      "display": "66.09% من قمة ما بعد التقسيم · القمة 5.7500$",
+      "ok": true,
+      "data_available": true,
+      "reason": ""
+    },
+    {
+      "key": "rsi",
+      "label_ar": "تشبع بيعي أثناء تكوّن القاع",
+      "rule_ar": "RSI(14) < 30 أثناء تكوّن القاع",
+      "value": 57.6463,
+      "display": "أدنى RSI 57.65 (2026-12-24)",
+      "ok": false,
+      "data_available": true,
+      "reason": "RSI لم ينزل تحت 30 (أدنى قيمة 57.65) — لا يوجد تشبع بيعي"
+    },
+    {
+      "key": "short_shares",
+      "label_ar": "انخفاض الأسهم المكشوفة",
+      "rule_ar": "عدد الأسهم المكشوفة < 20,000 سهم (حصرياً)",
+      "value": 16176.0,
+      "display": "16,176 سهم",
+      "ok": true,
+      "data_available": true,
+      "reason": ""
+    }
+  ],
+  "notes": [
+    "حدث تاريخي متجاهَل: تقسيم عكسي عمره 152 يوماً (1-for-14) — خارج نافذة 60 يوماً المطلوبة",
+    "حدث تاريخي متجاهَل: تقسيم عكسي عمره 1048 يوماً (1-for-10) — خارج نافذة 60 يوماً المطلوبة",
+    "حدث تاريخي متجاهَل: تقسيم عكسي عمره 2363 يوماً (1-for-5) — خارج نافذة 60 يوماً المطلوبة",
+    "الثبات على القاع 0 جلسة — لم يكتمل شرط 3 جلسات بعد (مرحلة تكوّن القاعدة)",
+    "مرشح GAM للمراجعة فقط — غير مؤهل وفق الشروط الصارمة، وليس فرصة أو توصية. تقييم RSI مبني على بيانات السعر في المسح الحالي ولا تُحفظ حالات رفض تاريخية بين المسوح."
+  ],
+  "score": 7.0,
+  "grade": "D",
+  "breakdown": [
+    {
+      "key": "volume",
+      "ar": "جفاف الحجم",
+      "score": 0.0,
+      "weight": 25,
+      "detail": "أدنى جفاف مستخدم (3 جلسات / 20 سابقة): 336.23 · قاعدة القاع: 336.23",
+      "points": 0.0
+    },
+    {
+      "key": "patterns",
+      "ar": "النماذج الفنية البديلة",
+      "score": 0.0,
+      "weight": 35,
+      "detail": "لا نموذج مؤكد/متكوّن — صفر نقاط؛ لا استبعاد",
+      "points": 0.0
+    },
+    {
+      "key": "support",
+      "ar": "اختبار الدعم وسحب السيولة",
+      "score": 0,
+      "weight": 25,
+      "detail": "اختبار دعم: لا · سحب واستعادة: لا",
+      "points": 0.0
+    },
+    {
+      "key": "ema",
+      "ar": "تفاعل EMA 20 / 30 / 50",
+      "score": 46.7,
+      "weight": 15,
+      "detail": "EMA20: فوقه / غير صاعد · EMA30: فوقه / غير صاعد · EMA50: تحته / غير صاعد",
+      "points": 7.0
+    }
+  ],
+  "confirmations": [
+    "MACD يتجه للتحسّن",
+    "RSI خرج من التشبع البيعي وتحسّن",
+    "حجم نسبي 19.62x يدعم الحركة"
+  ],
+  "levels": {
+    "trigger": 5.3,
+    "entry_zone": [
+      4.1552,
+      5.3
+    ],
+    "stop": 4.24,
+    "stop_pct": -20.0,
+    "stop_structural": 1.833,
+    "stop_structural_pct": -65.42,
+    "targets": {
+      "t1_382": 3.4016,
+      "t2_618": 4.2984,
+      "t3_full": 5.75
+    },
+    "rr_t1": -1.79,
+    "rr_t2": -0.94,
+    "risk_per_share": 1.06,
+    "reward_t2_per_share": -1.0016,
+    "atr_pct": 19.4,
+    "bottom": 1.95,
+    "peak": 5.75,
+    "last": 4.24,
+    "base_high": 1.95,
+    "ema9": 2.512,
+    "ema20": 2.9204,
+    "support": 1.95,
+    "impulse_high": null,
+    "resistance": null,
+    "sweep_low": null,
+    "reclaim_level": null,
+    "position_note_ar": "مخاطرة السهم عالية (ATR 19.4%) — استخدم حجم مركز صغير؛ مثال: مخاطرة 0.5-1% من رأس المال لكل صفقة، والوقف عند 4.24$ (-20.0% من نقطة الدخول)."
+  },
+  "patterns_daily": [
+    {
+      "name": "volume_dryup",
+      "name_ar": "جفاف حجم ثم انفجار",
+      "tf": "1D",
+      "confidence": 0.9,
+      "bias": "bullish",
+      "description_ar": "جفاف الحجم: أدنى حجم في النصف الأخير من النافذة = 16% من متوسط ما قبله ، ثم انفجار حجمي الآن بحجم نسبي 19.6x → دخول مؤسسي محتمل.",
+      "levels": null,
+      "status": "confirmed"
+    },
+    {
+      "name": "descending_channel",
+      "name_ar": "قناة هابطة",
+      "tf": "1D",
+      "confidence": 0.65,
+      "bias": "bearish",
+      "description_ar": "قناة هابطة بانحدار -4.39% للشمعة (30 شمعة). سقف القناة عند 4.951 والسعر أسفله بفارق 14.4% — ننتظر اختراقاً بإغلاق.",
+      "levels": {
+        "channel_upper": 4.9509,
+        "channel_mid": 2.8459,
+        "channel_lower": 1.6359
+      },
+      "status": "forming"
+    }
+  ],
+  "patterns_4h": [
+    {
+      "name": "volume_dryup",
+      "name_ar": "جفاف حجم ثم انفجار",
+      "tf": "4H",
+      "confidence": 0.9,
+      "bias": "bullish",
+      "description_ar": "جفاف الحجم: أدنى حجم في النصف الأخير من النافذة = 19% من متوسط ما قبله ، ثم انفجار حجمي الآن بحجم نسبي 3.1x → دخول مؤسسي محتمل.",
+      "levels": null,
+      "status": "confirmed"
+    },
+    {
+      "name": "falling_wedge",
+      "name_ar": "وتد هابط",
+      "tf": "4H",
+      "confidence": 0.885392418297007,
+      "bias": "bullish",
+      "description_ar": "وتد هابط يتشكل من 3 قمة و6 قاع؛ السقف ينحدر 3.36% للشمعة والقاع 2.27%، والسعر اخترق سقف الوتد فعلياً → انعكاس مؤكد.",
+      "levels": {
+        "resistance": 1.261,
+        "support": 1.3225
+      },
+      "status": "confirmed"
+    },
+    {
+      "name": "double_bottom",
+      "name_ar": "قاع مزدوج (W)",
+      "tf": "4H",
+      "confidence": 0.8,
+      "bias": "bullish",
+      "description_ar": "قاع مزدوج: قاع 1.730 بتاريخ 2026-12-16 وقاع 1.660 بتاريخ 2026-12-18 بفارق 4.2%، وخط العنق عند 1.874 (12.9% فوق القاع). تم اختراق خط العنق → النموذج مكتمل.",
+      "levels": {
+        "bottom1": 1.73,
+        "bottom2": 1.66,
+        "neckline": 1.8738
+      },
+      "status": "confirmed"
+    },
+    {
+      "name": "candlestick_reversal",
+      "name_ar": "شموع انعكاسية (شمعة المطرقة، نجمة الصباح)",
+      "tf": "4H",
+      "confidence": 0.7,
+      "bias": "bullish",
+      "description_ar": "ظهرت شموع انعكاسية إيجابية عند منطقة القاع بتاريخ 2026-12-24، 2026-12-23 — دليل دخول مشترين.",
+      "levels": null,
+      "status": "confirmed"
+    },
+    {
+      "name": "descending_channel",
+      "name_ar": "قناة هابطة",
+      "tf": "4H",
+      "confidence": 0.65,
+      "bias": "bearish",
+      "description_ar": "قناة هابطة بانحدار -2.13% للشمعة (30 شمعة). سقف القناة عند 4.485 والسعر أسفله بفارق 0.2% — ننتظر اختراقاً بإغلاق.",
+      "levels": {
+        "channel_upper": 4.485,
+        "channel_mid": 2.6165,
+        "channel_lower": 1.5265
+      },
+      "status": "forming"
+    },
+    {
+      "name": "higher_lows",
+      "name_ar": "بنية قيعان صاعدة",
+      "tf": "4H",
+      "confidence": 0.55,
+      "bias": "bullish",
+      "description_ar": "بنية قيعان صاعدة: 1 قاع صاعد منذ بداية القاعدة (1.730 → 1.600) وهو أول دليل على انتقال العرض إلى الطلب.",
+      "levels": {
+        "first_low": 1.73,
+        "last_low": 1.6
+      },
+      "status": "confirmed"
+    }
+  ],
+  "h4": {
+    "available": true,
+    "last": 4.475,
+    "rsi": 76.83,
+    "trend": "neutral",
+    "ema20": 2.4534,
+    "ema50": 2.8518,
+    "rvol": 3.06,
+    "macd_hist": 0.3463,
+    "channel_broken": true,
+    "higher_lows": 2,
+    "bullish_divergence": false,
+    "aligned": false
+  },
+  "why_ar": [
+    "تقسيم عكسي 1-for-10 منفّذ في 2026-11-27 (عمر 29 يوماً) — داخل نافذة الشهرين المطلوبة بالاستراتيجية.",
+    "افتتح يوم التقسيم على 3.47$ وصعد إلى 5.75$ (+65.7%) ثم فشل في الثبات فوق الصعود.",
+    "موجة هبوط 66.1% من القمة 5.75$ إلى القاع المرجعي 1.95$ بتاريخ 2026-12-24 — هبوط يتجاوز شرط 50% (سيناريو مثالي).",
+    "RSI وصل إلى 57.65 (تشبع بيعي و 0 جلسة تحت 30) والحالي 57.65 مع بدء التحسّن.",
+    "ثبات 0 جلسة على القاع 1.95$ داخل نطاق 0.0% مع جفاف حجم (33623% من المتوسط)، والقاع صامد.",
+    "حالة التسلسل: بانتظار جلسات ما بعد الثبات.",
+    "تأكيدات فنية: MACD يتجه للتحسّن، RSI خرج من التشبع البيعي وتحسّن، حجم نسبي 19.62x يدعم الحركة.",
+    "فريم 4 ساعات: الاتجاه عرضي، RSI 76.83، والقناة الهابطة مكسورة على الفريم.",
+    "عدد الأسهم 560.0K — الفلوت 560.0K سهم.",
+    "البيع المكشوف 2.9% من الفلوت (أيام التغطية 0.47).",
+    "أبرز نموذج فني: جفاف حجم ثم انفجار — جفاف الحجم: أدنى حجم في النصف الأخير من النافذة = 16% من متوسط ما قبله ، ثم انفجار حجمي الآن بحجم نسبي 19.6x → دخول مؤسسي محتمل.",
+    "أخبار سلبية: Singularity Future Technology Raises $6.8 Million in Two Registered Direct Offer | Univest Securities, LLC Announces Closing of $5.0 Million Registered Direct Offe",
+    "محفزات إيجابية: Singularity and AKD Development Inc. Enter Into Development Services Framework A | Singularity Future Technology Signs Framework Agreement for Potential 900-Acre A"
+  ],
+  "action_ar": "مرشح GAM للمراجعة في المسار الثانوي فقط؛ لم يجتز الأهلية الصارمة بسبب RSI لم ينزل تحت 30 (أدنى قيمة 57.65) — لا يوجد تشبع بيعي. لا يُعرض كفرصة مؤهلة أو في قائمة المتابعة، وليس توصية أو إشارة دخول.",
+  "note_ar": "",
+  "phase_info": {
+    "key": "REJECTED",
+    "ar": "مستبعد",
+    "color": "#5b6472",
+    "desc": "لم يستوفِ شروط الاستراتيجية (راجع أسباب الاستبعاد)."
+  },
+  "phase_color": "#5b6472"
+}

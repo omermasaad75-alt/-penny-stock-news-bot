@@ -1,0 +1,24 @@
+[
+ {
+  "stamp": "2026-12-26_0413",
+  "generated_at_riyadh": "2026-12-26 04:13",
+  "mode": "live",
+  "summary": {
+   "scanned": 25,
+   "with_reverse_split": 25,
+   "eligible": 0,
+   "watchlist": 0,
+   "gam_candidates": 2,
+   "ready": 0,
+   "failed": 4,
+   "avg_score_watchlist": 0,
+   "top_symbol": "",
+   "eligible_symbols": [],
+   "gam_symbols": [
+    "SGLY",
+    "JDZG"
+   ],
+   "ready_symbols": []
+  }
+ }
+]

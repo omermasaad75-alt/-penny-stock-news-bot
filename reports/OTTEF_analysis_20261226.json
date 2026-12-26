@@ -1,0 +1,642 @@
+{
+  "symbol": "OTTEF",
+  "name": "Otto Energy Limited",
+  "sector": "Energy",
+  "industry": "Oil & Gas E&P",
+  "exchange": "PNK",
+  "data_source": "live",
+  "price_source": "yahoo-finance",
+  "split_source": "yahoo-finance",
+  "fundamentals_source": "yahoo-finance",
+  "news_source": "rss:google+yahoo-finance",
+  "synthetic": false,
+  "as_of": "2026-12-24",
+  "last_close": 0.218,
+  "change_pct": 0.0,
+  "dollar_volume": 14.0,
+  "rs_found": true,
+  "rs_date": "2026-11-17",
+  "rs_age_days": 39,
+  "rs_ratio_str": "1-for-100",
+  "rs_ratio": 100.0,
+  "rs_source": "yahoo-finance",
+  "rs_url": "",
+  "rs_open": 0.57,
+  "spike_high": 0.57,
+  "spike_pct": 0.0,
+  "spike_date": "2026-11-17",
+  "decline_pct": -61.75438640520514,
+  "peak_date": "2026-11-17",
+  "bottom_price": 0.218,
+  "bottom_date": "2026-12-18",
+  "base_sessions": 4,
+  "base_high": 0.218,
+  "base_low": 0.218,
+  "base_range_pct": 0.0,
+  "base_broken": false,
+  "volume_dryup": 0.0,
+  "atr_pct": 6.32,
+  "rsi_now": 11.77,
+  "rsi_trough": 11.766848870985854,
+  "rsi_trough_date": "2026-12-23",
+  "rsi_sessions_below_30": 15,
+  "rsi_recovered": false,
+  "above_ema9_sessions": 0,
+  "macd_turning": true,
+  "macd_hist": 0.00309,
+  "channel_slope_pct": -4.474,
+  "channel_upper": 0.5618,
+  "channel_broken": false,
+  "rvol": 0.0,
+  "higher_lows": 0,
+  "squeeze": false,
+  "lifecycle_stage": "انطلاقة ضعيفة (+-0% — المستهدف ≈20%)",
+  "lifecycle_ready": false,
+  "lifecycle_failed": false,
+  "lifecycle_checks": [
+    {
+      "key": "support_hold",
+      "ar": "ثبات على الدعم (أقلها 3 جلسات تداول)",
+      "std": "≥ 3 جلسات داخل ±9% حول الدعم دون كسره",
+      "ok": true,
+      "detail": "4 جلسات ثبات على الدعم 0.218",
+      "state": "ok"
+    },
+    {
+      "key": "impulse",
+      "ar": "الانطلاقة بعد الثبات (≈20%)",
+      "std": "≥ 15% (المثالي 20%)",
+      "ok": false,
+      "detail": "+-0.0% من 0.218 إلى 0.218",
+      "state": "active"
+    },
+    {
+      "key": "resistance",
+      "ar": "اختبار مقاومة قريبة",
+      "std": "مقاومة ≤ 28% فوق الدعم",
+      "ok": true,
+      "detail": "أقرب مقاومة 0.218 (على 0.0% من الدعم 0.218) — توقف السعر عندها بفارق 0.0%",
+      "state": "ok"
+    },
+    {
+      "key": "pullback",
+      "ar": "العودة لاختبار الدعم الرئيسي",
+      "std": "ملامسة الدعم (تسامح 2%)",
+      "ok": false,
+      "detail": "لم تحدث موجة عائدة بعد",
+      "state": "pending"
+    },
+    {
+      "key": "sweep",
+      "ar": "سحب سيولة تحت الدعم ثم العودة فوقه (أو إعادة اختبار الدعم)",
+      "std": "كسر الدعم ≥ 1% ثم إغلاق فوقه",
+      "ok": false,
+      "detail": "لم يتحقق بعد",
+      "state": "pending"
+    },
+    {
+      "key": "reclaim",
+      "ar": "الاستقرار فوق الدعم بعد السحب",
+      "std": "≥ 1 إغلاق فوق الدعم +0.5%",
+      "ok": false,
+      "detail": "لا يوجد إغلاق استعادة بعد",
+      "state": "pending"
+    }
+  ],
+  "impulse_pct": -0.0,
+  "impulse_high": 0.218,
+  "impulse_date": "2026-12-24",
+  "resistance_level": 0.218,
+  "resistance_distance_pct": 0.0,
+  "resistance_date": "2026-12-18",
+  "pullback_type": null,
+  "pullback_low": null,
+  "pullback_date": null,
+  "sweep_low": null,
+  "sweep_depth_pct": null,
+  "sweep_date": null,
+  "reclaim_level": 0.2191,
+  "reclaim_sessions": 0,
+  "reclaim_date": null,
+  "support_level": 0.218,
+  "support_hold_ok": true,
+  "base_close": 0.218,
+  "lifecycle_sequence_ok": false,
+  "resistance_kind": "base",
+  "spark": [
+    0.55,
+    0.55,
+    0.55,
+    0.56,
+    0.56,
+    0.56,
+    0.7,
+    0.7,
+    0.57,
+    0.57,
+    0.57,
+    0.57,
+    0.57,
+    0.57,
+    0.57,
+    0.57,
+    0.57,
+    0.57,
+    0.57,
+    0.57,
+    0.57,
+    0.57,
+    0.57,
+    0.57,
+    0.24,
+    0.24,
+    0.24,
+    0.24,
+    0.24,
+    0.24,
+    0.24,
+    0.24,
+    0.24,
+    0.24,
+    0.24,
+    0.218,
+    0.218,
+    0.218,
+    0.218,
+    0.218
+  ],
+  "resistance_tested": true,
+  "resistance_stall_pct": 0.0,
+  "shares_out": 47949861.0,
+  "float_shares": 19422187.0,
+  "market_cap": 10453069.0,
+  "avg_volume": 1026.0,
+  "insider_pct": 56.93,
+  "institutional_pct": 0.64,
+  "short_pct_float": null,
+  "short_as_of": null,
+  "short_shares": null,
+  "days_to_cover": null,
+  "short_change_pct": null,
+  "short_volume_ratio": null,
+  "short_source": "",
+  "catalysts": [
+    {
+      "symbol": "OTTEF",
+      "date": "2026-12-20",
+      "type": "other",
+      "title": "Otto Energy Ltd. OTTEF Stock Forecast & Price Target - Yahoo Finance",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "rss:google",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQVXg5UktveVNqQ3ZobnlUZGtoNjZWQ3drenJFMkYzb2MwTy1OZ25pbF9ubVVRaHNqR3VtT1hua3d5Q3I3WURKOWFPczlqS3JfbGJrMEd2dkdvX1hQeDNLLVdRQUpkTnB4OWNod1lBbXNEVHdBUmhrUU5aaUZrTy15dVZhX1R5VVF0UUo1UA?oc=5"
+    },
+    {
+      "symbol": "OTTEF",
+      "date": "2026-12-19",
+      "type": "other",
+      "title": "Otter Tail Unveils $2.4B Grid Investment Plan - Briefs Finance",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "rss:google",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOUjlZVk0zNUllX0trRTFLc2VLemFfR1hsZjZrZHI4LUZtR2dFTjhqWmJuSlRfcWxyUVdfOUU5T2pYbGhJa19SeTl4MmdWdkY5eFFiY3JYMVFzR0Q3d3BGZENfNnozZHF2X1lIVkNIRlE0dmVwZUh4bFVteEg3amdjWndQV09BTVdjd0ZXU3BqZU1FQQ?oc=5"
+    },
+    {
+      "symbol": "OTTEF",
+      "date": "2026-12-19",
+      "type": "other",
+      "title": "Otter Tail Announces $2.4 Billion Five-Year Capital Investment Plan - The Globe and Mail",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "rss:google",
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOZlcyaFE3bXdkT1NZaG10bEs0VndVYkEwYjAtSFVCc1IycnNDWGt5QmhnLXdBdXVpTnJ2MVV3bngtb2tOQWc1WGVXYXY2cENpbF84SXdMVzlsaWhaYlFDbU9NbUJrLXB5d3JoQ2Y3RHNmSmJ5TXpIOUFTY2xKY0llbkx0U1RsSmszekNsd3hEYWFuNy16TkxuMmlOaWRNRDBCSUg5bU44Rm52N0dEVVgyNW5ib3ZwRUdGV2FKMDhOa0kwZnk5OExlcGZheGRkbEpPU1VkM3NvUVNKdUlTMFM3anpEMzAzVEQ4?oc=5"
+    },
+    {
+      "symbol": "OTTEF",
+      "date": "2026-12-18",
+      "type": "other",
+      "title": "Otter Tail Sets $2.4B Capital Investment Plan for 2027–2031 - StockTitan",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "rss:google",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPSlViZDFMTWJ4ZE5CZzc0U3ZRRVJ0cFliS1FqNUQ4Sl9uMnlCaHNvREg0dEE0akNTMk03X01ZQVlOaXhwNnJiMmJlNkhDeWVyM0pLbkdpdFVnczQwNmRMV0NTMGVEZEZUMExyOS1MTU1jYncwbHNTNnhudVpOcEczTmVXcEVzNjdRdWRPLVdpeTFPNHRnb3VOQ19BcnJrZlBGWDdOMGlsTQ?oc=5"
+    },
+    {
+      "symbol": "OTTEF",
+      "date": "2026-12-17",
+      "type": "earnings",
+      "title": "Otter Tail: I Expect Lower Earnings Despite Strong Utility Growth (NASDAQ:OTTR) - Seeking Alpha",
+      "sentiment": "negative",
+      "impact": "medium",
+      "source": "rss:google",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQOEViOVhKbVBET2dxRXR6TDBiOEY5RlpnTGRYRk43bEhQN3VBd3JtU0VJRjJmOWVmRkl5NWtQUk5VOWRCNDhVR1BTVGJudnhBR3plZXlHSGplbHQ2aTZHV2VwWnl3OWlqUjNLa216VG5iZS1fVjFwaHBfeWljdDM5Ymh0UU43Qm10emtzNl9rNURHZ0tsZTFFTVNSeUc1TEZqamFMNWl4M1FNU2FLUy02Qg?oc=5"
+    },
+    {
+      "symbol": "OTTEF",
+      "date": "2026-12-16",
+      "type": "earnings",
+      "title": "Better Dividend Stock for Retirees: UPS vs. Otter Tail - TIKR.com",
+      "sentiment": "positive",
+      "impact": "medium",
+      "source": "rss:google",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNejhaMjk0cDlKNW5ITV9Zc1lfdWNtQV9hWVpJRmdDLXlRMUlVdC1USkU3SUFNMm1YMlF2cloxR1IxNlBuWXZqNmVXOWt0eFdfYnZndUp0OEdBQXlsdjBFMzRseWVsTm5nbUdZVjlFNEtDQUw2cFhJS1lMc2REd1kyZ0dhbUk?oc=5"
+    },
+    {
+      "symbol": "OTTEF",
+      "date": "2026-12-11",
+      "type": "other",
+      "title": "Otter Tail: 3 Key Takeaways for Long-Term Investors - Yahoo Finance",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "rss:google",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQZzRYRUZ4Y1ozcE92UlNBZ21GMkI5dk14eTZfMlkxdzRKTlV5aFE1UlZQSVYzb1lSSVV5M0pGS3Z6c01ib2hycEhvVERhY2JTQmF3TENoTzZhcW5PN2Y1NnRSN1A1SDZpakpGYUdyRDFjdTc4eFo5Z3RMVnRwQ3BzQ19CRHdwUVRFVmFlVjV2djZDbGNKdVE?oc=5"
+    },
+    {
+      "symbol": "OTTEF",
+      "date": "2026-11-11",
+      "type": "earnings",
+      "title": "Evergy vs. Otter Tail: Which Utility Dividend Is Safer for Retirement? - 24/7 Wall St.",
+      "sentiment": "positive",
+      "impact": "medium",
+      "source": "rss:google",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOVk8yVEduMzRtWWpwNURpVHVERHE5ZWs3S001cjFoUm91dERuWWRqVnhEbXV4YzJUeV83SnNZWmFnUGZiR1B4VmhLcVlnSy1nZ0hiTTVrRmo4Q3R6bFE2cV9mX0tRY3hOOGNfdUN6V3ZUWHd4STg4QVZGazVVM1ZOTDNGVVZsS3MzckJrYmU2QmFsSEpueDJ6SzhJUEY0b3dFbXE4aElIcG5qWmV1eFZTaQ?oc=5"
+    },
+    {
+      "symbol": "OTTEF",
+      "date": "2026-11-03",
+      "type": "other",
+      "title": "Otter Tail (OTTR) Q3 2026 Earnings Call Transcript - The Motley Fool",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "rss:google",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNdDBjZmJCRjlQY3B0cXJlQ3hZNDk4aXFLc1cwRlBLV040RjNwV1YtRHFoR3FJdHJrbm9jeDRKRmVUeGp5Y3g5Vm1MM1FyOURrN0l3VVVHUTR1U3JGRGFkWWRSU1ExdzFKdGRBaUxzUk41M0E3UHlkMlRXVFJMUFhZcFAzSmJwN05nMXh6UXFSS3JKaW91TDhGV0NLbkVGeVpMaDg2Z0dfcndXNkk?oc=5"
+    },
+    {
+      "symbol": "OTTEF",
+      "date": "2026-11-02",
+      "type": "other",
+      "title": "Otter Tail (OTTR) Lags Q3 Earnings and Revenue Estimates - Yahoo Finance",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "rss:google",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOcG5TTFp1SFdxLVp1cmhYVnp6SDhKTl9CUWJPc3h4eGcyYWdPdVR5djNJYnpWZmJoYkQ4SEU0X25faEpUeE10Y09BN21FVUd4aTVsZnBZbzZMRlpHdERqbG9ldHV3N3lWc0JWUlh1OElQWWM4SkNsN05Na1ZNUnExVlJaS1M0ZllKYkhZXzRHSEJGdw?oc=5"
+    },
+    {
+      "symbol": "OTTEF",
+      "date": "2026-10-13",
+      "type": "other",
+      "title": "Otter Tail Corporation Will Host Conference Call on Third Quarter 2026 Financial Results - Business Wire",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "rss:google",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNc2xxUkw3eGRqUTBHbXJfY3pZa282SXgxOThrVUt3Rm90bklYR0lxU2ZCM2NrUkYyMERsSGRXcGZaR25pcTR5T2tXOE8wWHN0YTFkRXhxQ3hzQjlxMkdGYkNnVmd4OTNDUWpPNG4xckJJT2c4Zm5iQWhNMmxxQWdTeUxQa0lVZXZKTElmeWo1VjJFc2ROV3ZJS2U0cWlqREVMRk9aT0M2X2xDNVpZTDdVMTNua3JOOUpfblZZLTYyRERPanJPN0FEbHlhWVBuV1ZKaHJrSUR3U3J2QjhkbGc?oc=5"
+    },
+    {
+      "symbol": "OTTEF",
+      "date": "2026-08-11",
+      "type": "other",
+      "title": "Otter Tail VP of HR Paul Knutson sells $325,885 in company stock - Investing.com",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "rss:google",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQaG1jSFhrNE9MUjFBd2F5WTA2UUhOQnZGaG9aSXJJOFRkb3JXTEM3OXMtVmpwZXhsUXlWWEJlMmlRVDNKMVF3ZHRyU0UwN2lkdHNmUTVGV0NKVnFOX0hoNjg4UUlpWjVoVzVINUY2ZHk5ekh5cjgwTXhiSUJ5ZTJuUXJNSGFrY2Z4dVR4Ym01UXllMF82RkVKZThnbDJFNmdQdEVWLUZBa3l0R2xZUWd4M0hidEVXdDBsa05ObHZEYVpDQ0UtUlE?oc=5"
+    },
+    {
+      "symbol": "OTTEF",
+      "date": "2026-08-10",
+      "type": "other",
+      "title": "Otter Tail (OTTR) Q2 2026 Earnings Call Transcript - The Motley Fool",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "rss:google",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOLXVKUXhMN3dpLURYQnNqMU1RcGhiMTd5a25OTkxHMTBnR2FkTERhZnZxckgxcTF4QlFxdkdwbUJLR2VvZzNxbTM5eFdWVXhoT25mTGlNQ09lWTU1aTdlZGhxSExuYlQ3cFNyN0hDclpWOURfcjNHMW02SGRNSl9YZ016dmZ5ZTRseUQ0eFhmZHh2SUVVNEt4aHRQUmFhN3JLeDJlWnR5WVN1QWM?oc=5"
+    },
+    {
+      "symbol": "OTTEF",
+      "date": "2026-08-06",
+      "type": "other",
+      "title": "Otter Tail: Still Worth Buying After Q2 (NASDAQ:OTTR) - Seeking Alpha",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "rss:google",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPbkt1Q1pvLWJ0MFZKVUxXZEg3cjBPNk9OZzFRczJJbDdBY191blZNOFpJclJWQjlFV0xfTjQ3MEl0VEpBM2t1WmdrcmVzLVBkOG1WNUJCQkxxRVc4Wk44b3JhN3VqYnFzM1NucDhZanNWSU1aa0xXWjg1VkFRNGZlUUtDTUJZQQ?oc=5"
+    },
+    {
+      "symbol": "OTTEF",
+      "date": "2026-08-04",
+      "type": "other",
+      "title": "Otter Tail Corporation 2026 Q2 - Results - Earnings Call Presentation (OTTR) 2026-08-04 - Seeking Alpha",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "rss:google",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPTGxIY0dFNmZibTVqbmlmTmMxMXVmX3JGbG9wUGhlSlB4OGE5aG1EMTNrSW1IeFA5dzVGNUVGQ1ptVzdIMHp6VloyLW5MZHNJemtsVWJJenU5bHF2QVpPVEM5S0t1aU5YazY5RXhTYlFKOHZUbDJtbFNoS1d6VFpMSmlXN3o2TE1JWFk1T1lDUU16cW5Fb0Rnd2RfM3k0ZUswenB4NDI1czlPZw?oc=5"
+    },
+    {
+      "symbol": "OTTEF",
+      "date": "2026-08-04",
+      "type": "other",
+      "title": "Otter Tail Corporation Q2 2026 Earnings Call Summary - Yahoo Finance",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "rss:google",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNcXdRU29QTHFYYm5hR1BuWnVXenlsRHA3YVVkdVUxQU5VODgta0FQOU5oX2xQUjN5LUM4RjVYRG5IVDRTTUxIenAyT0pVcXpyZUJjMzBLMW13RVNRcFJhRjF5MHRZbVk4SkJYaGlEUHU0ZmdOWVN0WmFNYWtPdVJ0WGVGUE01QUJZU3FteThiWUgxTDFiZG03NUNrUQ?oc=5"
+    },
+    {
+      "symbol": "OTTEF",
+      "date": "2026-07-01",
+      "type": "other",
+      "title": "Taylor Swift’s viral otter T-shirt is back in stock! - FOX40",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "rss:google",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNYXhHUU85NHAtVzVQdXRjOU85UVBxaWhZQ21tU3EwR19QYnFOX0pOSE9MNEdWYzJSMEtZM25oTEFsLVczdEpaWGtFUXNHek9QY1VQTGQ0MGFlVjJwWU1HbGFTdDU2ZmFuT1lhckZlQWgzd1hrUk5RdVgwMXlMalJvdVNzbGVtN3RjSTBuZnZmUnd3T0tLdGNTMENqOXbSAaIBQVVfeXFMT1J3MVgzZHB3aWV2Q1NXR2pUQ0pUaURNSU1NVEFmTmFiNDlCYnZaTTA5aHBybndXM3c0TnY0Y0lJblZLZUdWRnZZSXpMRkd2RldVaUV6Y2lwbWpXN2g3VVREVUI4aVVKeGFld0s1ODdEWUx2NklGcnR5SzIyeW1OQk1ESkhZNXhmUk12ZC1IMU15THB2a2lvT29OeXJ1dGVtR2FB?oc=5"
+    },
+    {
+      "symbol": "OTTEF",
+      "date": "2026-07-01",
+      "type": "other",
+      "title": "Taylor Swift’s viral otter shirt is finally back in stock - Yahoo",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "rss:google",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQUFBNYlNEVENoRzM3dGtUa3BQVlVOSVloaGNPNHdvOXBfbjAzb1pHeWZ5OV8xRDQ5bFZWN2V0ZzlTczExNzZfeHdTRHZiY0FrMk84V2pwOGJuM2pNY0RPWEtjYU1WYVNCZmxfb2FfbGJuaC1iRFBnNFBxVnFfdGFHalpwYUFRaDE2dFJPYnJmTTdWYm9sdVdtWWswcko?oc=5"
+    },
+    {
+      "symbol": "OTTEF",
+      "date": "2026-06-25",
+      "type": "other",
+      "title": "OTTR Forecast — Price Target — Prediction for 2027 - TradingView",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "rss:google",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFA0QnlZWWtKRnRic21UdnVhakQwempVb1dQYXFPTEc4b0c0dWdOcklJSEJ1MXhmdjNXS1JldTJMRjR0YTRSUWJKdUJ0aUROUzYyZkhVVDNWeEZvRXI5VmlPZVZ3cVhEcmVZbHRWVk84VmZILTNHTjhfU0JR?oc=5"
+    },
+    {
+      "symbol": "OTTEF",
+      "date": "2026-05-21",
+      "type": "other",
+      "title": "ASX Penny Stocks To Watch Including Myeco Group And Two Others",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "yahoo-finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/asx-penny-stocks-watch-including-030500858.html"
+    },
+    {
+      "symbol": "OTTEF",
+      "date": "2026-03-26",
+      "type": "other",
+      "title": "Is Otter Tail Corporation (OTTR) A Good Stock To Buy Now? - Yahoo Finance",
+      "sentiment": "neutral",
+      "impact": "low",
+      "source": "rss:google",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOWkRDV0ZWS2lVUm9RY0RORlJuNFYtenlfQjEteFhERng5UzFHS3dmaExoLUswdEU2LWZscEF4QkIxbFhaMTB1Q1BTWDhBaFdxQmZBVW85R3JZUDVzRDNwbmRPUmphMlF2dURVSTRaSEdwRDBhLXZTX1lqdW4xQm1PVXJUUmZYalZhMV9ib0M1WDFMcVJxWFhrVFM1MklBZw?oc=5"
+    }
+  ],
+  "dilution": [],
+  "risk_flags": [
+    "سيولة منخفضة — تنبيه فقط وليس شرط استبعاد"
+  ],
+  "positive_news": [
+    {
+      "symbol": "OTTEF",
+      "date": "2026-12-16",
+      "type": "earnings",
+      "title": "Better Dividend Stock for Retirees: UPS vs. Otter Tail - TIKR.com",
+      "sentiment": "positive",
+      "impact": "medium",
+      "source": "rss:google",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNejhaMjk0cDlKNW5ITV9Zc1lfdWNtQV9hWVpJRmdDLXlRMUlVdC1USkU3SUFNMm1YMlF2cloxR1IxNlBuWXZqNmVXOWt0eFdfYnZndUp0OEdBQXlsdjBFMzRseWVsTm5nbUdZVjlFNEtDQUw2cFhJS1lMc2REd1kyZ0dhbUk?oc=5"
+    },
+    {
+      "symbol": "OTTEF",
+      "date": "2026-11-11",
+      "type": "earnings",
+      "title": "Evergy vs. Otter Tail: Which Utility Dividend Is Safer for Retirement? - 24/7 Wall St.",
+      "sentiment": "positive",
+      "impact": "medium",
+      "source": "rss:google",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOVk8yVEduMzRtWWpwNURpVHVERHE5ZWs3S001cjFoUm91dERuWWRqVnhEbXV4YzJUeV83SnNZWmFnUGZiR1B4VmhLcVlnSy1nZ0hiTTVrRmo4Q3R6bFE2cV9mX0tRY3hOOGNfdUN6V3ZUWHd4STg4QVZGazVVM1ZOTDNGVVZsS3MzckJrYmU2QmFsSEpueDJ6SzhJUEY0b3dFbXE4aElIcG5qWmV1eFZTaQ?oc=5"
+    }
+  ],
+  "negative_news": [
+    {
+      "symbol": "OTTEF",
+      "date": "2026-12-17",
+      "type": "earnings",
+      "title": "Otter Tail: I Expect Lower Earnings Despite Strong Utility Growth (NASDAQ:OTTR) - Seeking Alpha",
+      "sentiment": "negative",
+      "impact": "medium",
+      "source": "rss:google",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQOEViOVhKbVBET2dxRXR6TDBiOEY5RlpnTGRYRk43bEhQN3VBd3JtU0VJRjJmOWVmRkl5NWtQUk5VOWRCNDhVR1BTVGJudnhBR3plZXlHSGplbHQ2aTZHV2VwWnl3OWlqUjNLa216VG5iZS1fVjFwaHBfeWljdDM5Ymh0UU43Qm10emtzNl9rNURHZ0tsZTFFTVNSeUc1TEZqamFMNWl4M1FNU2FLUy02Qg?oc=5"
+    }
+  ],
+  "phase": 1,
+  "display_phase": 1,
+  "phase_key": "REJECTED",
+  "phase_ar": "مستبعد",
+  "eligible": false,
+  "watchlist": false,
+  "gam_candidate": false,
+  "gam_reasons": [],
+  "gam_rsi_scope": "current_scan_price_series",
+  "rejection_codes": [
+    "price",
+    "missing_short_shares"
+  ],
+  "rejections": [
+    "سعر الإقفال 0.218$ خارج نطاق الاستراتيجية (1.0$ - 5.0$)",
+    "عدد الأسهم المكشوفة غير متاح/غير صالح؛ لا يمكن التحقق من شرط أقل من 20,000"
+  ],
+  "core_filters": [
+    {
+      "key": "price",
+      "label_ar": "السعر ضمن نطاق البيني",
+      "rule_ar": "1$ ≤ آخر إغلاق ≤ 5$ (الحدان مشمولان)",
+      "value": 0.218,
+      "display": "0.2180$",
+      "ok": false,
+      "data_available": true,
+      "reason": "سعر الإقفال 0.218$ خارج نطاق الاستراتيجية (1.0$ - 5.0$)"
+    },
+    {
+      "key": "reverse_split",
+      "label_ar": "تقسيم عكسي منفّذ حديثاً",
+      "rule_ar": "تقسيم عكسي منفّذ خلال ≤ 60 يوماً وبعامل > 1",
+      "value": 39,
+      "display": "1-for-100 · 2026-11-17 · عمر 39 يوم",
+      "ok": true,
+      "data_available": true,
+      "reason": ""
+    },
+    {
+      "key": "decline",
+      "label_ar": "هبوط كافٍ من قمة ما بعد التقسيم",
+      "rule_ar": "هبوط ≥ 30% من أعلى قمة بعد التقسيم",
+      "value": -61.7544,
+      "display": "61.75% من قمة ما بعد التقسيم · القمة 0.5700$",
+      "ok": true,
+      "data_available": true,
+      "reason": ""
+    },
+    {
+      "key": "rsi",
+      "label_ar": "تشبع بيعي أثناء تكوّن القاع",
+      "rule_ar": "RSI(14) < 30 أثناء تكوّن القاع",
+      "value": 11.7668,
+      "display": "أدنى RSI 11.77 (2026-12-23)",
+      "ok": true,
+      "data_available": true,
+      "reason": ""
+    },
+    {
+      "key": "short_shares",
+      "label_ar": "انخفاض الأسهم المكشوفة",
+      "rule_ar": "عدد الأسهم المكشوفة < 20,000 سهم (حصرياً)",
+      "value": null,
+      "display": "بيانات المراكز المكشوفة غير متاحة",
+      "ok": false,
+      "data_available": false,
+      "reason": "عدد الأسهم المكشوفة غير متاح/غير صالح؛ لا يمكن التحقق من شرط أقل من 20,000"
+    }
+  ],
+  "notes": [
+    "مستبعد من قائمة الفرص — راجع أسباب الاستبعاد"
+  ],
+  "score": 35.0,
+  "grade": "D",
+  "breakdown": [
+    {
+      "key": "volume",
+      "ar": "جفاف الحجم",
+      "score": 100.0,
+      "weight": 25,
+      "detail": "أدنى جفاف مستخدم (3 جلسات / 20 سابقة): 0.00 · قاعدة القاع: 0.00",
+      "points": 25.0
+    },
+    {
+      "key": "patterns",
+      "ar": "النماذج الفنية البديلة",
+      "score": 0.0,
+      "weight": 35,
+      "detail": "لا نموذج مؤكد/متكوّن — صفر نقاط؛ لا استبعاد",
+      "points": 0.0
+    },
+    {
+      "key": "support",
+      "ar": "اختبار الدعم وسحب السيولة",
+      "score": 40,
+      "weight": 25,
+      "detail": "اختبار دعم: نعم · سحب واستعادة: لا",
+      "points": 10.0
+    },
+    {
+      "key": "ema",
+      "ar": "تفاعل EMA 20 / 30 / 50",
+      "score": 0.0,
+      "weight": 15,
+      "detail": "EMA20: تحته / غير صاعد · EMA30: تحته / غير صاعد · EMA50: تحته / غير صاعد",
+      "points": 0.0
+    }
+  ],
+  "confirmations": [
+    "MACD يتجه للتحسّن"
+  ],
+  "levels": {
+    "trigger": 0.2374,
+    "entry_zone": [
+      0.2191,
+      0.2374
+    ],
+    "stop": 0.2164,
+    "stop_pct": -8.85,
+    "stop_structural": 0.2134,
+    "stop_structural_pct": -10.1,
+    "targets": {
+      "t1_382": 0.3525,
+      "t2_618": 0.4355,
+      "t3_full": 0.57
+    },
+    "rr_t1": 5.48,
+    "rr_t2": 9.43,
+    "risk_per_share": 0.021,
+    "reward_t2_per_share": 0.1982,
+    "atr_pct": 6.32,
+    "bottom": 0.218,
+    "peak": 0.57,
+    "last": 0.218,
+    "base_high": 0.218,
+    "ema9": 0.2346,
+    "ema20": 0.299,
+    "support": 0.218,
+    "impulse_high": 0.218,
+    "resistance": 0.218,
+    "sweep_low": null,
+    "reclaim_level": 0.2191,
+    "position_note_ar": "مخاطرة السهم عالية (ATR 6.3%) — استخدم حجم مركز صغير؛ مثال: مخاطرة 0.5-1% من رأس المال لكل صفقة، والوقف عند 0.2164$ (-8.85% من نقطة الدخول)."
+  },
+  "patterns_daily": [
+    {
+      "name": "base",
+      "name_ar": "قاعدة تجميع / ثبات على القاع",
+      "tf": "1D",
+      "confidence": 0.8500000000000001,
+      "bias": "neutral",
+      "description_ar": "قاعدة تجميع على مدى 4 جلسات داخل نطاق 10.2% (القاع 0.218 / القمة 0.240). حجم آخر 3 جلسات يساوي 0% من متوسط ما قبله (جفاف بيعي) والتقلب ATR تغيّر بنسبة -33%.",
+      "levels": {
+        "base_low": 0.218,
+        "base_high": 0.2403
+      },
+      "status": "forming"
+    },
+    {
+      "name": "descending_channel",
+      "name_ar": "قناة هابطة",
+      "tf": "1D",
+      "confidence": 0.65,
+      "bias": "bearish",
+      "description_ar": "قناة هابطة بانحدار -4.95% للشمعة (30 شمعة). سقف القناة عند 0.531 والسعر أسفله بفارق 58.9% — ننتظر اختراقاً بإغلاق.",
+      "levels": {
+        "channel_upper": 0.5307,
+        "channel_mid": 0.3457,
+        "channel_lower": 0.2252
+      },
+      "status": "forming"
+    },
+    {
+      "name": "volume_dryup",
+      "name_ar": "جفاف حجم ثم انفجار",
+      "tf": "1D",
+      "confidence": 0.65,
+      "bias": "neutral",
+      "description_ar": "جفاف الحجم: أدنى حجم في النصف الأخير من النافذة = 0% من متوسط ما قبله ، ولم يحدث بعد انفجار حجمي (ننتظر تأكيد السيولة).",
+      "levels": null,
+      "status": "forming"
+    }
+  ],
+  "patterns_4h": [],
+  "h4": {},
+  "why_ar": [
+    "تقسيم عكسي 1-for-100 منفّذ في 2026-11-17 (عمر 39 يوماً) — داخل نافذة الشهرين المطلوبة بالاستراتيجية.",
+    "افتتح يوم التقسيم على 0.57$ وصعد إلى 0.57$ (+0.0%) ثم فشل في الثبات فوق الصعود.",
+    "موجة هبوط 61.8% من القمة 0.57$ إلى القاع المرجعي 0.218$ بتاريخ 2026-12-18 — هبوط يتجاوز شرط 50% (سيناريو مثالي).",
+    "RSI وصل إلى 11.77 (تشبع بيعي متطرف و 15 جلسة تحت 30) والحالي 11.77 ولم يتأكد التحسّن بعد.",
+    "ثبات 4 جلسات على القاع 0.218$ داخل نطاق 0.0%، والقاع صامد.",
+    "الانطلاقة بعد الثبات: +-0.0% من إغلاق القاعدة (0.218$) إلى 0.218$ (2026-12-24) — أقل من المستهدف (20%) قليلاً.",
+    "أقرب مقاومة عند 0.218$ (تشكّلت 2026-12-18) — على 0.0% من الدعم الرئيسي، واختُبرها السعر في 2026-12-24 عند 0.218$ وتوقف عندها بفارق 0.0% ثم تراجع.",
+    "حالة التسلسل: انطلاقة ضعيفة (+-0% — المستهدف ≈20%).",
+    "تأكيدات فنية: MACD يتجه للتحسّن.",
+    "عدد الأسهم 47.95M — الفلوت 19.42M سهم.",
+    "أبرز نموذج فني: قاعدة تجميع / ثبات على القاع — قاعدة تجميع على مدى 4 جلسات داخل نطاق 10.2% (القاع 0.218 / القمة 0.240). حجم آخر 3 جلسات يساوي 0% من متوسط ما قبله (جفاف بيعي) والتقلب ATR تغيّر بنسبة -33%.",
+    "أخبار سلبية: Otter Tail: I Expect Lower Earnings Despite Strong Utility Growth (NASDAQ:OTTR) ",
+    "محفزات إيجابية: Better Dividend Stock for Retirees: UPS vs. Otter Tail - TIKR.com | Evergy vs. Otter Tail: Which Utility Dividend Is Safer for Retirement? - 24/7 Wa"
+  ],
+  "action_ar": "غير مؤهل حالياً — يبقى في الجدول العام كمستبعد، ولا توجد إشارة دخول أو توصية.",
+  "note_ar": "",
+  "phase_info": {
+    "key": "REJECTED",
+    "ar": "مستبعد",
+    "color": "#5b6472",
+    "desc": "لم يستوفِ شروط الاستراتيجية (راجع أسباب الاستبعاد)."
+  },
+  "phase_color": "#5b6472"
+}
