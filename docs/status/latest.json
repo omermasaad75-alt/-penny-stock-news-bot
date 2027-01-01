@@ -1,5 +1,5 @@
 {
- "generated_at_riyadh": "2027-01-01 23:59",
+ "generated_at_riyadh": "2027-01-02 01:40",
  "mode": "live",
  "sources": {
   "mode_setting": "live",
@@ -10,14 +10,14 @@
     "name": "yahoo-finance",
     "ok": true,
     "detail": "",
-    "latency_ms": 76,
+    "latency_ms": 69,
     "source_kind": "live"
    },
    {
     "name": "sec-edgar",
     "ok": true,
     "detail": "",
-    "latency_ms": 79,
+    "latency_ms": 381,
     "source_kind": "live"
    },
    {
@@ -1019,12 +1019,13 @@
    "HGLB": "لا تقسيم عكسي منفّذ مؤكّد خلال آخر 60 يوماً",
    "NAGE": "لا تقسيم عكسي منفّذ مؤكّد خلال آخر 60 يوماً",
    "MILC": "لا تقسيم عكسي منفّذ مؤكّد خلال آخر 60 يوماً",
-   "FISN": "لا تقسيم عكسي منفّذ مؤكّد خلال آخر 60 يوماً"
+   "FISN": "لا تقسيم عكسي منفّذ مؤكّد خلال آخر 60 يوماً",
+   "SLSR": "لا تقسيم عكسي منفّذ مؤكّد خلال آخر 60 يوماً"
   },
   "candidate_discovery": {
    "scope": "أسهم أمريكية (region=us) بسعر intraday > 0 وحتى 5$ عبر Yahoo Equity Screener، مرتبة بالنشاط — نطاق مقصود لأسهم البيني، وليس جرداً شاملاً لكل تقسيمات السوق",
    "price_ceiling": 5.0,
-   "total_matching_screener": 10495,
+   "total_matching_screener": 10486,
    "candidate_cap": 1000,
    "pages_fetched": 10,
    "truncated": true,
@@ -1047,7 +1048,6 @@
    "AITX",
    "COPR",
    "VIVK",
-   "BFCH",
    "TE",
    "AMOD",
    "RWAX",
@@ -2027,16 +2027,17 @@
    "HGLB",
    "NAGE",
    "MILC",
-   "FISN"
+   "FISN",
+   "SLSR"
   ],
   "coverage": {
    "candidates_collected": 1000,
    "candidates_checked": 1000,
    "candidates_unchecked": 0,
-   "rows_after_split_filter": 24,
+   "rows_after_split_filter": 23,
    "partial": true,
    "stop_reason": "all_candidates_checked",
-   "total_matching_screener": 10495,
+   "total_matching_screener": 10486,
    "price_ceiling": 5.0,
    "pages_fetched": 10,
    "discovery_truncated": true,
@@ -2064,7 +2065,7 @@
      ]
     },
     "no_recent_split": {
-     "count": 963,
+     "count": 964,
      "symbols": [
       "FBLG",
       "HCAI",
@@ -2089,7 +2090,7 @@
      ]
     },
     "rs_technically_excluded": {
-     "count": 18,
+     "count": 17,
      "symbols": [
       "HUBC",
       "LICN",
@@ -2100,7 +2101,6 @@
       "SLXN",
       "RIME",
       "ABTS",
-      "BFCH",
       "DDC",
       "VIVK",
       "BGL",
@@ -3107,11 +3107,12 @@
   "HGLB": "لا تقسيم عكسي منفّذ مؤكّد خلال آخر 60 يوماً",
   "NAGE": "لا تقسيم عكسي منفّذ مؤكّد خلال آخر 60 يوماً",
   "MILC": "لا تقسيم عكسي منفّذ مؤكّد خلال آخر 60 يوماً",
-  "FISN": "لا تقسيم عكسي منفّذ مؤكّد خلال آخر 60 يوماً"
+  "FISN": "لا تقسيم عكسي منفّذ مؤكّد خلال آخر 60 يوماً",
+  "SLSR": "لا تقسيم عكسي منفّذ مؤكّد خلال آخر 60 يوماً"
  },
  "summary": {
-  "scanned": 24,
-  "with_reverse_split": 24,
+  "scanned": 23,
+  "with_reverse_split": 23,
   "eligible": 2,
   "watchlist": 0,
   "gam_candidates": 4,
@@ -3544,43 +3545,6 @@
    "short_as_of": "1797292800",
    "rs_date": "2026-12-07",
    "rs_ratio": 22.0
-  },
-  {
-   "symbol": "BFCH",
-   "phase": 7,
-   "score": 25.0,
-   "grade": "D",
-   "last_close": 0.45,
-   "eligible": false,
-   "watchlist": false,
-   "gam_candidate": false,
-   "gam_reasons": [],
-   "lifecycle_ready": false,
-   "lifecycle_failed": false,
-   "resistance_distance_pct": 1200.0,
-   "impulse_pct": -0.0,
-   "price_source": "yahoo-finance",
-   "split_source": "yahoo-finance",
-   "fundamentals_source": "yahoo-finance",
-   "news_source": "rss:google+rss:yahoo+sec-edgar+yahoo-finance",
-   "synthetic": false,
-   "phase_ar": "مستبعد",
-   "rejections": [
-    "سعر الإقفال 0.45$ خارج نطاق الاستراتيجية (1.0$ - 5.0$)",
-    "RSI لم ينزل تحت 30 (أدنى قيمة 49.39) — لا يوجد تشبع بيعي",
-    "عدد الأسهم المكشوفة غير متاح/غير صالح؛ لا يمكن التحقق من شرط أقل من 20,000"
-   ],
-   "missing_step": null,
-   "sequence_done": null,
-   "core_price": null,
-   "core_reverse_split": null,
-   "core_decline": null,
-   "core_rsi": null,
-   "core_short_shares": null,
-   "short_shares": null,
-   "short_as_of": null,
-   "rs_date": "2026-12-16",
-   "rs_ratio": 4000.0
   },
   {
    "symbol": "DDC",
@@ -4044,5 +4008,5 @@
    "detail": "معطّل — الوضع الحي لا يستخدم بيانات تجريبية"
   }
  ],
- "run_url": "https://github.com/omermasaad75-alt/-penny-stock-news-bot/actions/runs/53198721929"
+ "run_url": "https://github.com/omermasaad75-alt/-penny-stock-news-bot/actions/runs/53210731317"
 }
