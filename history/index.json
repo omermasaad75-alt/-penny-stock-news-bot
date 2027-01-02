@@ -1,0 +1,29 @@
+[
+ {
+  "stamp": "2027-01-02_0500",
+  "generated_at_riyadh": "2027-01-02 05:00",
+  "mode": "live",
+  "summary": {
+   "scanned": 23,
+   "with_reverse_split": 23,
+   "eligible": 2,
+   "watchlist": 0,
+   "gam_candidates": 4,
+   "ready": 0,
+   "failed": 1,
+   "avg_score_watchlist": 0,
+   "top_symbol": "FFAI",
+   "eligible_symbols": [
+    "FFAI",
+    "WHLR"
+   ],
+   "gam_symbols": [
+    "NWGL",
+    "YMT",
+    "APVO",
+    "OMSW"
+   ],
+   "ready_symbols": []
+  }
+ }
+]
